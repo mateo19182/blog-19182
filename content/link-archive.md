@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-11-28
+date: 2026-11-29
 tags: 
   - personal
 ---
@@ -9,6 +9,9 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [I was wrong about global warming - by John Robert Thomason](https://www.theargumentmag.com/p/i-was-wrong-about-global-warming?utm_source=/inbox&utm_medium=reader2) `Reads` *2026-11-28*
+- [The Default System Is Patronage - by WSCFriedman](https://asourdays.substack.com/p/the-default-system-is-patronage?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-11-28*
+- [Underrated reasons to be thankful VI](https://dynomight.substack.com/p/thanks-6?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-11-28*
 - [Proton Docs](https://docs.proton.me/doc?mode=open-url&token=QY9CM4GKFR&linkId=tzPuG21QtzIRns0n6sM6IA#KiGD90jxwxu6) `Reads` *2026-11-27*
 - [Shtetl-Optimized &raquo; Blog Archive &raquo; HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT](https://scottaaronson.blog/?p=10379) `Ideas` *2026-11-26*
 - [OSINT tools · 29 tools, 4 levels, and a full workflow · MAX](https://osinttools.beacon.host) `Tools and Interactive Websites` *2026-11-26*
