@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-11-29
+date: 2026-11-30
 tags: 
   - personal
 ---
@@ -9,6 +9,16 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Zabibah and the King - Wikipedia](https://en.wikipedia.org/wiki/Zabibah_and_the_King) `Wikis` *2026-11-29*
+- [History of writing - Wikipedia](https://en.wikipedia.org/wiki/History_of_writing#Emergence) `Wikis` *2026-11-29*
+- [Human challenge study - Wikipedia](https://en.wikipedia.org/wiki/Human_challenge_study) `Wikis` *2026-11-29*
+- [God of the gaps - Wikipedia](https://en.wikipedia.org/wiki/God_of_the_gaps) `Wikis` *2026-11-29*
+- [Your Book Review: The Epic Of Gilgamesh](https://www.astralcodexten.com/p/your-book-review-the-epic-of-gilgamesh?hide_intro_popup=true) `Reads` *2026-11-29*
+- [Country Review Post: Singapore - by Shaked Koplewitz](https://shakeddown.substack.com/p/country-review-post-singapore) `Reads` *2026-11-29*
+- [Your Book Review: The Tale Of Genji - by Scott Alexander](https://www.astralcodexten.com/p/your-book-review-the-tale-of-genji) `Reads` *2026-11-29*
+- [Urban Dictionary: Pavloving](https://www.urbandictionary.com/define.php?term=Pavloving) `Reads` *2026-11-29*
+- [SAVING THE WORLD - by vincent huang - a slice of my mind](https://mindslice.substack.com/p/saving-the-world) `Reads` *2026-11-29*
+- [Can you make omega-3 from mermaids? - by Jenni Juvonen](https://newquestiondetected.substack.com/p/can-you-make-omega-3-from-mermaids) `Ideas` *2026-11-29*
 - [I was wrong about global warming - by John Robert Thomason](https://www.theargumentmag.com/p/i-was-wrong-about-global-warming?utm_source=/inbox&utm_medium=reader2) `Reads` *2026-11-28*
 - [The Default System Is Patronage - by WSCFriedman](https://asourdays.substack.com/p/the-default-system-is-patronage?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-11-28*
 - [Underrated reasons to be thankful VI](https://dynomight.substack.com/p/thanks-6?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-11-28*
