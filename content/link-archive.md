@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-11-30
+date: 2026-12-01
 tags: 
   - personal
 ---
@@ -9,6 +9,15 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Swarm Scaling &mdash; Toby Ord](https://www.tobyord.com/writing/swarm-scaling) `Tech` *2026-12-01*
+- [Why did we wait so long for the bicycle?](https://blog.rootsofprogress.org/why-did-we-wait-so-long-for-the-bicycle) `Ideas` *2026-12-01*
+- [Claude and I Found a Dwarf Planet Candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) `Tech` *2026-11-30*
+- [Staring into the Singularity 1.2.5](https://web.archive.org/web/20070613184827/http://yudkowsky.net/singularity.html) `Tech` *2026-11-30*
+- [UnWall | Read Full Articles Without Paywalls](https://unwall.app/www.ft.com/content/290cc22b-83f4-442e-9470-c3f30f816239?syn-25a6b1a6=1) `Reads` *2026-11-30*
+- [How I took $200 -> $95k trading the weather in under 3 months](https://philiplesniak.substack.com/p/how-i-took-200-95k-trading-the-weather?r=bdhc9&utm_medium=ios) `Reads` *2026-11-30*
+- [Freebiotics | Olivia Li](https://www.oliviali.me/freebiotics) `Ideas` *2026-11-30*
+- [Sci-Fi Idea Bank - Not Boring by Packy McCormick](https://www.notboring.co/p/sci-fi-idea-bank) `Museums - Indexers` *2026-11-30*
+- [](http://www.technovelgy.com) `Museums - Indexers` *2026-11-30*
 - [Zabibah and the King - Wikipedia](https://en.wikipedia.org/wiki/Zabibah_and_the_King) `Wikis` *2026-11-29*
 - [History of writing - Wikipedia](https://en.wikipedia.org/wiki/History_of_writing#Emergence) `Wikis` *2026-11-29*
 - [Human challenge study - Wikipedia](https://en.wikipedia.org/wiki/Human_challenge_study) `Wikis` *2026-11-29*
