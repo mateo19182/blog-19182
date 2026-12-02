@@ -1,7 +1,8 @@
 name: Monthly reminder
 
 # Opens an issue assigned to the owner on the 1st of each month, so GitHub
-# notifies them to refresh the Now table and write a life update.
+# notifies them to add the month that just ended to the Now table and write
+# its life update.
 
 on:
   schedule:
@@ -19,7 +20,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          month=$(date -u +%Y-%m)
+          month=$(date -u -d "$(date -u +%Y-%m-01) -1 month" +%Y-%m)
           gh issue create --assignee "${{ github.repository_owner }}" \
             --title "Now y actualización: $month" \
             --body "- [ ] Añadir la fila del mes a la tabla de \`content/now.md\` y \`content/now.es.md\`
