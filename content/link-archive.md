@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-02
+date: 2026-12-03
 tags: 
   - personal
 ---
@@ -9,6 +9,7 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Capital into Intelligence: how an AI data center gets built | datacenter.how](https://datacenter.how) `Tools and Interactive Websites` *2026-12-03*
 - [Radical Collectivism and Nudes Collide at a Berkeley Art School](https://www.coyotemedia.org/underpainting-collective-berkeley) `Reads` *2026-12-02*
 - [introducing dettato — kobimusic](https://kobi.music/research/dettato) `Tech` *2026-12-01*
 - [Swarm Scaling &mdash; Toby Ord](https://www.tobyord.com/writing/swarm-scaling) `Tech` *2026-12-01*
