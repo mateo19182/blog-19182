@@ -17,7 +17,7 @@ For one more year, I will be compiling my favourite albums and EPs released this
 
 ### Albums/EPs
 
-- [The Pleasure Is Yours](https://genagenagena.bandcamp.com/album/the-pleasure-is-yours) - GENA
+- [The Pleasure Is Yours](https://genagenagena.bandcamp.com/album/the-pleasure-is-yours) - GENA (Karriem Riggings + Liv.e)
 - [Detached From The Rest Of You](https://lorainejames.bandcamp.com/album/detached-from-the-rest-of-you) - Loraine James
 - [EXPERIMENTAL RAP](https://jpegmafia.bandcamp.com/album/experimental-rap) - JPEGMAFIA
 - [POMPEII // UTILITY](https://mikelikesrap.bandcamp.com/album/pompeii-utility) - Earl Sweatshirt + MIKE + SURF GANG
@@ -29,6 +29,7 @@ For one more year, I will be compiling my favourite albums and EPs released this
 - [Potpourri](https://yourdebit.bandcamp.com/album/potpourri) - Debit
 - [Beetle](https://grrlmusic.bandcamp.com/album/beetle) - GRRL
 - [Sd-3](https://loukeman.bandcamp.com/album/sd-3) - Loukeman
+- [Shy Occult](https://open.spotify.com/album/7DYCyQSSJxT344qPKLLoiN) - Burial
 - [The Easy Underground](https://erichilton.bandcamp.com/album/the-easy-underground) - Eric Hilton
 - [Vol. II](https://anginedepoitrine.bandcamp.com/album/vol-ii) - Angine De Poitrine
 - [Newcastle Juke Party](https://nectax.bandcamp.com/album/newcastle-juke-party) - Nectax
@@ -37,10 +38,11 @@ For one more year, I will be compiling my favourite albums and EPs released this
 - [Fake Idols / Atomic Clock](https://lowendactivist.bandcamp.com/album/fake-idols-atomic-clock) - Low End Activist
 - [Scrolling Through The Wound](https://yukumusic.bandcamp.com/album/scrolling-through-the-wound) - Artur M. Puga
 - [THIS IS SPA TOWN!](https://300skullsandcounting.bandcamp.com/album/this-is-spa-town) - 300SkullsAndCounting + Jenny Sparks
+  - [The Ballad of St Nick's Park](https://youtu.be/xv6j3f65MWs) is my song of the year
 - [Radical Frame](https://actress.bandcamp.com/album/radical-frame) - Actress
 - [Kammerkonzert](https://squarepusher.bandcamp.com/album/kammerkonzert) - Squarepusher
 - [PLAGUE MUSIC](https://kavarimusic.bandcamp.com/album/plague-music) - KAVARI
-- [FATHERS](https://www.deezer.com/album/1003880411) - Nate Smith
+- [FATHERS](https://open.spotify.com/album/1EeNAliCb18UrU84kfqWmh) - Nate Smith, KIEFER, CARRTOONS, Kenneth Blume
 - [Personal Jazz](https://jukebouncewerk.bandcamp.com/album/jbw-presents-dj-strawberry-personal-jazz) - DJ Strawberry
 
 
