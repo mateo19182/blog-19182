@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-04
+date: 2026-12-05
 tags: 
   - personal
 ---
@@ -9,8 +9,15 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [AI Agents Enable Mass Profiling](https://arxiv.org/html/2612.02638v1) `Academic Papers and Resources` *2026-12-04*
+- [The anatomy of continual learning — Amplify Partners](https://www.amplifypartners.com/blog-posts/the-anatomy-of-continual-learning) `Tech` *2026-12-04*
+- [I don’t expect superintelligence in 2027](https://blog.karthiktadepalli.com/p/asi-2027) `Tech` *2026-12-04*
+- [The bitter lesson for agent memory - Hatchery](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) `Tech` *2026-12-04*
 - [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai) `Reads` *2026-12-04*
+- [UnWall | Read Full Articles Without Paywalls](https://unwall.app/elpais.com/opinion/2026-11-30/un-gobierno-para-50-millones.html) `Reads` *2026-12-04*
+- [Anthropic & OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) `Ideas` *2026-12-04*
 - [Avoiding embarrassment is getting expensive | Tornike Onoprishvili](https://tornikeo.com/avoiding-embarrassment) `Ideas` *2026-12-04*
+- [Intro | What football will look like in the future](https://www.sbnation.com/a/17776-football/chapter-1) `Tools and Interactive Websites` *2026-12-04*
 - [Capital into Intelligence: how an AI data center gets built | datacenter.how](https://datacenter.how) `Tools and Interactive Websites` *2026-12-03*
 - [Radical Collectivism and Nudes Collide at a Berkeley Art School](https://www.coyotemedia.org/underpainting-collective-berkeley) `Reads` *2026-12-02*
 - [introducing dettato — kobimusic](https://kobi.music/research/dettato) `Tech` *2026-12-01*
