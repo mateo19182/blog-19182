@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-05
+date: 2026-12-07
 tags: 
   - personal
 ---
@@ -9,6 +9,13 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [balltoss - comma.ai blog](https://blog.comma.ai/balltoss) `Tech` *2026-12-06*
+- [How I almost found the eMudhra d=4 Private Key - Hanno's blog](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) `Tech` *2026-12-06*
+- [Booby-trapping an LLM with weight-space tripwires · Deepak Singh](https://deepaksingh98.github.io/projects/safety-wire) `Tech` *2026-12-06*
+- [Inference Routing - by Eric Zhang - software notes](https://ss.ekzhang.com/p/inference-routing) `Tech` *2026-12-06*
+- [Your access has been blocked – The Atlantic](https://www.theatlantic.com/magazine/2027/01/hip-hop-subgenre-drill-rap-violence/689401/?gift=ce0caay4H2qbDQNu2b1YvyFi7ytb1-wUmVYnJ1grLDs&utm_source=copy-link&utm_medium=social&utm_campaign=share&__cf_chl_rt_tk=CgLKNWZBEx0lkPuCwRO6dv0ESCo5NRxUPEK7_i3bCn6eiNFymUKZ-INDDrdKHMaeJ8VyRabnJ-f4YmW_vNLvNqH2sP2uXvBtOuWw_-TnbXSqScoUcTeBQyc0SlQ7BzZCi7XBHY1uMnXySXECoVpy3q9vaNxRLEVORjWkV7Dp08qs0IZTJ-S5HtVSK6e5ASprTnk) `Reads` *2026-12-06*
+- [Recortes 2026 - Javi Santana](https://javisantana.substack.com/p/recortes-2026?r=bdhc9&utm_medium=ios&shareImageVariant=template_blur) `Reads` *2026-12-06*
+- [Owls in Towels](https://owlsintowels.org) `Museums - Indexers` *2026-12-06*
 - [AI Agents Enable Mass Profiling](https://arxiv.org/html/2612.02638v1) `Academic Papers and Resources` *2026-12-04*
 - [The anatomy of continual learning — Amplify Partners](https://www.amplifypartners.com/blog-posts/the-anatomy-of-continual-learning) `Tech` *2026-12-04*
 - [I don’t expect superintelligence in 2027](https://blog.karthiktadepalli.com/p/asi-2027) `Tech` *2026-12-04*
