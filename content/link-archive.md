@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-07
+date: 2026-12-08
 tags: 
   - personal
 ---
@@ -9,6 +9,9 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Democracy in America - Patrick Collison](https://patrickcollison.substack.com/p/democracy-in-america?r=bdhc9&utm_medium=ios&shareImageVariant=template_blur) `Reads` *2026-12-07*
+- [A Busy Person’s Guide to Disaster Preparation](https://firstscattering.com/p/a-busy-persons-guide-to-disaster?r=bdhc9&utm_medium=ios&shareImageVariant=template_blur&triedRedirect=true) `Reads` *2026-12-07*
+- [ecdlp.live — Daily Elliptic Curve Speedrun Leaderboard & Canary](https://ecdlp.live) `Tools and Interactive Websites` *2026-12-07*
 - [balltoss - comma.ai blog](https://blog.comma.ai/balltoss) `Tech` *2026-12-06*
 - [How I almost found the eMudhra d=4 Private Key - Hanno's blog](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) `Tech` *2026-12-06*
 - [Booby-trapping an LLM with weight-space tripwires · Deepak Singh](https://deepaksingh98.github.io/projects/safety-wire) `Tech` *2026-12-06*
