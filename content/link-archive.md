@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-08
+date: 2026-12-09
 tags: 
   - personal
 ---
@@ -9,6 +9,10 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [State of AI 2026 | OpenRouter](https://openrouter.ai/state-of-ai/2026) `Tech` *2026-12-09*
+- [The Man With a Thousand Speeding Tickets - Streetsblog New York City](https://nyc.streetsblog.org/2026/12/08/the-man-with-a-thousand-speeding-tickets) `Reads` *2026-12-09*
+- [how to live like a cheap bastard in san francisco](https://aadillpickle.substack.com/p/how-to-live-like-a-cheap-bastard) `Ideas` *2026-12-08*
+- [Donald Knuth, Near The End — LessWrong](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) `Ideas` *2026-12-08*
 - [Democracy in America - Patrick Collison](https://patrickcollison.substack.com/p/democracy-in-america?r=bdhc9&utm_medium=ios&shareImageVariant=template_blur) `Reads` *2026-12-07*
 - [A Busy Person’s Guide to Disaster Preparation](https://firstscattering.com/p/a-busy-persons-guide-to-disaster?r=bdhc9&utm_medium=ios&shareImageVariant=template_blur&triedRedirect=true) `Reads` *2026-12-07*
 - [ecdlp.live — Daily Elliptic Curve Speedrun Leaderboard & Canary](https://ecdlp.live) `Tools and Interactive Websites` *2026-12-07*
