@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-09
+date: 2026-12-10
 tags: 
   - personal
 ---
@@ -9,8 +9,20 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Project EVE: Claude plays MMORPGs \ Anthropic](https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs) `Tech` *2026-12-10*
+- [In software, anime tits are actually a good sign | Vaxry's Blog](https://blog.vaxry.net/articles/2026-animeTits) `Tech` *2026-12-10*
+- [](http://samkriss.substack.com/p/dahls-chickens) `Reads` *2026-12-10*
+- [Evolution as Puppeteer - by Asimov Press and Niko McCarty](https://www.asimov.press/p/evolution-puppet?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-12-10*
+- [Does Claude’s Constitution mean anything? - by Henry Oliver](https://www.commonreader.co.uk/p/does-claudes-constitution-mean-anything#footnote-anchor-5) `Reads` *2026-12-10*
+- [Three Experiences I Didn’t Learn Anything From](https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-12-10*
+- [](https://everest-pipkin.com/#projects/desirepaths.html) `Arts` *2026-12-09*
 - [State of AI 2026 | OpenRouter](https://openrouter.ai/state-of-ai/2026) `Tech` *2026-12-09*
 - [The Man With a Thousand Speeding Tickets - Streetsblog New York City](https://nyc.streetsblog.org/2026/12/08/the-man-with-a-thousand-speeding-tickets) `Reads` *2026-12-09*
+- [Your World of Text](https://www.yourworldoftext.com) `Weird` *2026-12-09*
+- [flâneur · find your next rabbit hole](https://flaneur.sdan.io) `Museums - Indexers` *2026-12-09*
+- [river](https://river.maxbittker.com/?id=29123053) `Museums - Indexers` *2026-12-09*
+- [tilde.club users](https://tilde.club/users) `Museums - Indexers` *2026-12-09*
+- [readforever](https://readforever.sdan.io) `Museums - Indexers` *2026-12-09*
 - [how to live like a cheap bastard in san francisco](https://aadillpickle.substack.com/p/how-to-live-like-a-cheap-bastard) `Ideas` *2026-12-08*
 - [Donald Knuth, Near The End — LessWrong](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) `Ideas` *2026-12-08*
 - [Democracy in America - Patrick Collison](https://patrickcollison.substack.com/p/democracy-in-america?r=bdhc9&utm_medium=ios&shareImageVariant=template_blur) `Reads` *2026-12-07*
