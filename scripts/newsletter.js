@@ -10,7 +10,12 @@
     const button = form.querySelector('button')
     const status = form.querySelector('[role="status"]')
     const es = document.documentElement.lang === 'es'
-    const data = { email: form.elements.email.value, website: form.elements.website.value }
+    const check = form.elements['cf-turnstile-response']?.value
+    if (!check) {
+      status.textContent = es ? 'Un momento, comprobando que no eres un bot…' : 'One moment, checking you are not a bot…'
+      return
+    }
+    const data = { email: form.elements.email.value, website: form.elements.website.value, 'cf-turnstile-response': check }
     for (const name of LISTS) data[name] = form.elements[name].checked ? 'yes' : 'no'
     if (!LISTS.some((name) => data[name] === 'yes')) {
       status.textContent = es ? 'Elige al menos una lista.' : 'Pick at least one list.'
@@ -25,21 +30,13 @@
         body: JSON.stringify(data),
       })
       if (!response.ok) throw new Error('Signup failed')
-      const links = [
-        data.posts === 'yes' && (es ? ['Escritos anteriores', '/writings'] : ['Past writings', '/writings']),
-        data.updates === 'yes' && (es ? ['Actualizaciones anteriores', '/updates'] : ['Previous life updates', '/updates']),
-      ].filter(Boolean)
-      status.textContent = (es ? 'Ya estás en la lista. Gracias.' : "You're on the list. Thanks.") + (links.length ? ' ' : '')
-      links.forEach(([label, href], i) => {
-        const a = document.createElement('a')
-        a.href = href
-        a.textContent = label
-        status.append(...(i ? [' · ', a] : [a]))
-      })
+      status.textContent = es ? 'Revisa tu correo y abre el enlace para confirmar.' : 'Check your inbox and open the link to confirm.'
       form.elements.email.value = ''
     } catch {
       status.textContent = es ? 'No se pudo guardar. Inténtalo de nuevo más tarde.' : 'Could not subscribe. Please try again later.'
     } finally {
+      // A Turnstile token works once.
+      window.turnstile?.reset()
       button.disabled = false
     }
   })

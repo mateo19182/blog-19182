@@ -122,9 +122,12 @@ to RSS. It has three lists, each a Resend topic: blog posts (checked by
 default), life updates, and a one-time email from
 [posthumail](https://github.com/mateo19182/posthumail) if I die.
 `?posts=0`, `?updates=1` and `?killswitch=1` preselect them.
-`functions/api/subscribe.js` adds the email to the one subscribers segment,
-opts it in to the chosen topics, and sends a short welcome email immediately,
-with no confirmation step. Every broadcast names its topic, so the unsubscribe
+Bots submit strangers' addresses to open signup forms, so
+`functions/api/subscribe.js` checks the form's Cloudflare Turnstile token
+(widget "blog newsletter", its site key in `lib/templates.mjs`) and only emails a
+signed confirmation link, valid for 7 days. The link opens a page with a confirm
+button, because mail scanners open links; the button adds the email to the one
+subscribers segment and opts it in to the chosen topics. Every broadcast names its topic, so the unsubscribe
 link only drops that list. Resend stores the subscribers and hosts the
 unsubscribe page. There is no
 database or additional npm dependency.
@@ -136,7 +139,9 @@ To activate it:
    full-access API key for contacts and broadcasts.
 2. In Cloudflare Pages **production** settings, set `RESEND_API_KEY` as a secret,
    `RESEND_SEGMENT_ID` to the segment's ID, and `RESEND_POSTS_TOPIC_ID`,
-   `RESEND_UPDATES_TOPIC_ID` and `RESEND_KILLSWITCH_TOPIC_ID`, then redeploy.
+   `RESEND_UPDATES_TOPIC_ID` and `RESEND_KILLSWITCH_TOPIC_ID`, plus the secrets
+   `TURNSTILE_SECRET_KEY` (the widget's) and `SUBSCRIBE_SECRET` (any random
+   string; changing it voids pending confirmation links), then redeploy.
    You can also set `NEWSLETTER_FROM` to customize the sender.
 3. In GitHub Actions settings, add the secret `RESEND_API_KEY` and the variables
    `RESEND_SEGMENT_ID`, `RESEND_POSTS_TOPIC_ID` and `NEWSLETTER_FROM`, for example
