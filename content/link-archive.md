@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-10
+date: 2026-12-11
 tags: 
   - personal
 ---
@@ -9,6 +9,19 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Timeline of antibiotics - Wikipedia](https://en.wikipedia.org/wiki/Timeline_of_antibiotics) `Wikis` *2026-12-11*
+- [Introducing Theta](https://weightspacelabs.ai/theta) `Academic Papers and Resources` *2026-12-11*
+- [Why we duel - Works in Progress Magazine](https://worksinprogress.co/issue/why-we-duel) `Reads` *2026-12-11*
+- [Copper - Works in Progress Magazine](https://worksinprogress.co/issue/the-discovery-of-copper) `Reads` *2026-12-11*
+- [Why Did Big Pharmaceutical Companies Abandon Antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies) `Reads` *2026-12-11*
+- [Stolen ebike recovery, the FLIT way - FLIT](https://flit.bike/stolen-ebike-recovery-the-flit-way) `Reads` *2026-12-11*
+- [Beyond the Threshold - Cremieux Recueil](https://www.cremieux.xyz/p/beyond-the-threshold?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-12-11*
+- [Puzzles for Everyone - by Richard Y Chappell](https://www.goodthoughts.blog/p/puzzles-for-everyone) `Ideas` *2026-12-11*
+- [cohost! - @notable-trees](https://web.archive.org/web/20241103062442/https://cohost.org/notable-trees?page=0) `Museums - Indexers` *2026-12-11*
+- [Pipe Organ Database | Explore Historic Pipe Organs](https://pipeorgandatabase.org) `Museums - Indexers` *2026-12-11*
+- [Gossip’s Web](https://gossipsweb.net) `Museums - Indexers` *2026-12-11*
+- [Webring](https://webring.xxiivv.com/#random) `Museums - Indexers` *2026-12-11*
+- [Allium House](https://allium.house) `Collectives and Magazines` *2026-12-11*
 - [Project EVE: Claude plays MMORPGs \ Anthropic](https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs) `Tech` *2026-12-10*
 - [In software, anime tits are actually a good sign | Vaxry's Blog](https://blog.vaxry.net/articles/2026-animeTits) `Tech` *2026-12-10*
 - [](http://samkriss.substack.com/p/dahls-chickens) `Reads` *2026-12-10*
