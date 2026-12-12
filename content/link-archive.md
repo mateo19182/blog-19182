@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-11
+date: 2026-12-12
 tags: 
   - personal
 ---
@@ -9,6 +9,8 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Detecting random number generator usage in scientific datasets](https://moreisdifferent.blog/p/detecting-random-number-generator) `Tech` *2026-12-12*
+- [Angels and AI - by Iris Chen - ChinaTalk](https://www.chinatalk.media/p/angels-and-ai) `Reads` *2026-12-12*
 - [Timeline of antibiotics - Wikipedia](https://en.wikipedia.org/wiki/Timeline_of_antibiotics) `Wikis` *2026-12-11*
 - [Introducing Theta](https://weightspacelabs.ai/theta) `Academic Papers and Resources` *2026-12-11*
 - [Why we duel - Works in Progress Magazine](https://worksinprogress.co/issue/why-we-duel) `Reads` *2026-12-11*
