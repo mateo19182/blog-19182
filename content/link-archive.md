@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-13
+date: 2026-12-14
 tags: 
   - personal
 ---
@@ -9,7 +9,10 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Operation Trojan Shield - Wikipedia](https://en.wikipedia.org/wiki/Operation_Trojan_Shield) `Wikis` *2026-12-13*
+- [NeDO: Neural Deformable Optimizer](https://zhoujingyu.com/nedo) `Academic Papers and Resources` *2026-12-13*
 - [How Diplomats See the World—Asterisk](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) `Reads` *2026-12-13*
+- [Claude Artifact](https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid) `Museums - Indexers` *2026-12-13*
 - [Detecting random number generator usage in scientific datasets](https://moreisdifferent.blog/p/detecting-random-number-generator) `Tech` *2026-12-12*
 - [Angels and AI - by Iris Chen - ChinaTalk](https://www.chinatalk.media/p/angels-and-ai) `Reads` *2026-12-12*
 - [Timeline of antibiotics - Wikipedia](https://en.wikipedia.org/wiki/Timeline_of_antibiotics) `Wikis` *2026-12-11*
