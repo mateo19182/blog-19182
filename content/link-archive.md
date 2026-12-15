@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-14
+date: 2026-12-15
 tags: 
   - personal
 ---
@@ -9,6 +9,7 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Chromatography for Rare Earths - by Aqib Zakaria](https://www.chinatalk.media/p/manhattan-project-tech-for-rare-earths) `Reads` *2026-12-14*
 - [Operation Trojan Shield - Wikipedia](https://en.wikipedia.org/wiki/Operation_Trojan_Shield) `Wikis` *2026-12-13*
 - [NeDO: Neural Deformable Optimizer](https://zhoujingyu.com/nedo) `Academic Papers and Resources` *2026-12-13*
 - [How Diplomats See the World—Asterisk](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) `Reads` *2026-12-13*
