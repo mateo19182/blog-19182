@@ -2,6 +2,7 @@
 title: Melee bots are getting really good
 summary: Putting ten years of Super Smash Bros. Melee bots, and a few LLMs, on one Elo scale, plus a bot of my own and a brute-force search.
 date: 2026-11-14
+updated: 2026-12-17
 tags:
   - ai
   - computers
@@ -153,6 +154,32 @@ Delay seems like one of the biggest problems to solve. On stomped.dev the bot se
 Finally I switched the base to Faynt's 10M model, which plays Yoshi better than HAL out of the box, and ran RL against Phillip's anti-Yoshi bots inside melee-sim-light (60x faster than Dolphin). After 1,000 steps (about a day on my 3090) it won 85 of 88 games in Dolphin, by far my best Yoshi, but only with no delay. I'm now training it further with the delay raised step by step up to 10 frames, we'll see how that goes.
 
 ![Win rate during the RL run against four opponents, rising to 100% by step 1000; the same bot with 1 frame of input delay wins 0 of 48](/data/melee/yoshi-rl-light.svg "wide")
+
+### Update (December 2026): first on stomped.dev
+
+A month later, m19182-yoshi is first on the [stomped.dev](https://stomped.dev) leaderboard!
+
+![The stomped.dev leaderboard: m19182-yoshi first with a 56.2 rating, level with nescio-fox1](/data/melee/stomped-leaderboard.webp)
+
+The Faynt route ran out first. Raising the delay a frame at a time during RL did work, but at about 450 steps per extra frame, and at 10 frames it still lost almost every game to Phillip's bots.
+
+So I trained my own model from scratch, with Faynt's architecture but my own code:
+
+- A 10M transformer pretrained on every character: 6.5 billion frames from HAL's replay dataset (about 1.3M games), around 18 hours on the 3090 once I copied Faynt's optimizer settings. My first recipe got there too, but the result was too fragile for RL.
+- A fine-tune on the ~74k Yoshi games, another billion frames.
+- The delay as an input, so one model can play anywhere from 0 to 4 frames behind.
+
+Then I gave up on the challenge from the footnote and moved the bot to a small server in us-east-1, next to stomped's. The round trip is 2 to 6 ms, so it plays 2 frames behind instead of 10. A run at 12 frames, closer to human reaction time, stopped improving after 1,500 RL steps, so that's parked for now.
+
+RL under delay kept getting worse the longer it ran, on my model and on Faynt's. The cause was one line. Like Phillip and the 2018 paper, I credited each action with what happened from d frames later on, since that's when it reaches the game. But my policy also reads the inputs it has already sent, so the credit was already in the right place, and shifting it paired every choice with noise. Without the shift, 150 steps took it from 34 to 47 of 48 games against Phillip's anti-Yoshi Fox.
+
+What ended up working:
+
+1. 2,000 RL steps at no delay against a pool of itself, its past checkpoints and whichever opponents it still lost to. The best checkpoint came first in my Dolphin league.
+2. A short RL run at 2 frames on top, with the credit unshifted.
+3. Watching its stomped games: almost every loss was to nescio's Fox and Falco, so Fox and Falco got more seats in the training pool.
+
+Locally it now wins 46 to 48 of 48 games against every bot I have, so the only sparring partners left are on stomped. The record there includes every earlier version I put up, which is why the win rate looks low for first place. Next up is actually beating nescio's Fox, and then the 12-frame bot.
 
 
 ## Other stuff

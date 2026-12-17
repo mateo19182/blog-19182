@@ -145,6 +145,32 @@ Al final cambié la base al modelo de 10M de Faynt, que juega con Yoshi mejor qu
 
 ![Porcentaje de victorias durante el RL contra cuatro rivales, que llega al 100% en el paso 1000; el mismo bot con 1 fotograma de retraso gana 0 de 48](/data/melee/yoshi-rl-light.svg "wide")
 
+### Actualización (diciembre de 2026): primero en stomped.dev
+
+Un mes después, ¡m19182-yoshi es primero en la clasificación de [stomped.dev](https://stomped.dev)!
+
+![La clasificación de stomped.dev: m19182-yoshi primero con 56,2 de rating, empatado con nescio-fox1](/data/melee/stomped-leaderboard.webp)
+
+La vía de Faynt se agotó primero. Subir el retraso fotograma a fotograma durante el RL funcionaba, pero a unos 450 pasos por fotograma extra, y con 10 fotogramas seguía perdiendo casi todas las partidas contra los bots de Phillip.
+
+Así que entrené mi propio modelo desde cero, con la arquitectura de Faynt pero con mi propio código:
+
+- Un transformer de 10M preentrenado con todos los personajes: 6.500 millones de fotogramas del dataset de repeticiones de HAL (unos 1,3M de partidas), unas 18 horas en la 3090 una vez copié los ajustes del optimizador de Faynt. Mi primera receta también llegó, pero el resultado era demasiado frágil para el RL.
+- Un fine-tune con las ~74k partidas de Yoshi, otros mil millones de fotogramas.
+- El retraso como entrada, para que un mismo modelo pueda jugar con entre 0 y 4 fotogramas de retraso.
+
+Luego renuncié al reto de la nota al pie y moví el bot a un servidor pequeño en us-east-1, al lado del de stomped. El ida y vuelta es de 2 a 6 ms, así que juega con 2 fotogramas de retraso en vez de 10. Un intento con 12 fotogramas, más cerca del tiempo de reacción humano, dejó de mejorar tras 1.500 pasos de RL, así que de momento está aparcado.
+
+El RL con retraso empeoraba cuanto más duraba, con mi modelo y con el de Faynt. La causa era una línea. Como Phillip y el paper de 2018, atribuía a cada acción lo que pasaba d fotogramas después, que es cuando llega al juego. Pero mi política también lee las entradas que ya ha enviado, así que el crédito ya estaba en su sitio, y desplazarlo emparejaba cada decisión con ruido. Sin el desplazamiento, 150 pasos lo llevaron de 34 a 47 de 48 partidas contra el Fox anti-Yoshi de Phillip.
+
+Lo que acabó funcionando:
+
+1. 2.000 pasos de RL sin retraso contra un grupo formado por sí mismo, sus checkpoints anteriores y los rivales contra los que aún perdía. El mejor checkpoint quedó primero en mi liga de Dolphin.
+2. Un RL corto con 2 fotogramas encima, con el crédito sin desplazar.
+3. Mirar sus partidas en stomped: casi todas las derrotas eran contra el Fox y el Falco de nescio, así que Fox y Falco ganaron más puestos en el grupo de entrenamiento.
+
+En local ahora gana entre 46 y 48 de 48 partidas contra todos los bots que tengo, así que los únicos sparrings que quedan están en stomped. El historial de allí incluye todas las versiones anteriores que subí, por eso el porcentaje de victorias parece bajo para un primer puesto. Lo siguiente es ganarle de verdad al Fox de nescio, y luego el bot con 12 fotogramas.
+
 
 ## Otras cosas
 
