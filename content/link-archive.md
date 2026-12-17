@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-15
+date: 2026-12-17
 tags: 
   - personal
 ---
@@ -9,6 +9,7 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [ACE Music V1 Flash Explained - by Jordi Pons](https://substack.com/inbox/post/229058558) `Tech` *2026-12-16*
 - [Chromatography for Rare Earths - by Aqib Zakaria](https://www.chinatalk.media/p/manhattan-project-tech-for-rare-earths) `Reads` *2026-12-14*
 - [Operation Trojan Shield - Wikipedia](https://en.wikipedia.org/wiki/Operation_Trojan_Shield) `Wikis` *2026-12-13*
 - [NeDO: Neural Deformable Optimizer](https://zhoujingyu.com/nedo) `Academic Papers and Resources` *2026-12-13*
