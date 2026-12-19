@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-18
+date: 2026-12-19
 tags: 
   - personal
 ---
@@ -9,6 +9,8 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Unshredding the Epstein Files - Thijs's Portfolio](https://thijs.net/posts/epstein-files-unshredded) `Tech` *2026-12-18*
+- [Bot Detection | The Browser Arena](https://www.browserarena.ai/stealth) `Tech` *2026-12-18*
 - [](http://xkcd.com/3338) `Arts` *2026-12-17*
 - [ACE Music V1 Flash Explained - by Jordi Pons](https://substack.com/inbox/post/229058558) `Tech` *2026-12-16*
 - [Chromatography for Rare Earths - by Aqib Zakaria](https://www.chinatalk.media/p/manhattan-project-tech-for-rare-earths) `Reads` *2026-12-14*
