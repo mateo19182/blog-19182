@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-19
+date: 2026-12-20
 tags: 
   - personal
 ---
@@ -9,6 +9,7 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Pwning the Wii: Contentbomb - Layle's Lair](https://layle.me/posts/contentbomb) `Tech` *2026-12-19*
 - [Unshredding the Epstein Files - Thijs's Portfolio](https://thijs.net/posts/epstein-files-unshredded) `Tech` *2026-12-18*
 - [Bot Detection | The Browser Arena](https://www.browserarena.ai/stealth) `Tech` *2026-12-18*
 - [](http://xkcd.com/3338) `Arts` *2026-12-17*
