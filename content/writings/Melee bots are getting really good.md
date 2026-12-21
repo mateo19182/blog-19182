@@ -179,7 +179,7 @@ What ended up working:
 2. A short RL run at 2 frames on top, with the credit unshifted.
 3. Watching its stomped games: almost every loss was to nescio's Fox and Falco, so Fox and Falco got more seats in the training pool.
 
-Locally it now wins 46 to 48 of 48 games against every bot I have, so the only sparring partners left are on stomped. The record there includes every earlier version I put up, which is why the win rate looks low for first place. Next up is actually beating nescio's Fox, and then the 12-frame bot.
+Locally it now wins 46 to 48 of 48 games against every bot I have, so the only sparring partners left are on stomped. The record there includes every earlier version I put up, which is why the win rate looks low for first place.
 
 
 ## Other stuff

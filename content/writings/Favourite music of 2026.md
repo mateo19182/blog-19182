@@ -27,6 +27,9 @@ For one more year, I will be compiling my favourite albums and EPs released this
 - [The Easy Underground](https://erichilton.bandcamp.com/album/the-easy-underground) - Eric Hilton
 - ★ [OVERTIME](https://username.bandcamp.com/album/overtime) - username
 - [KU](https://subkut.bandcamp.com/album/ku) - SUBKUT
+- [Wayback Music](https://sweb16.bandcamp.com/album/wayback-music) - Marsh crane
+- [SOMA](https://open.spotify.com/album/4vSNQ69cqRe2WgsdPXH3mv) - Skrillex
+- [Exchequer](https://procfiskal.bandcamp.com/album/exchequer) - Proc Fiskal
 - ★ [FATHERS](https://open.spotify.com/album/1EeNAliCb18UrU84kfqWmh) - Nate Smith, KIEFER, CARRTOONS, Kenneth Blume
 - [Beetle](https://grrlmusic.bandcamp.com/album/beetle) - GRRL
 - [Beatback](https://www.deezer.com/album/911781291) - Fcukers
@@ -35,6 +38,7 @@ For one more year, I will be compiling my favourite albums and EPs released this
 - [aka remixed](https://tennyson.bandcamp.com/album/aka-remixed) - Tennyson
 - [WHO ASKED?](https://shop.domiandjdbeck.com/collections/who-asked/products/who-asked-digital) - DOMi & JD BECK
 - ★ [Vol. II](https://anginedepoitrine.bandcamp.com/album/vol-ii) - Angine De Poitrine
+- [Kwengletaria: Ragamyff](https://open.spotify.com/album/2K2CxyW5oSBLPwGUftYPCS) - Kibo 
 - [PLAGUE MUSIC](https://kavarimusic.bandcamp.com/album/plague-music) - KAVARI
 - [Alien Metal](http://kinggizzard.bandcamp.com/album/alien-metal) - King Gizzard & the Lizard Wizard
 - [Lownoise](https://ringnoord.bandcamp.com/album/lownoise) - ring noord + Sleepnet + Former
