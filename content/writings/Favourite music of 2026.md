@@ -1,15 +1,14 @@
 ---
 title: Favourite music of 2026
-summary: "My favourite albums, EPs and live shows of 2026."
+summary: My favourite albums, EPs and live shows of 2026.
 date: 2026-12-06
 tags:
   - music
 series: Favourite music
 series_es: Música favorita
-draft: true
 soundtrack:
-  artist: "300SkullsAndCounting & Jenny Sparks"
-  title: "The Ballad of St Nick's Park"
+  artist: 300SkullsAndCounting & Jenny Sparks
+  title: The Ballad of St Nick's Park
   file: 300skullsandcounting-the-ballad-of-st-nicks-park.webm
 ---
 
