@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-20
+date: 2026-12-21
 tags: 
   - personal
 ---
@@ -9,6 +9,9 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Opal Electronics](https://op.al) `Arts` *2026-12-20*
+- [How we built Intelligent UI in ChatGPT | OpenAI](https://openai.com/index/how-we-built-intelligent-ui) `Tech` *2026-12-20*
+- [I, a Regular Dude, Just Used AI to Make Multiple Literary Discoveries](https://www.gettheleverage.com/p/i-a-regular-dude-just-used-ai-to) `Reads` *2026-12-20*
 - [Pwning the Wii: Contentbomb - Layle's Lair](https://layle.me/posts/contentbomb) `Tech` *2026-12-19*
 - [Unshredding the Epstein Files - Thijs's Portfolio](https://thijs.net/posts/epstein-files-unshredded) `Tech` *2026-12-18*
 - [Bot Detection | The Browser Arena](https://www.browserarena.ai/stealth) `Tech` *2026-12-18*
