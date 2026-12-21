@@ -25,30 +25,30 @@ For one more year, I will be compiling my favourite albums and EPs released this
 - [PLANET FROG](https://actionbronsonofficial.bandcamp.com/album/planet-frog) - Action Bronson
 - [Shy Occult](https://open.spotify.com/album/7DYCyQSSJxT344qPKLLoiN) - Burial
 - [The Easy Underground](https://erichilton.bandcamp.com/album/the-easy-underground) - Eric Hilton
-- [OVERTIME](https://username.bandcamp.com/album/overtime) - username
+- ★ [OVERTIME](https://username.bandcamp.com/album/overtime) - username
 - [KU](https://subkut.bandcamp.com/album/ku) - SUBKUT
-- [FATHERS](https://open.spotify.com/album/1EeNAliCb18UrU84kfqWmh) - Nate Smith, KIEFER, CARRTOONS, Kenneth Blume
+- ★ [FATHERS](https://open.spotify.com/album/1EeNAliCb18UrU84kfqWmh) - Nate Smith, KIEFER, CARRTOONS, Kenneth Blume
 - [Beetle](https://grrlmusic.bandcamp.com/album/beetle) - GRRL
 - [Beatback](https://www.deezer.com/album/911781291) - Fcukers
 - [EXPERIMENTAL RAP](https://jpegmafia.bandcamp.com/album/experimental-rap) - JPEGMAFIA
-- Green Eyes - Yoofee
+- [Green Eyes](https://casavoyager.bandcamp.com/album/green-eyes) - Yoofee
 - [aka remixed](https://tennyson.bandcamp.com/album/aka-remixed) - Tennyson
-- WHO ASKED? - DOMi & JD BECK
+- [WHO ASKED?](https://shop.domiandjdbeck.com/collections/who-asked/products/who-asked-digital) - DOMi & JD BECK
+- ★ [Vol. II](https://anginedepoitrine.bandcamp.com/album/vol-ii) - Angine De Poitrine
 - [PLAGUE MUSIC](https://kavarimusic.bandcamp.com/album/plague-music) - KAVARI
-- Alien Metal - King Gizzard & the Lizard Wizard
+- [Alien Metal](http://kinggizzard.bandcamp.com/album/alien-metal) - King Gizzard & the Lizard Wizard
 - [Lownoise](https://ringnoord.bandcamp.com/album/lownoise) - ring noord + Sleepnet + Former
 - [Scrolling Through The Wound](https://yukumusic.bandcamp.com/album/scrolling-through-the-wound) - Artur M. Puga
-- Dja Dja - Marina Herlop
+- [Dja Dja](https://marinaherlop.bandcamp.com/album/dja-dja) - Marina Herlop
 - [Sd-3](https://loukeman.bandcamp.com/album/sd-3) - Loukeman
 - [Distracted](https://thundercat.bandcamp.com/album/distracted) - Thundercat
 - [POMPEII // UTILITY](https://mikelikesrap.bandcamp.com/album/pompeii-utility) - Earl Sweatshirt + MIKE + SURF GANG
-- [Vol. II](https://anginedepoitrine.bandcamp.com/album/vol-ii) - Angine De Poitrine
-- [The Pleasure Is Yours](https://genagenagena.bandcamp.com/album/the-pleasure-is-yours) - GENA (Karriem Riggings + Liv.e)
+- ★ [The Pleasure Is Yours](https://genagenagena.bandcamp.com/album/the-pleasure-is-yours) - GENA (Karriem Riggings + Liv.e)
 - [Duppys World 3](https://artisticduppy.bandcamp.com/album/duppys-world-3) - Duppy
 - [Radical Frame](https://actress.bandcamp.com/album/radical-frame) - Actress
-- [Kammerkonzert](https://squarepusher.bandcamp.com/album/kammerkonzert) - Squarepusher
+- ★ [Kammerkonzert](https://squarepusher.bandcamp.com/album/kammerkonzert) - Squarepusher
 - [Personal Jazz](https://jukebouncewerk.bandcamp.com/album/jbw-presents-dj-strawberry-personal-jazz) - DJ Strawberry
-- vestido/ auroville - duna
+- [vestido/ auroville](http://open.spotify.com/album/2zzYiGSW3LFL3jwr8nieiO) - duna
 - [Potpourri](https://yourdebit.bandcamp.com/album/potpourri) - Debit
 - [Pure Devotion](https://overmono.bandcamp.com/album/pure-devotion) - Overmono
 
