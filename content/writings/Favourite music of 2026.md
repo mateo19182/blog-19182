@@ -13,39 +13,44 @@ soundtrack:
   file: 300skullsandcounting-the-ballad-of-st-nicks-park.webm
 ---
 
-For one more year, I will be compiling my favourite albums and EPs released this year, plus the live shows I saw. Items are listed in rough descending order of enjoyment.
+For one more year, I will be compiling my favourite albums and EPs released this year, plus the live shows I saw.
 
 ### Albums/EPs
 
-- [The Pleasure Is Yours](https://genagenagena.bandcamp.com/album/the-pleasure-is-yours) - GENA (Karriem Riggings + Liv.e)
+- ★ [THIS IS SPA TOWN!](https://300skullsandcounting.bandcamp.com/album/this-is-spa-town) - 300SkullsAndCounting + Jenny Sparks
+  - [The Ballad of St Nick's Park](https://youtu.be/xv6j3f65MWs) is my song of the year
+- [Fake Idols / Atomic Clock](https://lowendactivist.bandcamp.com/album/fake-idols-atomic-clock) - Low End Activist
+- [Newcastle Juke Party](https://nectax.bandcamp.com/album/newcastle-juke-party) - Nectax
 - [Detached From The Rest Of You](https://lorainejames.bandcamp.com/album/detached-from-the-rest-of-you) - Loraine James
-- [EXPERIMENTAL RAP](https://jpegmafia.bandcamp.com/album/experimental-rap) - JPEGMAFIA
-- [POMPEII // UTILITY](https://mikelikesrap.bandcamp.com/album/pompeii-utility) - Earl Sweatshirt + MIKE + SURF GANG
-- [KU](https://subkut.bandcamp.com/album/ku) - SUBKUT
-- [Lownoise](https://ringnoord.bandcamp.com/album/lownoise) - ring noord + Sleepnet + Former
-- [OVERTIME](https://username.bandcamp.com/album/overtime) - username
-- [Pure Devotion](https://overmono.bandcamp.com/album/pure-devotion) - Overmono
-- [Distracted](https://thundercat.bandcamp.com/album/distracted) - Thundercat
-- [Duppys World 3](https://artisticduppy.bandcamp.com/album/duppys-world-3) - Duppy
 - [PLANET FROG](https://actionbronsonofficial.bandcamp.com/album/planet-frog) - Action Bronson
-- [Potpourri](https://yourdebit.bandcamp.com/album/potpourri) - Debit
-- [Beetle](https://grrlmusic.bandcamp.com/album/beetle) - GRRL
-- [Sd-3](https://loukeman.bandcamp.com/album/sd-3) - Loukeman
 - [Shy Occult](https://open.spotify.com/album/7DYCyQSSJxT344qPKLLoiN) - Burial
 - [The Easy Underground](https://erichilton.bandcamp.com/album/the-easy-underground) - Eric Hilton
-- [Vol. II](https://anginedepoitrine.bandcamp.com/album/vol-ii) - Angine De Poitrine
-- [Newcastle Juke Party](https://nectax.bandcamp.com/album/newcastle-juke-party) - Nectax
-- [aka remixed](https://tennyson.bandcamp.com/album/aka-remixed) - Tennyson
+- [OVERTIME](https://username.bandcamp.com/album/overtime) - username
+- [KU](https://subkut.bandcamp.com/album/ku) - SUBKUT
+- [FATHERS](https://open.spotify.com/album/1EeNAliCb18UrU84kfqWmh) - Nate Smith, KIEFER, CARRTOONS, Kenneth Blume
+- [Beetle](https://grrlmusic.bandcamp.com/album/beetle) - GRRL
 - [Beatback](https://www.deezer.com/album/911781291) - Fcukers
-- [Fake Idols / Atomic Clock](https://lowendactivist.bandcamp.com/album/fake-idols-atomic-clock) - Low End Activist
+- [EXPERIMENTAL RAP](https://jpegmafia.bandcamp.com/album/experimental-rap) - JPEGMAFIA
+- Green Eyes - Yoofee
+- [aka remixed](https://tennyson.bandcamp.com/album/aka-remixed) - Tennyson
+- WHO ASKED? - DOMi & JD BECK
+- [PLAGUE MUSIC](https://kavarimusic.bandcamp.com/album/plague-music) - KAVARI
+- Alien Metal - King Gizzard & the Lizard Wizard
+- [Lownoise](https://ringnoord.bandcamp.com/album/lownoise) - ring noord + Sleepnet + Former
 - [Scrolling Through The Wound](https://yukumusic.bandcamp.com/album/scrolling-through-the-wound) - Artur M. Puga
-- [THIS IS SPA TOWN!](https://300skullsandcounting.bandcamp.com/album/this-is-spa-town) - 300SkullsAndCounting + Jenny Sparks
-  - [The Ballad of St Nick's Park](https://youtu.be/xv6j3f65MWs) is my song of the year
+- Dja Dja - Marina Herlop
+- [Sd-3](https://loukeman.bandcamp.com/album/sd-3) - Loukeman
+- [Distracted](https://thundercat.bandcamp.com/album/distracted) - Thundercat
+- [POMPEII // UTILITY](https://mikelikesrap.bandcamp.com/album/pompeii-utility) - Earl Sweatshirt + MIKE + SURF GANG
+- [Vol. II](https://anginedepoitrine.bandcamp.com/album/vol-ii) - Angine De Poitrine
+- [The Pleasure Is Yours](https://genagenagena.bandcamp.com/album/the-pleasure-is-yours) - GENA (Karriem Riggings + Liv.e)
+- [Duppys World 3](https://artisticduppy.bandcamp.com/album/duppys-world-3) - Duppy
 - [Radical Frame](https://actress.bandcamp.com/album/radical-frame) - Actress
 - [Kammerkonzert](https://squarepusher.bandcamp.com/album/kammerkonzert) - Squarepusher
-- [PLAGUE MUSIC](https://kavarimusic.bandcamp.com/album/plague-music) - KAVARI
-- [FATHERS](https://open.spotify.com/album/1EeNAliCb18UrU84kfqWmh) - Nate Smith, KIEFER, CARRTOONS, Kenneth Blume
 - [Personal Jazz](https://jukebouncewerk.bandcamp.com/album/jbw-presents-dj-strawberry-personal-jazz) - DJ Strawberry
+- vestido/ auroville - duna
+- [Potpourri](https://yourdebit.bandcamp.com/album/potpourri) - Debit
+- [Pure Devotion](https://overmono.bandcamp.com/album/pure-devotion) - Overmono
 
 
 ### Live shows
