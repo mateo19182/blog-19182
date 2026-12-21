@@ -46,6 +46,11 @@ For one more year, I will be compiling my favourite albums and EPs released this
 - [PLAGUE MUSIC](https://kavarimusic.bandcamp.com/album/plague-music) - KAVARI
 - [FATHERS](https://open.spotify.com/album/1EeNAliCb18UrU84kfqWmh) - Nate Smith, KIEFER, CARRTOONS, Kenneth Blume
 - [Personal Jazz](https://jukebouncewerk.bandcamp.com/album/jbw-presents-dj-strawberry-personal-jazz) - DJ Strawberry
+- Green Eyes - Yoofee
+- Dja Dja - Marina Herlop
+- vestido/ auroville - duna
+- Alien Metal - King Gizzard & the Lizard Wizard
+- WHO ASKED? - DOMi & JD BECK
 
 
 ### Live shows
