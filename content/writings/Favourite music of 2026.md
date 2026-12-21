@@ -21,10 +21,12 @@ For one more year, I will be compiling my favourite albums and EPs released this
 - [Detached From The Rest Of You](https://lorainejames.bandcamp.com/album/detached-from-the-rest-of-you) - Loraine James
 - [EXPERIMENTAL RAP](https://jpegmafia.bandcamp.com/album/experimental-rap) - JPEGMAFIA
 - [POMPEII // UTILITY](https://mikelikesrap.bandcamp.com/album/pompeii-utility) - Earl Sweatshirt + MIKE + SURF GANG
+- [KU](https://subkut.bandcamp.com/album/ku) - SUBKUT
 - [Lownoise](https://ringnoord.bandcamp.com/album/lownoise) - ring noord + Sleepnet + Former
 - [OVERTIME](https://username.bandcamp.com/album/overtime) - username
 - [Pure Devotion](https://overmono.bandcamp.com/album/pure-devotion) - Overmono
 - [Distracted](https://thundercat.bandcamp.com/album/distracted) - Thundercat
+- [Duppys World 3](https://artisticduppy.bandcamp.com/album/duppys-world-3) - Duppy
 - [PLANET FROG](https://actionbronsonofficial.bandcamp.com/album/planet-frog) - Action Bronson
 - [Potpourri](https://yourdebit.bandcamp.com/album/potpourri) - Debit
 - [Beetle](https://grrlmusic.bandcamp.com/album/beetle) - GRRL
