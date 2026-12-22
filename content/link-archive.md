@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-21
+date: 2026-12-22
 tags: 
   - personal
 ---
@@ -9,6 +9,8 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Unexpected goal drift during use of an internal model outside its approved safety case | OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case) `Tech` *2026-12-21*
+- [Singularity Index](https://singularity-index.org) `Museums - Indexers` *2026-12-21*
 - [Opal Electronics](https://op.al) `Arts` *2026-12-20*
 - [How we built Intelligent UI in ChatGPT | OpenAI](https://openai.com/index/how-we-built-intelligent-ui) `Tech` *2026-12-20*
 - [I, a Regular Dude, Just Used AI to Make Multiple Literary Discoveries](https://www.gettheleverage.com/p/i-a-regular-dude-just-used-ai-to) `Reads` *2026-12-20*
