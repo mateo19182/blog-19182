@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-22
+date: 2026-12-23
 tags: 
   - personal
 ---
@@ -9,6 +9,7 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [nytimes.com](https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html) `Reads` *2026-12-22*
 - [Unexpected goal drift during use of an internal model outside its approved safety case | OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case) `Tech` *2026-12-21*
 - [Singularity Index](https://singularity-index.org) `Museums - Indexers` *2026-12-21*
 - [Opal Electronics](https://op.al) `Arts` *2026-12-20*
