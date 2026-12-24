@@ -483,7 +483,7 @@ $("#banner").addEventListener("click", async (e) => {
 
 // ---- front matter form ----------------------------------------------------------------
 const FORMS = {
-  writing: ["draft", "unlisted", "title", "summary", "date", "updated", "tags", "lang", "series", "series_es", "series_order", "soundtrack"],
+  writing: ["draft", "unlisted", "title", "summary", "date", "updated", "tags", "fiction", "lang", "series", "series_es", "series_order", "soundtrack"],
   translation: ["title", "summary"],
   page: ["title"],
   update: ["draft", "title", "date"],
@@ -498,6 +498,7 @@ const FIELDS = {
   date: { label: "Fecha", type: "date" },
   updated: { label: "Actualizado", type: "date", today: true },
   tags: { label: "Tags", type: "tags", hint: "1–3, separadas por comas." },
+  fiction: { label: "Ficción", type: "bool", hint: "Sale en el filtro de ficción de Escritos." },
   lang: { label: "Idioma original", type: "select", options: [["", "inglés"], ["es", "español"]] },
   series: { label: "Serie", type: "text", list: "series-list" },
   series_es: { label: "Serie (ES)", type: "text" },

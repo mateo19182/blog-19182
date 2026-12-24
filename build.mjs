@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url"
 import matter from "gray-matter"
 import { makeRenderer, initHighlighter } from "./lib/markdown.mjs"
 import {
-  renderPage, writingsIndexHtml, tagsIndexHtml,
+  renderPage, writingsIndexHtml, fictionFilterHtml, tagsIndexHtml,
   tagPageHtml, tagSlug, SITE, esc, t, projectListMd, checkProjectTags, mdUrl, slashed,
 } from "./lib/templates.mjs"
 import { makeOgImage } from "./lib/og.mjs"
@@ -258,7 +258,7 @@ async function build() {
   const indexPages = []
   indexPages.push({
     title: "Writings", url: "/writings", section: null, es: { title: "Escritos", description: "Ensayos y notas de Mateo." },
-    html: `<p class="writings-intro"><span>${t("Essays and notes", "Ensayos y notas")}</span><span class="subscription-links">${t("Subscribe:", "Suscribirse:")} <a href="/index.xml">RSS</a><span class="dot">·</span><a href="/subscribe">Email</a></span></p>` + writingsIndexHtml(posts),
+    html: `<p class="writings-intro"><span>${t("Essays and notes", "Ensayos y notas")}</span><span class="subscription-links">${t("Subscribe:", "Suscribirse:")} <a href="/index.xml">RSS</a><span class="dot">·</span><a href="/subscribe">Email</a></span></p>` + fictionFilterHtml(posts) + writingsIndexHtml(posts),
     ogImage: "/static/og/writings.png", description: "Essays and notes by Mateo.",
   })
   ogJobs.push({ path: "/static/og/writings.png", title: "Writings", subtitle: `${posts.length} posts` })

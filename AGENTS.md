@@ -26,6 +26,8 @@ announces it again).
 
 Every writing has a one-line `summary:` shown in the writings list, and 1–3
 topical `tags:` (no catch-all `writing` tag). Add both when you add a post.
+`fiction: true` marks a story, for the all / fiction / non-fiction toggle on the
+writings page.
 `draft: true` keeps a writing, page or update off the site entirely (the web
 editor creates new posts that way); `unlisted: true` publishes at its URL only.
 When you substantially revise a post, set `updated: YYYY-MM-DD`; the meta line
