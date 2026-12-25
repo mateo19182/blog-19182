@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-24
+date: 2026-12-25
 tags: 
   - personal
 ---
@@ -9,6 +9,11 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [](https://pagedout.institute/download/PagedOut_010.pdf) `Academic Papers and Resources` *2026-12-24*
+- [A Sonnet for Another Machine | OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1) `Academic Papers and Resources` *2026-12-24*
+- [The Shellvetica Font Operating System](https://eieio.games/shellvetica) `Tech` *2026-12-24*
+- [The Terrible Two - by Scott Alexander - Astral Codex Ten](https://www.astralcodexten.com/p/the-terrible-two) `Reads` *2026-12-24*
+- [UnWall | Read Full Articles Without Paywalls](https://unwall.app/www.newyorker.com/magazine/2026/04/20/the-car-crash-conspiracy) `Reads` *2026-12-24*
 - [Public Goods at Stripe](https://public-goods.stripe.com) `Tech` *2026-12-23*
 - [nytimes.com](https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html) `Reads` *2026-12-22*
 - [Unexpected goal drift during use of an internal model outside its approved safety case | OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case) `Tech` *2026-12-21*
