@@ -1,6 +1,6 @@
 ---
 title: Quota
-summary: "A short story about a universe that runs out of room for the living."
+summary: Short science fiction story
 date: 2026-12-25
 tags:
   - fiction
