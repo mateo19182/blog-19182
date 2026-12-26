@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-25
+date: 2026-12-26
 tags: 
   - personal
 ---
@@ -9,6 +9,21 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Proposed Studies on the Implications of Peaceful Space Activities for Human Affairs](https://ntrs.nasa.gov/api/citations/19640053196/downloads/19640053196.pdf) `Academic Papers and Resources` *2026-12-25*
+- [The "losers of automation": A reservoir of votes for the radical right?](https://journals.sagepub.com/doi/pdf/10.1177/2053168018822395) `Academic Papers and Resources` *2026-12-25*
+- [Technological Chokepoints: How to Balance Resilience and Leverage in a Weaponised Economy](https://assets.ctfassets.net/75ila1cntaeh/3TqfdTsQJ2MSdvmAQRteRh/8ab18aeb9fbe1efa3a0403eb04410e26/4eYfjlqeBWD9QslCfdKS10--140421042026) `Academic Papers and Resources` *2026-12-25*
+- [The Vulnerable World Hypothesis](https://nickbostrom.com/papers/vulnerable.pdf) `Academic Papers and Resources` *2026-12-25*
+- [The Rabbit Calicivirus Disease (RCD) Saga: A biosecurity/bio-control fiasco](https://pce.parliament.nz/media/1fuo5zx1/calicivirus.pdf) `Academic Papers and Resources` *2026-12-25*
+- ["God has helped us, and so will AI": How the Terrorist Group Boko Haram Uses Frontier AI](https://casp.ac/__l5e/assets-v1/8e5796ad-c373-4dea-8470-466263cd2125/ai-enabled-terrorism-report.pdf) `Academic Papers and Resources` *2026-12-25*
+- [The Mirror Image in Soviet-American Relations](https://www.acsu.buffalo.edu/~fczagare/PSC%20504/Bronfenbrenner.pdf) `Academic Papers and Resources` *2026-12-25*
+- [Lawless Seas, Contested Shores: Piracy, Smuggling and the Scramble for Port Access in the Horn of Africa](https://www.iiss.org/globalassets/media-library---content--migration/files/research-papers/2026/horn-of-africa-report/lawless-seas_contested-shores---piracy_smuggling_and_the_scramble_for_port_access_in_the_horn_of_africa.pdf) `Academic Papers and Resources` *2026-12-25*
+- [Elite Misperceptions in Foreign Policy](https://doi.org/10.1017/S0007123426101495) `Academic Papers and Resources` *2026-12-25*
+- [A Latent Revolution? IS Affiliates' Limited Use of AI in Africa](https://www.cigionline.org/static/documents/A_Latent_Revolution_Warner.pdf) `Academic Papers and Resources` *2026-12-25*
+- [Guns For Hire: Private Security and Mercenary Industries in China and Russia](https://jamestown.org/guns-for-hire-private-security-and-mercenary-industries-in-china-and-russia) `Academic Papers and Resources` *2026-12-25*
+- [The Straussian Moment](https://gwern.net/doc/politics/2007-thiel.pdf) `Reads` *2026-12-25*
+- [Theodore Roosevelt: An Autobiography](https://archive.org/details/theorooseauto00roosrich) `Reads` *2026-12-25*
+- [Technology and Courage](https://cseweb.ucsd.edu/~wgg/smli_ps-1.pdf) `Reads` *2026-12-25*
+- [From PSYOP to MindWar: The Psychology of Victory](https://archive.org/details/pdfy-Mv-q4qGq8_TBPcwL) `Weird` *2026-12-25*
 - [](https://pagedout.institute/download/PagedOut_010.pdf) `Academic Papers and Resources` *2026-12-24*
 - [A Sonnet for Another Machine | OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1) `Academic Papers and Resources` *2026-12-24*
 - [The Shellvetica Font Operating System](https://eieio.games/shellvetica) `Tech` *2026-12-24*
