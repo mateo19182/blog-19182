@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-26
+date: 2026-12-28
 tags: 
   - personal
 ---
@@ -9,6 +9,13 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Training Inkling to play Inkling · Chi McIsaac](https://chimcisaac.co/writing/inkling) `Tech` *2026-12-27*
+- [How Perplexity made sessions faster](https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster) `Tech` *2026-12-27*
+- [UnWall | Read Full Articles Without Paywalls](https://unwall.app/elpais.com/eps/2026-12-27/objetivo-abundancia-para-la-espana-de-los-50-millones-de-habitantes.html) `Reads` *2026-12-27*
+- [nytimes.com](https://www.nytimes.com/interactive/2026/12/24/travel/things-to-do-madrid.html?smid=url-share&unlocked_article_code=1.aVE.Y6vD.umILrm6RUlRi) `Ideas` *2026-12-27*
+- [Spend the extra effort - by Aadil - Alexandria](https://sfalexandria.substack.com/p/spend-the-extra-effort) `Ideas` *2026-12-27*
+- [UK Pirate Radio – the archive of British pirate radio stations](https://ukpirateradio.co.uk) `Museums - Indexers` *2026-12-27*
+- [Hermès Scarf Database & Archive: Every Design and Colourway | Scarf Sage](https://scarfsage.com) `Museums - Indexers` *2026-12-27*
 - [Proposed Studies on the Implications of Peaceful Space Activities for Human Affairs](https://ntrs.nasa.gov/api/citations/19640053196/downloads/19640053196.pdf) `Academic Papers and Resources` *2026-12-25*
 - [The "losers of automation": A reservoir of votes for the radical right?](https://journals.sagepub.com/doi/pdf/10.1177/2053168018822395) `Academic Papers and Resources` *2026-12-25*
 - [Technological Chokepoints: How to Balance Resilience and Leverage in a Weaponised Economy](https://assets.ctfassets.net/75ila1cntaeh/3TqfdTsQJ2MSdvmAQRteRh/8ab18aeb9fbe1efa3a0403eb04410e26/4eYfjlqeBWD9QslCfdKS10--140421042026) `Academic Papers and Resources` *2026-12-25*
