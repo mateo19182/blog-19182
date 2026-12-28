@@ -9,27 +9,29 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [React2Shell Homelab Compromise - Postmortem and Forensics](https://kennethnym.com/blog/helian-postmortem) `Tech` *2026-12-28*
+- [Joining Thinking Machines | Andy Arditi](https://www.andyrdt.com/posts/joining-thinking-machines) `Tech` *2026-12-28*
 - [Training Inkling to play Inkling · Chi McIsaac](https://chimcisaac.co/writing/inkling) `Tech` *2026-12-27*
 - [How Perplexity made sessions faster](https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster) `Tech` *2026-12-27*
 - [UnWall | Read Full Articles Without Paywalls](https://unwall.app/elpais.com/eps/2026-12-27/objetivo-abundancia-para-la-espana-de-los-50-millones-de-habitantes.html) `Reads` *2026-12-27*
-- [nytimes.com](https://www.nytimes.com/interactive/2026/12/24/travel/things-to-do-madrid.html?smid=url-share&unlocked_article_code=1.aVE.Y6vD.umILrm6RUlRi) `Ideas` *2026-12-27*
 - [Spend the extra effort - by Aadil - Alexandria](https://sfalexandria.substack.com/p/spend-the-extra-effort) `Ideas` *2026-12-27*
-- [UK Pirate Radio – the archive of British pirate radio stations](https://ukpirateradio.co.uk) `Museums - Indexers` *2026-12-27*
+- [nytimes.com](https://www.nytimes.com/interactive/2026/12/24/travel/things-to-do-madrid.html?smid=url-share&unlocked_article_code=1.aVE.Y6vD.umILrm6RUlRi) `Ideas` *2026-12-27*
 - [Hermès Scarf Database & Archive: Every Design and Colourway | Scarf Sage](https://scarfsage.com) `Museums - Indexers` *2026-12-27*
+- [UK Pirate Radio – the archive of British pirate radio stations](https://ukpirateradio.co.uk) `Museums - Indexers` *2026-12-27*
+- [The Rabbit Calicivirus Disease (RCD) Saga: A biosecurity/bio-control fiasco](https://pce.parliament.nz/media/1fuo5zx1/calicivirus.pdf) `Academic Papers and Resources` *2026-12-25*
+- [A Latent Revolution? IS Affiliates' Limited Use of AI in Africa](https://www.cigionline.org/static/documents/A_Latent_Revolution_Warner.pdf) `Academic Papers and Resources` *2026-12-25*
+- [Guns For Hire: Private Security and Mercenary Industries in China and Russia](https://jamestown.org/guns-for-hire-private-security-and-mercenary-industries-in-china-and-russia) `Academic Papers and Resources` *2026-12-25*
 - [Proposed Studies on the Implications of Peaceful Space Activities for Human Affairs](https://ntrs.nasa.gov/api/citations/19640053196/downloads/19640053196.pdf) `Academic Papers and Resources` *2026-12-25*
 - [The "losers of automation": A reservoir of votes for the radical right?](https://journals.sagepub.com/doi/pdf/10.1177/2053168018822395) `Academic Papers and Resources` *2026-12-25*
 - [Technological Chokepoints: How to Balance Resilience and Leverage in a Weaponised Economy](https://assets.ctfassets.net/75ila1cntaeh/3TqfdTsQJ2MSdvmAQRteRh/8ab18aeb9fbe1efa3a0403eb04410e26/4eYfjlqeBWD9QslCfdKS10--140421042026) `Academic Papers and Resources` *2026-12-25*
 - [The Vulnerable World Hypothesis](https://nickbostrom.com/papers/vulnerable.pdf) `Academic Papers and Resources` *2026-12-25*
-- [The Rabbit Calicivirus Disease (RCD) Saga: A biosecurity/bio-control fiasco](https://pce.parliament.nz/media/1fuo5zx1/calicivirus.pdf) `Academic Papers and Resources` *2026-12-25*
 - ["God has helped us, and so will AI": How the Terrorist Group Boko Haram Uses Frontier AI](https://casp.ac/__l5e/assets-v1/8e5796ad-c373-4dea-8470-466263cd2125/ai-enabled-terrorism-report.pdf) `Academic Papers and Resources` *2026-12-25*
 - [The Mirror Image in Soviet-American Relations](https://www.acsu.buffalo.edu/~fczagare/PSC%20504/Bronfenbrenner.pdf) `Academic Papers and Resources` *2026-12-25*
 - [Lawless Seas, Contested Shores: Piracy, Smuggling and the Scramble for Port Access in the Horn of Africa](https://www.iiss.org/globalassets/media-library---content--migration/files/research-papers/2026/horn-of-africa-report/lawless-seas_contested-shores---piracy_smuggling_and_the_scramble_for_port_access_in_the_horn_of_africa.pdf) `Academic Papers and Resources` *2026-12-25*
 - [Elite Misperceptions in Foreign Policy](https://doi.org/10.1017/S0007123426101495) `Academic Papers and Resources` *2026-12-25*
-- [A Latent Revolution? IS Affiliates' Limited Use of AI in Africa](https://www.cigionline.org/static/documents/A_Latent_Revolution_Warner.pdf) `Academic Papers and Resources` *2026-12-25*
-- [Guns For Hire: Private Security and Mercenary Industries in China and Russia](https://jamestown.org/guns-for-hire-private-security-and-mercenary-industries-in-china-and-russia) `Academic Papers and Resources` *2026-12-25*
+- [Technology and Courage](https://cseweb.ucsd.edu/~wgg/smli_ps-1.pdf) `Reads` *2026-12-25*
 - [The Straussian Moment](https://gwern.net/doc/politics/2007-thiel.pdf) `Reads` *2026-12-25*
 - [Theodore Roosevelt: An Autobiography](https://archive.org/details/theorooseauto00roosrich) `Reads` *2026-12-25*
-- [Technology and Courage](https://cseweb.ucsd.edu/~wgg/smli_ps-1.pdf) `Reads` *2026-12-25*
 - [From PSYOP to MindWar: The Psychology of Victory](https://archive.org/details/pdfy-Mv-q4qGq8_TBPcwL) `Weird` *2026-12-25*
 - [](https://pagedout.institute/download/PagedOut_010.pdf) `Academic Papers and Resources` *2026-12-24*
 - [A Sonnet for Another Machine | OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1) `Academic Papers and Resources` *2026-12-24*
@@ -57,21 +59,21 @@ Collection of places on the internet I enjoyed.
 - [Angels and AI - by Iris Chen - ChinaTalk](https://www.chinatalk.media/p/angels-and-ai) `Reads` *2026-12-12*
 - [Timeline of antibiotics - Wikipedia](https://en.wikipedia.org/wiki/Timeline_of_antibiotics) `Wikis` *2026-12-11*
 - [Introducing Theta](https://weightspacelabs.ai/theta) `Academic Papers and Resources` *2026-12-11*
-- [Why we duel - Works in Progress Magazine](https://worksinprogress.co/issue/why-we-duel) `Reads` *2026-12-11*
 - [Copper - Works in Progress Magazine](https://worksinprogress.co/issue/the-discovery-of-copper) `Reads` *2026-12-11*
-- [Why Did Big Pharmaceutical Companies Abandon Antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies) `Reads` *2026-12-11*
 - [Stolen ebike recovery, the FLIT way - FLIT](https://flit.bike/stolen-ebike-recovery-the-flit-way) `Reads` *2026-12-11*
+- [Why we duel - Works in Progress Magazine](https://worksinprogress.co/issue/why-we-duel) `Reads` *2026-12-11*
+- [Why Did Big Pharmaceutical Companies Abandon Antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies) `Reads` *2026-12-11*
 - [Beyond the Threshold - Cremieux Recueil](https://www.cremieux.xyz/p/beyond-the-threshold?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-12-11*
 - [Puzzles for Everyone - by Richard Y Chappell](https://www.goodthoughts.blog/p/puzzles-for-everyone) `Ideas` *2026-12-11*
-- [cohost! - @notable-trees](https://web.archive.org/web/20241103062442/https://cohost.org/notable-trees?page=0) `Museums - Indexers` *2026-12-11*
 - [Pipe Organ Database | Explore Historic Pipe Organs](https://pipeorgandatabase.org) `Museums - Indexers` *2026-12-11*
+- [cohost! - @notable-trees](https://web.archive.org/web/20241103062442/https://cohost.org/notable-trees?page=0) `Museums - Indexers` *2026-12-11*
 - [Gossip’s Web](https://gossipsweb.net) `Museums - Indexers` *2026-12-11*
 - [Webring](https://webring.xxiivv.com/#random) `Museums - Indexers` *2026-12-11*
 - [Allium House](https://allium.house) `Collectives and Magazines` *2026-12-11*
-- [Project EVE: Claude plays MMORPGs \ Anthropic](https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs) `Tech` *2026-12-10*
 - [In software, anime tits are actually a good sign | Vaxry's Blog](https://blog.vaxry.net/articles/2026-animeTits) `Tech` *2026-12-10*
-- [](http://samkriss.substack.com/p/dahls-chickens) `Reads` *2026-12-10*
+- [Project EVE: Claude plays MMORPGs \ Anthropic](https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs) `Tech` *2026-12-10*
 - [Evolution as Puppeteer - by Asimov Press and Niko McCarty](https://www.asimov.press/p/evolution-puppet?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-12-10*
+- [](http://samkriss.substack.com/p/dahls-chickens) `Reads` *2026-12-10*
 - [Does Claude’s Constitution mean anything? - by Henry Oliver](https://www.commonreader.co.uk/p/does-claudes-constitution-mean-anything#footnote-anchor-5) `Reads` *2026-12-10*
 - [Three Experiences I Didn’t Learn Anything From](https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-12-10*
 - [](https://everest-pipkin.com/#projects/desirepaths.html) `Arts` *2026-12-09*
@@ -79,51 +81,51 @@ Collection of places on the internet I enjoyed.
 - [The Man With a Thousand Speeding Tickets - Streetsblog New York City](https://nyc.streetsblog.org/2026/12/08/the-man-with-a-thousand-speeding-tickets) `Reads` *2026-12-09*
 - [Your World of Text](https://www.yourworldoftext.com) `Weird` *2026-12-09*
 - [flâneur · find your next rabbit hole](https://flaneur.sdan.io) `Museums - Indexers` *2026-12-09*
-- [river](https://river.maxbittker.com/?id=29123053) `Museums - Indexers` *2026-12-09*
 - [tilde.club users](https://tilde.club/users) `Museums - Indexers` *2026-12-09*
 - [readforever](https://readforever.sdan.io) `Museums - Indexers` *2026-12-09*
+- [river](https://river.maxbittker.com/?id=29123053) `Museums - Indexers` *2026-12-09*
 - [how to live like a cheap bastard in san francisco](https://aadillpickle.substack.com/p/how-to-live-like-a-cheap-bastard) `Ideas` *2026-12-08*
 - [Donald Knuth, Near The End — LessWrong](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) `Ideas` *2026-12-08*
-- [Democracy in America - Patrick Collison](https://patrickcollison.substack.com/p/democracy-in-america?r=bdhc9&utm_medium=ios&shareImageVariant=template_blur) `Reads` *2026-12-07*
 - [A Busy Person’s Guide to Disaster Preparation](https://firstscattering.com/p/a-busy-persons-guide-to-disaster?r=bdhc9&utm_medium=ios&shareImageVariant=template_blur&triedRedirect=true) `Reads` *2026-12-07*
+- [Democracy in America - Patrick Collison](https://patrickcollison.substack.com/p/democracy-in-america?r=bdhc9&utm_medium=ios&shareImageVariant=template_blur) `Reads` *2026-12-07*
 - [ecdlp.live — Daily Elliptic Curve Speedrun Leaderboard & Canary](https://ecdlp.live) `Tools and Interactive Websites` *2026-12-07*
-- [balltoss - comma.ai blog](https://blog.comma.ai/balltoss) `Tech` *2026-12-06*
 - [How I almost found the eMudhra d=4 Private Key - Hanno's blog](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) `Tech` *2026-12-06*
-- [Booby-trapping an LLM with weight-space tripwires · Deepak Singh](https://deepaksingh98.github.io/projects/safety-wire) `Tech` *2026-12-06*
 - [Inference Routing - by Eric Zhang - software notes](https://ss.ekzhang.com/p/inference-routing) `Tech` *2026-12-06*
-- [Your access has been blocked – The Atlantic](https://www.theatlantic.com/magazine/2027/01/hip-hop-subgenre-drill-rap-violence/689401/?gift=ce0caay4H2qbDQNu2b1YvyFi7ytb1-wUmVYnJ1grLDs&utm_source=copy-link&utm_medium=social&utm_campaign=share&__cf_chl_rt_tk=CgLKNWZBEx0lkPuCwRO6dv0ESCo5NRxUPEK7_i3bCn6eiNFymUKZ-INDDrdKHMaeJ8VyRabnJ-f4YmW_vNLvNqH2sP2uXvBtOuWw_-TnbXSqScoUcTeBQyc0SlQ7BzZCi7XBHY1uMnXySXECoVpy3q9vaNxRLEVORjWkV7Dp08qs0IZTJ-S5HtVSK6e5ASprTnk) `Reads` *2026-12-06*
+- [Booby-trapping an LLM with weight-space tripwires · Deepak Singh](https://deepaksingh98.github.io/projects/safety-wire) `Tech` *2026-12-06*
+- [balltoss - comma.ai blog](https://blog.comma.ai/balltoss) `Tech` *2026-12-06*
 - [Recortes 2026 - Javi Santana](https://javisantana.substack.com/p/recortes-2026?r=bdhc9&utm_medium=ios&shareImageVariant=template_blur) `Reads` *2026-12-06*
+- [Your access has been blocked – The Atlantic](https://www.theatlantic.com/magazine/2027/01/hip-hop-subgenre-drill-rap-violence/689401/?gift=ce0caay4H2qbDQNu2b1YvyFi7ytb1-wUmVYnJ1grLDs&utm_source=copy-link&utm_medium=social&utm_campaign=share&__cf_chl_rt_tk=CgLKNWZBEx0lkPuCwRO6dv0ESCo5NRxUPEK7_i3bCn6eiNFymUKZ-INDDrdKHMaeJ8VyRabnJ-f4YmW_vNLvNqH2sP2uXvBtOuWw_-TnbXSqScoUcTeBQyc0SlQ7BzZCi7XBHY1uMnXySXECoVpy3q9vaNxRLEVORjWkV7Dp08qs0IZTJ-S5HtVSK6e5ASprTnk) `Reads` *2026-12-06*
 - [Owls in Towels](https://owlsintowels.org) `Museums - Indexers` *2026-12-06*
 - [AI Agents Enable Mass Profiling](https://arxiv.org/html/2612.02638v1) `Academic Papers and Resources` *2026-12-04*
 - [The anatomy of continual learning — Amplify Partners](https://www.amplifypartners.com/blog-posts/the-anatomy-of-continual-learning) `Tech` *2026-12-04*
-- [I don’t expect superintelligence in 2027](https://blog.karthiktadepalli.com/p/asi-2027) `Tech` *2026-12-04*
 - [The bitter lesson for agent memory - Hatchery](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) `Tech` *2026-12-04*
+- [I don’t expect superintelligence in 2027](https://blog.karthiktadepalli.com/p/asi-2027) `Tech` *2026-12-04*
 - [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai) `Reads` *2026-12-04*
 - [UnWall | Read Full Articles Without Paywalls](https://unwall.app/elpais.com/opinion/2026-11-30/un-gobierno-para-50-millones.html) `Reads` *2026-12-04*
-- [Anthropic & OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) `Ideas` *2026-12-04*
 - [Avoiding embarrassment is getting expensive | Tornike Onoprishvili](https://tornikeo.com/avoiding-embarrassment) `Ideas` *2026-12-04*
+- [Anthropic & OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) `Ideas` *2026-12-04*
 - [Intro | What football will look like in the future](https://www.sbnation.com/a/17776-football/chapter-1) `Tools and Interactive Websites` *2026-12-04*
 - [Capital into Intelligence: how an AI data center gets built | datacenter.how](https://datacenter.how) `Tools and Interactive Websites` *2026-12-03*
 - [Radical Collectivism and Nudes Collide at a Berkeley Art School](https://www.coyotemedia.org/underpainting-collective-berkeley) `Reads` *2026-12-02*
-- [introducing dettato — kobimusic](https://kobi.music/research/dettato) `Tech` *2026-12-01*
 - [Swarm Scaling &mdash; Toby Ord](https://www.tobyord.com/writing/swarm-scaling) `Tech` *2026-12-01*
+- [introducing dettato — kobimusic](https://kobi.music/research/dettato) `Tech` *2026-12-01*
 - [Why did we wait so long for the bicycle?](https://blog.rootsofprogress.org/why-did-we-wait-so-long-for-the-bicycle) `Ideas` *2026-12-01*
 - [Claude and I Found a Dwarf Planet Candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) `Tech` *2026-11-30*
 - [Staring into the Singularity 1.2.5](https://web.archive.org/web/20070613184827/http://yudkowsky.net/singularity.html) `Tech` *2026-11-30*
-- [UnWall | Read Full Articles Without Paywalls](https://unwall.app/www.ft.com/content/290cc22b-83f4-442e-9470-c3f30f816239?syn-25a6b1a6=1) `Reads` *2026-11-30*
 - [How I took $200 -> $95k trading the weather in under 3 months](https://philiplesniak.substack.com/p/how-i-took-200-95k-trading-the-weather?r=bdhc9&utm_medium=ios) `Reads` *2026-11-30*
+- [UnWall | Read Full Articles Without Paywalls](https://unwall.app/www.ft.com/content/290cc22b-83f4-442e-9470-c3f30f816239?syn-25a6b1a6=1) `Reads` *2026-11-30*
 - [Freebiotics | Olivia Li](https://www.oliviali.me/freebiotics) `Ideas` *2026-11-30*
 - [Sci-Fi Idea Bank - Not Boring by Packy McCormick](https://www.notboring.co/p/sci-fi-idea-bank) `Museums - Indexers` *2026-11-30*
 - [](http://www.technovelgy.com) `Museums - Indexers` *2026-11-30*
-- [Zabibah and the King - Wikipedia](https://en.wikipedia.org/wiki/Zabibah_and_the_King) `Wikis` *2026-11-29*
-- [History of writing - Wikipedia](https://en.wikipedia.org/wiki/History_of_writing#Emergence) `Wikis` *2026-11-29*
 - [Human challenge study - Wikipedia](https://en.wikipedia.org/wiki/Human_challenge_study) `Wikis` *2026-11-29*
 - [God of the gaps - Wikipedia](https://en.wikipedia.org/wiki/God_of_the_gaps) `Wikis` *2026-11-29*
+- [Zabibah and the King - Wikipedia](https://en.wikipedia.org/wiki/Zabibah_and_the_King) `Wikis` *2026-11-29*
+- [History of writing - Wikipedia](https://en.wikipedia.org/wiki/History_of_writing#Emergence) `Wikis` *2026-11-29*
+- [SAVING THE WORLD - by vincent huang - a slice of my mind](https://mindslice.substack.com/p/saving-the-world) `Reads` *2026-11-29*
 - [Your Book Review: The Epic Of Gilgamesh](https://www.astralcodexten.com/p/your-book-review-the-epic-of-gilgamesh?hide_intro_popup=true) `Reads` *2026-11-29*
+- [Urban Dictionary: Pavloving](https://www.urbandictionary.com/define.php?term=Pavloving) `Reads` *2026-11-29*
 - [Country Review Post: Singapore - by Shaked Koplewitz](https://shakeddown.substack.com/p/country-review-post-singapore) `Reads` *2026-11-29*
 - [Your Book Review: The Tale Of Genji - by Scott Alexander](https://www.astralcodexten.com/p/your-book-review-the-tale-of-genji) `Reads` *2026-11-29*
-- [Urban Dictionary: Pavloving](https://www.urbandictionary.com/define.php?term=Pavloving) `Reads` *2026-11-29*
-- [SAVING THE WORLD - by vincent huang - a slice of my mind](https://mindslice.substack.com/p/saving-the-world) `Reads` *2026-11-29*
 - [Can you make omega-3 from mermaids? - by Jenni Juvonen](https://newquestiondetected.substack.com/p/can-you-make-omega-3-from-mermaids) `Ideas` *2026-11-29*
 - [I was wrong about global warming - by John Robert Thomason](https://www.theargumentmag.com/p/i-was-wrong-about-global-warming?utm_source=/inbox&utm_medium=reader2) `Reads` *2026-11-28*
 - [The Default System Is Patronage - by WSCFriedman](https://asourdays.substack.com/p/the-default-system-is-patronage?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-11-28*
@@ -151,13 +153,13 @@ Collection of places on the internet I enjoyed.
 - [My Empire of Dirt | the singularity is nearer](https://geohot.github.io/blog/jekyll/update/2026/11/17/my-empire-of-dirt.html) `Ideas` *2026-11-17*
 - [Mordechai Vanunu - Wikipedia](https://en.wikipedia.org/wiki/Mordechai_Vanunu#) `Wikis` *2026-11-16*
 - [Researchers track whole body movement with just a smartwatch | Cornell Chronicle](https://news.cornell.edu/stories/2026/11/researchers-track-whole-body-movement-just-smartwatch) `Tech` *2026-11-16*
-- [Neuron Lens](https://neuron-lens.com) `Tech` *2026-11-16*
 - [Building a Serverless ClickHouse - Jordi Villar](https://jordivillar.com/blog/building-a-serverless-clickhouse) `Tech` *2026-11-16*
+- [Neuron Lens](https://neuron-lens.com) `Tech` *2026-11-16*
 - [Chasing an audio artifact on power loss](https://subalpinecircuits.com/chasing-an-audio-artifact-on-power-loss) `Tech` *2026-11-15*
-- [Reyn — A language-steerable Melee player](https://www.frisson-labs.com/reyn) `Tech` *2026-11-14*
 - [End‑to‑End 4‑Bit Training - Thinking Machines Lab](https://thinkingmachines.ai/blog/end-to-end-4-bit-training) `Tech` *2026-11-14*
-- [LLM Colosseum](https://llm-colosseum.phospho.ai) `Tech` *2026-11-14*
 - [Scaling pre-training on Melee — Eric Gu](https://ericyuegu.com/hillclimbing-melee) `Tech` *2026-11-14*
+- [Reyn — A language-steerable Melee player](https://www.frisson-labs.com/reyn) `Tech` *2026-11-14*
+- [LLM Colosseum](https://llm-colosseum.phospho.ai) `Tech` *2026-11-14*
 - [Attention Required! | Cloudflare](https://www.newthingsunderthesun.com/pub/3wpc3plu/release/1) `Reads` *2026-11-14*
 - [Top Chinese Frontier AI Models Carry the Fingerprint of Export-Controlled NVIDIA Blackwell GPUs · Unemployment Labs](https://unemploymentlabs.com/checkpoint-forensics) `Tech` *2026-11-13*
 - [The Base Contagious Clouds - Will Savage](https://wavage.substack.com/p/the-base-contagious-clouds) `Reads` *2026-11-13*
@@ -168,11 +170,11 @@ Collection of places on the internet I enjoyed.
 - [The Local AI Opportunity](https://thesis.truffle.net/introduction) `Tech` *2026-11-10*
 - [Incident Report: October 21st Security Attack | Railway Blog](https://blog.railway.com/p/incident-report-october-security-incident) `Tech` *2026-11-10*
 - [UnWall | Read Full Articles Without Paywalls](https://unwall.app/www.404media.co/the-confessions-of-an-ai-fraud-kingpin-onlyfake-owner-nazarenko) `Tech` *2026-11-09*
-- [Is Half of China’s AI Making Slop? - by Zilan Qian](https://www.chinatalk.media/p/is-half-of-chinas-ai-making-slop?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-11-09*
 - [UnWall | Read Full Articles Without Paywalls](https://unwall.app/www.newyorker.com/culture/the-weekend-essay/good-enough-for-a-tuesday-night) `Reads` *2026-11-09*
 - [FAQ on LoadBear's Instrument of Precommitment](https://docs.google.com/document/d/1nRSRWbAqtC48rPv5NG6kzggL3HXSJ1O93jFn3fgu0Rs/mobilebasic) `Reads` *2026-11-09*
 - [UnWall | Read Full Articles Without Paywalls](https://unwall.app/www.newyorker.com/humor/shouts-murmurs/life-as-a-dc-insider-as-imagined-by-a-dc-outsider) `Reads` *2026-11-09*
 - [Why Democrats Can’t Quit the Spam](https://nymag.com/intelligencer/article/democratic-party-spam-text-emails-mothership-dnc-midterms.html?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6InFockpRTDR2Z08iLCJwIjoiL2ludGVsbGlnZW5jZXIvYXJ0aWNsZS9kZW1vY3JhdGljLXBhcnR5LXNwYW0tdGV4dC1lbWFpbHMtbW90aGVyc2hpcC1kbmMtbWlkdGVybXMuaHRtbCIsImV4cCI6MTc5NDkyMjc1NywiaWF0IjoxNzkzNzEzMTU3fQ.Zca8vf-EJ7n3WW_gDXfsb27fJJnI-mJEzMujDTKhp-c&utm_medium=gift_link_ios) `Reads` *2026-11-09*
+- [Is Half of China’s AI Making Slop? - by Zilan Qian](https://www.chinatalk.media/p/is-half-of-chinas-ai-making-slop?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-11-09*
 - [Is Andy Burnham a Cuckold? - HATE not Hope](https://hatenothope.substack.com/p/is-andy-burnham-a-cuckold) `Weird` *2026-11-09*
 - [Barriga Verde - Wikipedia, la enciclopedia libre](https://es.wikipedia.org/wiki/Barriga_Verde) `Wikis` *2026-11-08*
 - [Just a moment...](https://journals.sagepub.com/doi/10.1177/1043463107077384) `Academic Papers and Resources` *2026-11-08*
@@ -188,51 +190,51 @@ Collection of places on the internet I enjoyed.
 - [The Hitchhiker’s Guide to Training on Compute Islands | Core Automation](https://www.coreauto.com/hitchhikers-guide-to-training-on-compute-islands) `Academic Papers and Resources` *2026-11-06*
 - [Just a moment...](https://synthient.com/blog/the-internals-of-a-badbox-operation) `Tech` *2026-11-06*
 - [Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights](https://rikiyat.github.io/blog/weight-space-programming) `Tech` *2026-11-06*
-- [The Office of the Frontier - Colossus](https://colossus.com/article/michael-kratsios-office-frontier-ostp) `Reads` *2026-11-06*
 - [Claude Artifact](https://claude.ai/artifact/L8qsMc3SorytGW3LA81nYf) `Reads` *2026-11-06*
 - [Soviet Submitted Names - Behind the Name](https://www.behindthename.com/submit/names/usage/soviet) `Reads` *2026-11-06*
-- [Against the Victorians - Pimlico Journal](https://www.pimlicojournal.co.uk/p/against-the-victorians) `Reads` *2026-11-06*
+- [The Office of the Frontier - Colossus](https://colossus.com/article/michael-kratsios-office-frontier-ostp) `Reads` *2026-11-06*
 - [We already know what a world without work looks like](https://asteriskmag.substack.com/p/we-already-know-what-a-world-without) `Reads` *2026-11-06*
-- [Not Deciphering The Voynich Manuscript](https://goflaw.substack.com/p/not-deciphering-the-voynich-manuscript) `Reads` *2026-11-06*
 - [Natural Law Theory Is Obviously False](https://benthams.substack.com/p/natural-law-theory-is-obviously-false) `Reads` *2026-11-06*
+- [Not Deciphering The Voynich Manuscript](https://goflaw.substack.com/p/not-deciphering-the-voynich-manuscript) `Reads` *2026-11-06*
 - [The Closure of the Internet - by Arctotherium](https://arctotherium.substack.com/p/the-closure-of-the-internet) `Reads` *2026-11-06*
+- [Against the Victorians - Pimlico Journal](https://www.pimlicojournal.co.uk/p/against-the-victorians) `Reads` *2026-11-06*
 - [Just a moment...](https://medium.com/@stewart/we-dont-sell-saddles-here-4c59524d650d) `Ideas` *2026-11-06*
-- [](https://voynich.nu) `Weird` *2026-11-06*
 - [meow :3](https://swimming.fish) `Weird` *2026-11-06*
+- [](https://voynich.nu) `Weird` *2026-11-06*
 - [Progress on provable inference for large language models \ Anthropic](https://www.anthropic.com/research/provable-inference) `Tech` *2026-11-03*
 - [Quantity vs quality in pottery is a lie — LessWrong](https://www.lesswrong.com/posts/LrAqM4bGmAoA79rP3/quantity-vs-quality-in-pottery-is-a-lie) `Reads` *2026-11-03*
-- [Pray for Chaos | the singularity is nearer](https://geohot.github.io//blog/jekyll/update/2026/11/01/pray-for-chaos.html) `Reads` *2026-11-02*
 - [elpais.com](https://elpais.com/opinion/2026-11-02/un-estado-capaz.html) `Reads` *2026-11-02*
+- [Pray for Chaos | the singularity is nearer](https://geohot.github.io//blog/jekyll/update/2026/11/01/pray-for-chaos.html) `Reads` *2026-11-02*
 - [Stageshow](https://benji.org/stageshow) `Tech` *2026-11-01*
 - [Some Memories of Early Anthropic - by Ivan Vendrov](https://nothinghuman.substack.com/p/some-memories-of-early-anthropic) `Tech` *2026-11-01*
 - [20 years. 766 million files. Two Chameleons. - The Zamzar Blog](https://blog.zamzar.com/2026/10/30/20-years-766-million-files-two-chameleons) `Tech` *2026-11-01*
 - [Do the Math: How We Took Over ChatGPT Accounts - Parameter](https://www.parameter.ai/labs/we-found-a-gap-at-openai) `Tech` *2026-11-01*
-- [UnWall | Read Full Articles Without Paywalls](https://unwall.app/www.nytimes.com/2026/10/31/insider/the-times-decisions-alaska-senate-race-story.html) `Reads` *2026-11-01*
 - [Próspera's Stack - Limn](https://limn.press/article/prosperas-stack) `Reads` *2026-11-01*
-- [Assassins and the Strategy of the Underdog - Medievalists.net](https://www.medievalists.net/2025/09/assassins-and-the-strategy-of-the-underdog) `Reads` *2026-11-01*
 - [Welcome to the Orion's Arm Universe Project](https://www.orionsarm.com) `Reads` *2026-11-01*
 - [Your Book Review: The History And Adventures Of An Atom](https://www.astralcodexten.com/p/your-book-review-the-history-and?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-11-01*
+- [UnWall | Read Full Articles Without Paywalls](https://unwall.app/www.nytimes.com/2026/10/31/insider/the-times-decisions-alaska-senate-race-story.html) `Reads` *2026-11-01*
+- [Assassins and the Strategy of the Underdog - Medievalists.net](https://www.medievalists.net/2025/09/assassins-and-the-strategy-of-the-underdog) `Reads` *2026-11-01*
 - [El truco del acuerdo para rebajar la indemnización de despido.](https://laboro-spain.blogspot.com/2026/01/aceptar-acuerdo-despido.html?m=1) `Ideas` *2026-11-01*
 - [Don't ask to ask, just ask](https://dontasktoask.com) `Ideas` *2026-11-01*
 - [post-human humor - by Adam Aleksic - The Etymology Nerd](https://etymology.substack.com/p/post-human-humor?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-11-01*
 - [Resource Watch](https://resourcewatch.org/data/explore/cit01701-Travel-Time-to-Major-Cities?section=Discover&selectedCollection=&zoom=3&lat=0&lng=0&pitch=0&bearing=0&basemap=dark&labels=light&layers=%255B%257B%2522dataset%2522%253A%2522ccbcaf7b-1619-4298-8275-b135d1e8e04e%2522%252C%2522opacity%2522%253A1%252C%2522layer%2522%253A%2522d787d894-f7af-47c4-af0f-0849b06686ee%2522%257D%255D&aoi=&page=1&sort=most-viewed&sortDirection=-1) `Tools and Interactive Websites` *2026-11-01*
 - [Radiaverse – Global Radiation Map](https://radiaverse.com) `Tools and Interactive Websites` *2026-11-01*
 - [](https://enflujo.com) `Collectives and Magazines` *2026-11-01*
-- [Hospitalization: A Review — LessWrong](https://www.lesswrong.com/posts/5kSbx2vPTRhjiNHfe/hospitalization-a-review) `Reads` *2026-10-31*
-- [HISTORY LESSON: The upbringing of young Abe Lincoln | The Tribune](https://irontontribune.com/2019/04/17/history-lesson-the-upbringing-of-young-abe-lincoln) `Reads` *2026-10-31*
 - [Not a Meat Eater FAQ](https://www.erichgrunewald.com/posts/not-a-meat-eater-faq) `Reads` *2026-10-31*
+- [HISTORY LESSON: The upbringing of young Abe Lincoln | The Tribune](https://irontontribune.com/2019/04/17/history-lesson-the-upbringing-of-young-abe-lincoln) `Reads` *2026-10-31*
+- [Hospitalization: A Review — LessWrong](https://www.lesswrong.com/posts/5kSbx2vPTRhjiNHfe/hospitalization-a-review) `Reads` *2026-10-31*
 - [UnWall | Read Full Articles Without Paywalls](https://unwall.app/www.wsj.com/tech/apple-iphone-memory-chips-ai-c0084cc9?reflink=desktopwebshare_permalink&st=PStmix) `Reads` *2026-10-31*
-- [El marcador se ajusta solo - by Joan Tubau - Kapital](https://joantubau.substack.com/p/el-marcador-se-ajusta-solo?r=c1szx&utm_campaign=post&utm_medium=email) `Ideas` *2026-10-31*
-- [Digital minimalism](https://vitalik.eth.limo/general/2026/10/31/digital_minimalism.html) `Ideas` *2026-10-31*
-- [Capital Ownership Will Make You Go Crazy First](https://boundedlyrational.substack.com/p/capital-ownership-will-make-you-go?r=1vek9y&utm_medium=ios) `Ideas` *2026-10-31*
 - [Rule Thinkers In, Not Out — LessWrong](https://www.lesswrong.com/posts/u8GMcpEN9Z6aQiCvp/rule-thinkers-in-not-out) `Ideas` *2026-10-31*
+- [Capital Ownership Will Make You Go Crazy First](https://boundedlyrational.substack.com/p/capital-ownership-will-make-you-go?r=1vek9y&utm_medium=ios) `Ideas` *2026-10-31*
+- [Digital minimalism](https://vitalik.eth.limo/general/2026/10/31/digital_minimalism.html) `Ideas` *2026-10-31*
+- [El marcador se ajusta solo - by Joan Tubau - Kapital](https://joantubau.substack.com/p/el-marcador-se-ajusta-solo?r=c1szx&utm_campaign=post&utm_medium=email) `Ideas` *2026-10-31*
 - [Fastest Personality test](https://dynomight.net/mbti) `Tools and Interactive Websites` *2026-10-31*
-- [MINISTERIO DE CULTURA - Portal de Archivos Espa&ntilde;oles](https://pares.cultura.gob.es/catastro/servlets/ServletController) `Museums - Indexers` *2026-10-31*
 - [Reddit](https://www.reddit.com/r/slatestarcodex/comments/aoh607/examples_of_otherwise_good_scientists_who_were) `Museums - Indexers` *2026-10-31*
+- [MINISTERIO DE CULTURA - Portal de Archivos Espa&ntilde;oles](https://pares.cultura.gob.es/catastro/servlets/ServletController) `Museums - Indexers` *2026-10-31*
 - [](https://cs230.stanford.edu/projects_fall_2021/reports/103176936.pdf) `Academic Papers and Resources` *2026-10-30*
 - [i’m so bad at billiards that i ended up in the hyperbolic plane - YouTube](https://youtu.be/kL9BTbIGxLg) `Academic Papers and Resources` *2026-10-30*
-- [Learning To Play Settlers of Catan With Deep RL](https://settlers-rl.github.io) `Tech` *2026-10-30*
 - [jacob on X: "How I Built the Most AI-Pilled Company in the World" / X](https://x.com/jsnnsa/status/2115623382721126826?s=52) `Tech` *2026-10-30*
+- [Learning To Play Settlers of Catan With Deep RL](https://settlers-rl.github.io) `Tech` *2026-10-30*
 - [The Commanding Heights](https://commanding-heights.com) `Reads` *2026-10-30*
 - [Legal exploits may emerge at scale – Felix Ringe](https://www.felixringe.com/legal-exploits) `Ideas` *2026-10-30*
 - [Tasshin](https://tasshin.com) `Blogs` *2026-10-29*
@@ -241,24 +243,24 @@ Collection of places on the internet I enjoyed.
 - [Monstrous Times](https://monstroustimes.com) `Collectives and Magazines` *2026-10-29*
 - [Artificial Analysis v5 and the benchmarker's dilemma](https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-10-28*
 - [Europe’s Chip Gap - by Anton Leicht - Threading the Needle](https://writing.antonleicht.me/p/eurofab?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-10-28*
-- [Why Global Trepanation? - by Scott Alexander](https://www.astralcodexten.com/p/why-global-trepanation?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-28*
 - [Computer Chips Are the Most Magnificent Things Humanity Has Ever Made | The New Yorker](https://www.newyorker.com/magazine/2026/10/26/computer-chips-are-the-most-magnificent-things-weve-ever-made) `Reads` *2026-10-28*
+- [Why Global Trepanation? - by Scott Alexander](https://www.astralcodexten.com/p/why-global-trepanation?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-28*
+- [Biology is a Burrito — Asimov Press](https://press.asimov.com/books/burrito) `Reads` *2026-10-28*
 - [Most Intelligence Is Search - by Tomas Pueyo](https://unchartedterritories.tomaspueyo.com/p/most-intelligence-is-search-6a0?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-28*
 - [Do Prediction Markets Create Information?](https://nicholasdecker.substack.com/p/do-prediction-markets-create-information) `Reads` *2026-10-28*
-- [Biology is a Burrito — Asimov Press](https://press.asimov.com/books/burrito) `Reads` *2026-10-28*
 - [Young prudes - by Aria Schrecker and Works in Progress](https://www.worksinprogress.news/p/young-prudes?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-10-28*
 - [The catalogue of TON Telegram channels — Gram News](https://gramnews.org/channels) `Museums - Indexers` *2026-10-27*
 - [nadeko.net](https://nadeko.net) `Tech` *2026-10-26*
-- [Vercel Security Checkpoint](https://www.piratewires.com/p/inside-peter-thiels-nashville-antichrist) `Reads` *2026-10-26*
 - [“I Will Complain to the EU!” - by yixuan - ChinaTalk](https://www.chinatalk.media/p/workers-of-the-world-email-volkswagen?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-26*
 - [‘You Met Me at a Very Chinese Time in My Life’](https://www.welcomejpeg.com/p/you-met-me-at-a-very-chinese-time?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-26*
+- [Vercel Security Checkpoint](https://www.piratewires.com/p/inside-peter-thiels-nashville-antichrist) `Reads` *2026-10-26*
 - [hitogata](https://hitogata.neocities.org) `Blogs` *2026-10-25*
 - [“We should be more ambitious with the software we build”](https://danluu.com/ambitious/#fn:A) `Tech` *2026-10-25*
 - [I Did This Without Your Knowledge — LessWrong](https://www.lesswrong.com/posts/3375SZNGA5dKHQMie/i-did-this-without-your-knowledge) `Reads` *2026-10-25*
 - [Movies / TV / Anime • freemediaheckyeah](https://fmhy.net/video#live-sports) `Museums - Indexers` *2026-10-25*
 - [Just a moment...](https://www.cgdev.org/blog/20-aid-really-lost-corruption-zombie-statistics-and-their-sources) `Academic Papers and Resources` *2026-10-24*
-- [Security Through Binary Patching - pancake](https://trufae.substack.com/p/security-through-binary-patching) `Tech` *2026-10-24*
 - [How does Fable 5.1 hide messages in images? — LessWrong](https://www.lesswrong.com/posts/WHEQps5PK8LrrcTAb/how-does-fable-5-1-hide-messages-in-images) `Tech` *2026-10-24*
+- [Security Through Binary Patching - pancake](https://trufae.substack.com/p/security-through-binary-patching) `Tech` *2026-10-24*
 - [12 Axes — Free Political Test, Quiz & Compass Across 12 Axes](https://12axes.vercel.app/en) `Tools and Interactive Websites` *2026-10-24*
 - [neu. devices | Neutone](https://neutone.jp/neu) `Tools and Interactive Websites` *2026-10-24*
 - [Why Do AI Models Tell Left-Wing Voters to Support the Communist Party? AI Voting Advice in Japan’s 2026 General Election](https://andrewbenjaminhall.com/Miyazaki_Hall_Japan_AI.pdf) `Academic Papers and Resources` *2026-10-23*
@@ -276,17 +278,17 @@ Collection of places on the internet I enjoyed.
 - [The Real Development was the Friends We Made Along the Way | Oliver W. Kim](https://oliverwkim.com/Hirschman-Strategy) `Ideas` *2026-10-20*
 - [](https://www.oocities.org/spunk1111/clownpr.htm) `Weird` *2026-10-20*
 - [Alphonse Laurencic - Wikipedia](https://en.wikipedia.org/wiki/Alphonse_Laurencic) `Wikis` *2026-10-19*
-- [William Gibson and the trademarking of Cyberspace™](https://colo.to/cyberspace.html) `Reads` *2026-10-19*
-- [How Social Engineering Drives Technology](https://www.palladiummag.com/2020/05/28/how-social-engineering-drives-technology/?utm_source=substack&utm_medium=email) `Reads` *2026-10-19*
-- [Pliny the Younger - by Naomi Kanakia - Woman of Letters](https://www.woman-of-letters.com/p/pliny-the-younger?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-19*
 - [India's IT Tale: Part I](https://zosoproject.com/en/writings/en-india-i.html) `Reads` *2026-10-19*
+- [William Gibson and the trademarking of Cyberspace™](https://colo.to/cyberspace.html) `Reads` *2026-10-19*
+- [Pliny the Younger - by Naomi Kanakia - Woman of Letters](https://www.woman-of-letters.com/p/pliny-the-younger?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-19*
+- [How Social Engineering Drives Technology](https://www.palladiummag.com/2020/05/28/how-social-engineering-drives-technology/?utm_source=substack&utm_medium=email) `Reads` *2026-10-19*
 - [Claude, don’t touch my lump - by Adam Mastroianni](https://www.experimental-history.com/p/claude-dont-touch-my-lump?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-10-19*
 - [The DNS Museum](https://dns.museum) `Museums - Indexers` *2026-10-19*
 - [ETSO: Estilometría aplicada al Teatro del Siglo de Oro](https://etso.es) `Academic Papers and Resources` *2026-10-18*
-- [StarSkirmish Bench v0.2](https://starskirmish.com/bench/v0-2) `Tech` *2026-10-17*
-- [Giving Inngest's Queue a Bigger Brain (and a Backup Generator): Our Migration to FoundationDB, Part 1 - Inngest Blog](https://www.inngest.com/blog/migration-to-foundationdb-part-1?ref=blog-migration-to-foundationdb-part-2) `Tech` *2026-10-17*
-- [threat-research/indicators/meta-h2-2026-russia-cib-based-network-2.md at main · facebook/threat-research · GitHub](https://github.com/facebook/threat-research/blob/main/indicators/meta-h2-2026-russia-cib-based-network-2.md) `Tech` *2026-10-17*
 - [Microck - tools for AI agents and developers](https://micr.dev/en) `Tech` *2026-10-17*
+- [StarSkirmish Bench v0.2](https://starskirmish.com/bench/v0-2) `Tech` *2026-10-17*
+- [threat-research/indicators/meta-h2-2026-russia-cib-based-network-2.md at main · facebook/threat-research · GitHub](https://github.com/facebook/threat-research/blob/main/indicators/meta-h2-2026-russia-cib-based-network-2.md) `Tech` *2026-10-17*
+- [Giving Inngest's Queue a Bigger Brain (and a Backup Generator): Our Migration to FoundationDB, Part 1 - Inngest Blog](https://www.inngest.com/blog/migration-to-foundationdb-part-1?ref=blog-migration-to-foundationdb-part-2) `Tech` *2026-10-17*
 - [To Those Arriving Soon &mdash; Dear Aliens](https://www.dearaliens.net/winners/first.html) `Reads` *2026-10-17*
 - [](https://i.smitop.com/concise-research-roadmap.pdf) `Ideas` *2026-10-17*
 - [raceday.gg](https://raceday.gg) `Tools and Interactive Websites` *2026-10-17*
@@ -299,8 +301,8 @@ Collection of places on the internet I enjoyed.
 - [about](https://taylor.town/about) `Blogs` *2026-10-16*
 - [Writing - Jordan Gonen](https://jordangonen.com/writing) `Blogs` *2026-10-16*
 - [Daniel Temkin | Folders Language](https://danieltemkin.com/esolangs/folders) `Tech` *2026-10-16*
-- [The Economic Complexity of the Western Roman Empire – Michele Coscia](https://www.michelecoscia.com/?p=2613) `Reads` *2026-10-16*
 - [nytimes.com](https://www.nytimes.com/2026/10/15/opinion/interesting-times-dwarkes-patel-tyler-cowen.html) `Reads` *2026-10-16*
+- [The Economic Complexity of the Western Roman Empire – Michele Coscia](https://www.michelecoscia.com/?p=2613) `Reads` *2026-10-16*
 - [The insider trading you're allowed to do — Coached Weekly](https://coached.com/essays/the-insider-trading-youre-allowed-to-do) `Ideas` *2026-10-16*
 - [Kit Digital en cifras: ayudas, agentes y fondos | ADAS](https://adases.es/datos) `Tools and Interactive Websites` *2026-10-16*
 - [Claude Artifact](https://claude.ai/public/artifacts/b0e14755-0bd9-4da6-8175-ce3f47a3242a) `Weird` *2026-10-16*
@@ -317,13 +319,13 @@ Collection of places on the internet I enjoyed.
 - [Your Game Is A Harness - kyle kukshtel's website](https://kylekukshtel.com/ai-harness-engineering-game-development-claude-code) `Tech` *2026-10-14*
 - [Under the hood, off the hot path: how D1 scales to millions of databases | Cloudflare Blog](https://blog.cloudflare.com/d1-control-plane) `Tech` *2026-10-14*
 - [The Tragedy of 3D XPoint (AKA Intel Optane AKA Micron QuantX)](https://irrationalanalysis.substack.com/p/the-tragedy-of-3d-xpoint-aka-intel?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-10-14*
-- [How many shots are in the average movie today?](https://stephenfollows.com/p/how-many-shots-are-in-the-average) `Reads` *2026-10-14*
 - [vyvanse any% - by Celeste 🌱 - celeste-land](https://ceselder.substack.com/p/vyvanse-any?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-14*
-- [Species Have Blurry Boundaries](https://www.asimov.press/p/blurry?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-14*
+- [How many shots are in the average movie today?](https://stephenfollows.com/p/how-many-shots-are-in-the-average) `Reads` *2026-10-14*
 - [The fox in liberalism’s henhouse - by Matthew Yglesias](https://www.theargumentmag.com/p/the-fox-in-liberalisms-henhouse-38e?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-14*
+- [Species Have Blurry Boundaries](https://www.asimov.press/p/blurry?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-14*
 - [Esbozo de un plan para la España del futuro](https://lapromesageneracional.substack.com/p/esbozo-de-un-plan-para-la-espana?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-14*
-- [Your prompt… plus everything you've ever (publicly) written — LessWrong](https://www.lesswrong.com/posts/STBuKAX9kkMJunErA/your-prompt-plus-everything-you-ve-ever-publicly-written) `Ideas` *2026-10-14*
 - [How to be more ambitious: A tutorial for humans with models](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/#depth) `Ideas` *2026-10-14*
+- [Your prompt… plus everything you've ever (publicly) written — LessWrong](https://www.lesswrong.com/posts/STBuKAX9kkMJunErA/your-prompt-plus-everything-you-ve-ever-publicly-written) `Ideas` *2026-10-14*
 - [Vercel Security Checkpoint](https://reforma-digital.es) `Tools and Interactive Websites` *2026-10-14*
 - [About Me](https://felixrieseberg.com/about-me) `Tools and Interactive Websites` *2026-10-14*
 - [XY Music](https://music.xy.dev) `Tools and Interactive Websites` *2026-10-14*
@@ -338,28 +340,28 @@ Collection of places on the internet I enjoyed.
 - [Platinum Jazz - Wikipedia](https://en.wikipedia.org/wiki/Platinum_Jazz) `Wikis` *2026-10-11*
 - [Bernd and Hilla Becher - Wikipedia](https://en.wikipedia.org/wiki/Bernd_and_Hilla_Becher) `Wikis` *2026-10-11*
 - [All Souls College, Oxford - Wikipedia](https://en.wikipedia.org/wiki/All_Souls_College,_Oxford) `Wikis` *2026-10-11*
-- [An Experiment in AI Peer Review - by Kevin Munger](https://kevinmunger.substack.com/p/an-experiment-in-ai-peer-review?utm_source=%2Finbox&utm_medium=reader2) `Academic Papers and Resources` *2026-10-11*
 - [](http://arxiv.org/abs/2008.13321) `Academic Papers and Resources` *2026-10-11*
+- [An Experiment in AI Peer Review - by Kevin Munger](https://kevinmunger.substack.com/p/an-experiment-in-ai-peer-review?utm_source=%2Finbox&utm_medium=reader2) `Academic Papers and Resources` *2026-10-11*
 - [Linking Past to Present: Discovering Style in Two Centuries of Architecture: : Projects: IU Computer Vision Lab: Indiana University](https://vision.luddy.iu.edu/projects/general-papers/linking-past-to-present.html) `Academic Papers and Resources` *2026-10-11*
 - [](https://graphics.cs.cmu.edu/projects/whatMakesParis) `Academic Papers and Resources` *2026-10-11*
+- [Yufeng Zhao](https://www.yufengzhao.com) `Arts` *2026-10-11*
 - [santisima virgen maria + la verbena de la paloma siglo xxx TOUR !!!! – will post here some stuff during the tour, pondremos aqui movidas durante el tour](https://svmtour.wordpress.com) `Arts` *2026-10-11*
 - [The Architects of the Next Musical Disruption](https://www.welcomejpeg.com/p/the-architects-of-the-next-musical?utm_source=ig&utm_medium=social&utm_content=link_in_bio) `Arts` *2026-10-11*
 - [Bernd & Hilla Becher | Fraenkel Gallery](https://fraenkelgallery.com/artists/bernd-and-hilla-becher) `Arts` *2026-10-11*
 - [jenny odell • satellite collections](https://www.jennyodell.com/satellite.html) `Arts` *2026-10-11*
 - [jenny odell • projects](https://www.jennyodell.com/projects.html) `Arts` *2026-10-11*
 - [jenny odell • where was it made?](https://www.jennyodell.com/wherewasitmade/index.html) `Arts` *2026-10-11*
-- [Yufeng Zhao](https://www.yufengzhao.com) `Arts` *2026-10-11*
 - [I don't need a website](https://www.idontneedawebsite.us) `Arts` *2026-10-11*
 - [Honey, I Looked at the Data of a Frontier Benchmark and Found some Issues: Porting Agents' Last Exam Linux CLI subset to Verifiers v1 – sankalp's blog](https://sankalp.bearblog.dev/porting-ale-linux-cli-i-looked-at-the-data-of-a-frontier-benchmark-and-found-some-issues) `Tech` *2026-10-11*
-- [What if dictators never died? - by Jerusalem Demsas](https://www.theargumentmag.com/p/what-if-dictators-never-died?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-11*
 - [What does “Land supply is fixed” really mean?](https://blog.landeconomics.org/p/is-land-supply-fixed-part-1-the-netherlands?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-11*
+- [What if dictators never died? - by Jerusalem Demsas](https://www.theargumentmag.com/p/what-if-dictators-never-died?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-11*
 - [Rationalists Are Probably Less Kinky - by Aella](https://aella.substack.com/p/rationalists-are-probably-less-kinky?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-11*
 - [Searchable.City](https://searchable.city) `Tools and Interactive Websites` *2026-10-11*
 - [about - all text in nyc](https://alltext.nyc/about) `Tools and Interactive Websites` *2026-10-11*
 - [Banner Depot 2000](https://www.banner-depot-2000.net) `Museums - Indexers` *2026-10-11*
+- [Telegram Desktop: one-click account takeover via IPC injection | beaksec](https://beaksec.github.io/posts/telegram-desktop-one-click-account-takeover) `Tech` *2026-10-10*
 - [What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI | What's new](https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai) `Tech` *2026-10-10*
 - [Building China’s Two Starlinks - by Paddy Stephens](https://www.chinatalk.media/p/building-chinas-two-starlinks?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-10-10*
-- [Telegram Desktop: one-click account takeover via IPC injection | beaksec](https://beaksec.github.io/posts/telegram-desktop-one-click-account-takeover) `Tech` *2026-10-10*
 - [The Lightbulb Computer: Reimagining Spatial & Ambient Computing with Projectors](https://lightbulbcomputer.com) `Tech` *2026-10-10*
 - [Mosquitoes are a choice](https://www.worksinprogress.news/p/you-can-just-eradicate-things?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-10*
 - [ascii.rest: animated ascii art for web pages, by @bas3line](https://ascii.rest) `Tools and Interactive Websites` *2026-10-10*
@@ -376,25 +378,25 @@ Collection of places on the internet I enjoyed.
 - [Instrumental convergence - Wikipedia](https://en.wikipedia.org/wiki/Instrumental_convergence) `Wikis` *2026-10-07*
 - [Évariste Galois - Wikipedia](https://en.wikipedia.org/wiki/%C3%89variste_Galois) `Wikis` *2026-10-07*
 - [](https://ideas.repec.org/a/eee/intell/v99y2023ics0160289623000491.html) `Academic Papers and Resources` *2026-10-07*
-- [China’s AI Safety Money Problem - by Nick Corvino](https://www.chinatalk.media/p/chinas-ai-safety-money-problem?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-10-07*
-- [How many AI agents could we run? | Epoch AI](https://epoch.ai/publications/estimating-the-agent-population) `Tech` *2026-10-07*
 - [AirVPN](https://airvpn.org/aboutus) `Tech` *2026-10-07*
 - [hallerite/posts/on-the-nature-of-the-swarm/](https://hallerite.com/posts/on-the-nature-of-the-swarm) `Tech` *2026-10-07*
+- [China’s AI Safety Money Problem - by Nick Corvino](https://www.chinatalk.media/p/chinas-ai-safety-money-problem?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-10-07*
+- [How many AI agents could we run? | Epoch AI](https://epoch.ai/publications/estimating-the-agent-population) `Tech` *2026-10-07*
 - [How to Unclench | Jonny Miller](https://howtounclench.com) `Reads` *2026-10-07*
+- [‘It could knock a whole street down’: the art of defusing a second world war bomb | Defence policy | The Guardian](https://www.theguardian.com/news/ng-interactive/2026/oct/06/it-could-knock-a-whole-street-down-the-art-of-defusing-a-second-world-war-bomb) `Reads` *2026-10-07*
 - [](https://syllabus.pirate.care/library/Porpentine/Hot%20Allostatic%20Load%20%28410%29/Hot%20Allostatic%20Load%20-%20Porpentine.pdf) `Reads` *2026-10-07*
 - [An Open Letter to Scott Alexander - Quillette’s Substack](https://quillette.substack.com/p/an-open-letter-to-scott-alexander) `Reads` *2026-10-07*
 - [How to make more prodigies - Seeds of Science](https://www.theseedsofscience.pub/p/how-to-make-more-prodigies?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-07*
 - [](http://homosabiens.substack.com/p/you-are-the-deer-in-the-subway?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-07*
-- [‘It could knock a whole street down’: the art of defusing a second world war bomb | Defence policy | The Guardian](https://www.theguardian.com/news/ng-interactive/2026/oct/06/it-could-knock-a-whole-street-down-the-art-of-defusing-a-second-world-war-bomb) `Reads` *2026-10-07*
 - [Pirate Care - Pirate Care](https://syllabus.pirate.care) `Collectives and Magazines` *2026-10-07*
 - [Language-agnostic BERT Sentence Embedding - ACL Anthology](https://aclanthology.org/2022.acl-long.62) `Academic Papers and Resources` *2026-10-06*
 - [radio braquage](https://radio.braquage.fun) `Arts` *2026-10-06*
-- [Every Millisecond Counts - Jordi Villar](https://jordivillar.com/blog/every-millisecond-counts) `Tech` *2026-10-06*
-- [Dust: Pretraining Transformers Without Backpropagation](https://qlabs.sh/research/dust) `Tech` *2026-10-06*
 - [I handed the epoll UAF to an agent](https://guysrd.github.io/epoll-uaf-agent) `Tech` *2026-10-06*
-- [Just a moment...](https://dispatch-media.com/will-bitcoin-fc-reach-the-premier-league/?ref=dispatch-articles-newsletter) `Reads` *2026-10-06*
+- [Dust: Pretraining Transformers Without Backpropagation](https://qlabs.sh/research/dust) `Tech` *2026-10-06*
+- [Every Millisecond Counts - Jordi Villar](https://jordivillar.com/blog/every-millisecond-counts) `Tech` *2026-10-06*
 - [Un desahucio, dos decretos-ley, cero viviendas](https://lapromesageneracional.substack.com/p/un-desahucio-dos-decretos-ley-cero) `Reads` *2026-10-06*
 - [The History of the Bloomberg Terminal - IEEE Spectrum](https://spectrum.ieee.org/bloomberg-terminal) `Reads` *2026-10-06*
+- [Just a moment...](https://dispatch-media.com/will-bitcoin-fc-reach-the-premier-league/?ref=dispatch-articles-newsletter) `Reads` *2026-10-06*
 - [Example.com Just Launched The Biggest Redesign In Decades | DebugBear](https://www.debugbear.com/blog/example-dot-com-redesign-history) `Museums - Indexers` *2026-10-06*
 - [The Tao Of Backup](http://www.taobackup.com/index.html) `Tech` *2026-10-05*
 - [On Social Reality in China — LessWrong](https://www.lesswrong.com/posts/b5cSYh4emQb2qrGmK/on-social-reality-in-china) `Reads` *2026-10-05*
@@ -403,26 +405,26 @@ Collection of places on the internet I enjoyed.
 - [Who Wrote Elizabeth I’s Most Scathing Letters? — Smithsonian](https://www.smithsonianmag.com/history/who-wrote-elizabeth-is-most-scathing-letters-new-research-suggests-the-tudor-queens-male-secretaries-revised-her-correspondence-to-emphasize-her-temper-180989565) `Reads` *2026-10-03*
 - [The Arena for Accountable Predictions - Long Bets](https://longbets.org) `Tools and Interactive Websites` *2026-10-03*
 - [EXTRA BIG ASS INTELLIGENCE™ — Federally Mandated Super Intelligence (SI)](https://www.extrabigassintelligence.com) `Weird` *2026-10-03*
-- [Using Opus 5.5 to discover a new eyewitness record of the dodo](https://resobscura.substack.com/p/using-opus-55-to-discover-a-new-eyewitness) `Reads` *2026-10-02*
 - [Coming to America: Nubank's David Vélez - Colossus](https://colossus.com/article/david-velez-nubank) `Reads` *2026-10-02*
 - [The ugliest face in Britain — Dispatch](https://dispatch-media.com/the-ugliest-face-in-britain/?ref=dispatch-articles-newsletter) `Reads` *2026-10-02*
-- [RIP, vector database](https://turbopuffer.com/blog/rip-vector-database) `Tech` *2026-10-01*
+- [Using Opus 5.5 to discover a new eyewitness record of the dodo](https://resobscura.substack.com/p/using-opus-55-to-discover-a-new-eyewitness) `Reads` *2026-10-02*
 - [Agentic Hacks, Real Proofs: Inside Google's PageBreak Project](https://blog.google/security/agentic-hacks-real-proofs-inside-googles-pagebreak-project) `Tech` *2026-10-01*
-- [On Injuries](https://lindynewsletter.beehiiv.com/p/on-injuries?utm_source=lindynewsletter.beehiiv.com&utm_medium=newsletter&utm_campaign=on-injuries) `Reads` *2026-10-01*
-- [The Specter Of Neuralese - by Scott Alexander](https://www.astralcodexten.com/p/the-specter-of-neuralese?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-01*
+- [RIP, vector database](https://turbopuffer.com/blog/rip-vector-database) `Tech` *2026-10-01*
 - [How Japan’s Geography Determined Its History](https://unchartedterritories.tomaspueyo.com/p/how-japans-geography-determined-its?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-01*
 - [Where Do the Children Play? - Seeds of Science](https://www.theseedsofscience.pub/p/where-do-the-children-play?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-01*
+- [The Specter Of Neuralese - by Scott Alexander](https://www.astralcodexten.com/p/the-specter-of-neuralese?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-10-01*
+- [On Injuries](https://lindynewsletter.beehiiv.com/p/on-injuries?utm_source=lindynewsletter.beehiiv.com&utm_medium=newsletter&utm_campaign=on-injuries) `Reads` *2026-10-01*
 - [Q2 2026 Drive Stats: Hard Drive Failure Rates](https://www.backblaze.com/blog/backblaze-drive-stats-for-q2-2026) `Tech` *2026-09-30*
-- [Most data centers refusing to say how much water, electricity they use | NL Times](https://nltimes.nl/2026/09/30/data-centers-refusing-say-much-water-electricity-use) `Ideas` *2026-09-30*
 - [Post Capitalism | the singularity is nearer](https://geohot.github.io//blog/jekyll/update/2026/09/29/post-capitalism.html) `Ideas` *2026-09-30*
-- [How far behind Nvidia is Huawei?](https://epochai.substack.com/p/how-far-behind-nvidia-is-huawei?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-09-28*
+- [Most data centers refusing to say how much water, electricity they use | NL Times](https://nltimes.nl/2026/09/30/data-centers-refusing-say-much-water-electricity-use) `Ideas` *2026-09-30*
 - [EXTREME SERVER SIDE RENDERING | The Cat House](https://www.scd31.com/posts/extreme-server-side-rendering?utm_source=jrdi&utm_medium=email&utm_campaign=2026w38-622e) `Tech` *2026-09-28*
-- [Secure Acceleration: A Cyberdefense Strategy for Superintelligence](https://secureacceleration.com) `Tech` *2026-09-28*
+- [How far behind Nvidia is Huawei?](https://epochai.substack.com/p/how-far-behind-nvidia-is-huawei?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-09-28*
 - [archive.today is directing a DDOS attack against my blog – Gyrovague](https://gyrovague.com/2026/02/01/archive-today-is-directing-a-ddos-attack-against-my-blog/#comments) `Tech` *2026-09-28*
+- [Secure Acceleration: A Cyberdefense Strategy for Superintelligence](https://secureacceleration.com) `Tech` *2026-09-28*
+- [Owed a billion dollars in NVDA stock](https://colo.to/nvidia-stock-narrative.html#fn3) `Reads` *2026-09-28*
 - [A Brief History of the RAND Corporation | RAND](https://www.rand.org/about/history.html) `Reads` *2026-09-28*
 - [How fast escalators move, city by city · The Basin](https://basin.la/articles/ninety-feet-a-minute.html) `Reads` *2026-09-28*
 - [La impublicable historia del rey de los saltadores de ‘paywalls’ | Letras Libres](https://letraslibres.com/ciencia-y-tecnologia/la-impublicable-historia-del-rey-de-los-saltadores-de-paywalls/16/06/2026) `Reads` *2026-09-28*
-- [Owed a billion dollars in NVDA stock](https://colo.to/nvidia-stock-narrative.html#fn3) `Reads` *2026-09-28*
 - [Letras Libres](https://letraslibres.com) `Collectives and Magazines` *2026-09-28*
 - [Typefoundry: Long s](https://typefoundry.blogspot.com/2008/01/long-s.html?utm_source=chatgpt.com) `Reads` *2026-09-27*
 - [Wikipedia:Entradas de Gallegos. Quién es quien en la Galicia del siglo XXI - Wikipedia, a enciclopedia libre](https://gl.wikipedia.org/wiki/Wikipedia:Entradas_de_Gallegos._Qui%C3%A9n_es_quien_en_la_Galicia_del_siglo_XXI) `Wikis` *2026-09-26*
@@ -430,15 +432,15 @@ Collection of places on the internet I enjoyed.
 - [SciUniverse — C5R](https://c5r.net/sciuniverse) `Tech` *2026-09-26*
 - [Bohemian Grove - Wikipedia](https://en.wikipedia.org/wiki/Bohemian_Grove) `Wikis` *2026-09-25*
 - [Swarm Scaling — LessWrong](https://www.lesswrong.com/posts/6cb7qd3RSkgnviCpf/swarm-scaling) `Tech` *2026-09-25*
-- [Does Georgism Work? Five Years Later - by Scott Alexander](https://www.astralcodexten.com/p/does-georgism-work-five-years-later?utm_source=substack&utm_campaign=post_embed&utm_medium=web&embedding_publication_id=672686) `Reads` *2026-09-25*
 - [Why is the human body so crap except for the liver?](https://dynomight.substack.com/p/liver) `Reads` *2026-09-25*
-- [The Effect of CRTs on Pixel Art | datagubbe.se](https://datagubbe.se/crt) `Tech` *2026-09-24*
+- [Does Georgism Work? Five Years Later - by Scott Alexander](https://www.astralcodexten.com/p/does-georgism-work-five-years-later?utm_source=substack&utm_campaign=post_embed&utm_medium=web&embedding_publication_id=672686) `Reads` *2026-09-25*
 - [Pretraining progress is mostly coming from data](https://www.dwarkesh.com/p/pretraining-progress-is-mostly-data) `Tech` *2026-09-24*
+- [The Effect of CRTs on Pixel Art | datagubbe.se](https://datagubbe.se/crt) `Tech` *2026-09-24*
 - [Modern Software Factory Architecture and Agentic Workflows | Warp](https://www.warp.dev/articles/modern-software-factory-architecture) `Tech` *2026-09-24*
-- [Literary Hub &raquo; A Necessary History of the Oddest Letter: W](https://lithub.com/a-necessary-history-of-the-oddest-letter-w) `Reads` *2026-09-24*
 - [The Library of Babel — Jorge Luis Borges (PDF)](https://maskofreason.wordpress.com/wp-content/uploads/2011/02/the-library-of-babel-by-jorge-luis-borges.pdf) `Reads` *2026-09-24*
-- [Welcome to nginx](https://archive.ph/OMZ9R) `Reads` *2026-09-24*
+- [Literary Hub &raquo; A Necessary History of the Oddest Letter: W](https://lithub.com/a-necessary-history-of-the-oddest-letter-w) `Reads` *2026-09-24*
 - [We've saved the world before: what the ozone hole teaches us about AI — LessWrong](https://www.lesswrong.com/posts/zxXPEtSSSEdwpjopb/we-ve-saved-the-world-before-what-the-ozone-hole-teaches-us) `Reads` *2026-09-24*
+- [Welcome to nginx](https://archive.ph/OMZ9R) `Reads` *2026-09-24*
 - [How the pieces of an AI product fit together](https://jaumeivars.com) `Blogs` *2026-09-23*
 - [How SpaceXAI is using Grok Bot to scale customer support | SpaceXAI](https://x.ai/news/grok-bot-customer-support) `Tech` *2026-09-23*
 - [Meet Stripe's Knowledge AI Platform | Stripe Dot Dev Blog](https://stripe.dev/blog/meet-stripes-knowledge-ai-platform) `Tech` *2026-09-23*
@@ -449,9 +451,9 @@ Collection of places on the internet I enjoyed.
 - [The Farnese letter | Simon Klee](https://simonklee.dk/farnese-letter) `Tech` *2026-09-21*
 - [Michael Noukhovitch - Blog](https://mnoukhov.github.io/posts/ngu) `Tech` *2026-09-21*
 - [PaperTok](https://papertok.app/feed) `Tools and Interactive Websites` *2026-09-21*
+- [You could have built Jev | sgnt.ai](https://sgnt.ai/p/jev) `Tech` *2026-09-19*
 - [Saving another 100TB of RAM with math (and Rust) | Cloudflare Blog](https://blog.cloudflare.com/saving-100-tb-of-ram-with-math) `Tech` *2026-09-19*
 - [the senior engineer death spiral • Solving the decision problem](https://sunilpai.dev/posts/the-senior-engineer-death-spiral) `Tech` *2026-09-19*
-- [You could have built Jev | sgnt.ai](https://sgnt.ai/p/jev) `Tech` *2026-09-19*
 - [GPT-6 Astra Solves a WWI German Radio Cipher - prinz](https://www.prinzai.com/p/gpt-6-astra-solves-a-wwi-german-radio) `Reads` *2026-09-19*
 - [How Texas’s "Secret Tax" Hurts Taxpayers - by Lars Doucet](https://open.substack.com/pub/progressandpoverty/p/how-texass-secret-tax-hurts-taxpayers?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-09-19*
 - [San Francisco Onion Futures Company](https://onionfutures.com) `Ideas` *2026-09-19*
@@ -460,14 +462,14 @@ Collection of places on the internet I enjoyed.
 - [why I can't stop thinking about Papua New Guinea and what I think everyone should know about it](https://notnottalmud.substack.com/p/why-i-cant-stop-thinking-about-papua) `Reads` *2026-09-15*
 - [Reviewing Signal’s Cryptography, Part 3 - Dhole Moments](https://soatok.blog/signal-crypto-review-2025-part-3) `Tech` *2026-09-14*
 - [Welcome to nginx](https://archive.ph/9V8lf) `Reads` *2026-09-14*
+- [Lessons From 5 Years of ClickHouse® Clusters | Tinybird](https://www.tinybird.co/blog/what-i-learned-operating-clickhouse-part-ii) `Tech` *2026-09-12*
 - [Smooth Exponentials for Robotics | Eric Jang](https://evjang.com/2026/09/10/smooth-exponential.html) `Tech` *2026-09-12*
 - [5 Years Running Petabyte-Scale ClickHouse® | Tinybird](https://www.tinybird.co/blog/what-i-learned-operating-clickhouse) `Tech` *2026-09-12*
-- [Lessons From 5 Years of ClickHouse® Clusters | Tinybird](https://www.tinybird.co/blog/what-i-learned-operating-clickhouse-part-ii) `Tech` *2026-09-12*
 - [A Severe Misalignment of AI in Mathematics | What's new](https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics) `Reads` *2026-09-12*
 - [Where Has Construction Automation Been Successful?](https://open.substack.com/pub/constructionphysics/p/where-has-construction-automation?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-09-12*
 - [God Help Us, Let’s Try To Learn About Mechanistic Interpretability Techniques](https://open.substack.com/pub/astralcodexten/p/god-help-us-lets-try-to-learn-about?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-09-11*
-- [Chasing Speed of Light on TPU v6e | Sail Research](https://www.sailresearch.com/blog/tpu-v6e-gemma) `Tech` *2026-09-10*
 - [How We Built Safety Into Muse | Meta AI Research](https://research.meta.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse#hatch-name-footnote-reference) `Tech` *2026-09-10*
+- [Chasing Speed of Light on TPU v6e | Sail Research](https://www.sailresearch.com/blog/tpu-v6e-gemma) `Tech` *2026-09-10*
 - [The King of Unitree - ChinaTalk](https://open.substack.com/pub/chinatalk/p/the-king-of-unitree?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-09-10*
 - [Can Taiwan Build Drones? - by Ethan Kessler - ChinaTalk](https://open.substack.com/pub/chinatalk/p/can-taiwan-build-drones?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-09-10*
 - [Relativity Park: Walking Speed of Light](https://rivendell.dmitrybrant.com/relativity) `Tools and Interactive Websites` *2026-09-10*
@@ -477,18 +479,18 @@ Collection of places on the internet I enjoyed.
 - [The Decade of Decline in Seattle Public Schools](https://www.educationprogress.org/p/the-decade-of-decline-in-seattle?triedRedirect=true) `Reads` *2026-09-08*
 - [An alien mind | OpenAI](https://openai.com/index/an-alien-mind) `Tech` *2026-09-07*
 - [Exploring Speculative Decoding in vLLM on AMD GPUs | vLLM Blog](https://vllm.ai/blog/2026-08-23-speculative-decoding-amd-gpus) `Tech` *2026-09-07*
-- [The Rise and Fall of Crime - by Nicholas Decker](https://nicholasdecker.substack.com/p/the-rise-and-fall-of-crime?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-09-07*
 - [Contra Benn Jordan, data center (and all) sub-audible infrasound issues are fake](https://blog.andymasley.com/p/contra-benn-jordan-data-center-and) `Reads` *2026-09-07*
-- [China's Rare Earths Duopoly](https://www.chinatalk.media/p/chinas-rare-earths-duopoly?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-09-06*
-- [After Work, We’ll Have Each Other—Asterisk](https://asteriskmag.com/issues/15/after-work-we-ll-have-each-other?utm_source=Asterisk&utm_campaign=0a05c55e8d-EMAIL_CAMPAIGN_9_2_2025_7_16_COPY_01&utm_medium=email&utm_term=0_e0307a4ab2-0a05c55e8d-585690599&mc_cid=0a05c55e8d) `Reads` *2026-09-06*
+- [The Rise and Fall of Crime - by Nicholas Decker](https://nicholasdecker.substack.com/p/the-rise-and-fall-of-crime?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-09-07*
 - [Francisco Javier Santiáñez, consignatario histórico: "Apostamos por el tráfico los contenedores en A Coruña, creyendo que podríamos captar a Zara, pero se quedaron en Vigo"](https://www.laopinioncoruna.es/coruna/2026/09/06/francisco-javier-santianez-consignatario-historico-133882868.html) `Reads` *2026-09-06*
+- [After Work, We’ll Have Each Other—Asterisk](https://asteriskmag.com/issues/15/after-work-we-ll-have-each-other?utm_source=Asterisk&utm_campaign=0a05c55e8d-EMAIL_CAMPAIGN_9_2_2025_7_16_COPY_01&utm_medium=email&utm_term=0_e0307a4ab2-0a05c55e8d-585690599&mc_cid=0a05c55e8d) `Reads` *2026-09-06*
+- [China's Rare Earths Duopoly](https://www.chinatalk.media/p/chinas-rare-earths-duopoly?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-09-06*
 - [Scraping TikTok's Mobile API](https://tiktok-api.seeksocial.io) `Tech` *2026-09-03*
 - [Nicholas Decker In Hell - by Scott Alexander](https://www.astralcodexten.com/p/nicholas-decker-in-hell?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-09-03*
 - [GPU World](https://www.gpuworld.org) `Ideas` *2026-09-03*
 - [Just bury your trash](https://www.worksinprogress.news/p/just-bury-your-trash?r=6k752k&utm_medium=ios&triedRedirect=true) `Ideas` *2026-09-03*
+- [Ardora III-V](https://www.ardora35.com/en) `Tech` *2026-09-02*
 - [Introducing Quasar 438B: Europe's Leading AI Model](https://multiversecomputing.com/resources/introducing-quasar-438b-europe-s-leading-ai-model) `Tech` *2026-09-02*
 - [Cancelation Terminology](https://matklad.github.io/2026/08/31/cancelation-terminology.html) `Tech` *2026-09-02*
-- [Ardora III-V](https://www.ardora35.com/en) `Tech` *2026-09-02*
 - [Growing up without inherited cool - by Sanj - Tender Logic](https://sanjipam.substack.com/p/growing-up-without-inherited-cool) `Reads` *2026-09-02*
 - [The Starfish and the Spider — Ori Brafman, summary (PDF)](https://earthprayer.net/library/Starfish-and-Spider-Ori-Brafman-Summary.pdf) `Ideas` *2026-09-02*
 - [Why Are Dissents Rare in the Federal Reserve?](https://nicholasdecker.substack.com/p/why-are-dissents-rare-in-the-federal?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-09-02*
@@ -505,13 +507,13 @@ Collection of places on the internet I enjoyed.
 - [Running a Software Factory Efficiently at Uber Scale](https://www.uber.com/jp/en/blog/efficient-software-factory) `Tech` *2026-08-29*
 - [Your Book Review: Thomas Urquhart's Translation Of Rabelais](https://open.substack.com/pub/astralcodexten/p/your-book-review-thomas-urquharts?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-08-29*
 - [Previewing the Model Hardware Standard \ Anthropic](https://www.anthropic.com/news/model-hardware-standard-research-preview) `Tech` *2026-08-28*
+- [The Hugging Face incident and the road ahead | OpenAI](https://openai.com/index/hugging-face-incident-and-the-road-ahead) `Tech` *2026-08-27*
 - [Surya Narreddi](https://surya.website/rling-qwen-to-paint-with-code) `Tech` *2026-08-27*
 - [2026: The Year of Dataflow - David Dong](https://davidhdong.substack.com/p/2026-the-year-of-dataflow) `Tech` *2026-08-27*
 - [Global Capital Atlas — Company HQ Map](https://capital.theojaffee.net) `Tech` *2026-08-27*
-- [The Hugging Face incident and the road ahead | OpenAI](https://openai.com/index/hugging-face-incident-and-the-road-ahead) `Tech` *2026-08-27*
-- [Measure Up - by Dean W. Ball - Hyperdimensional](https://www.hyperdimensional.co/p/measuring-up) `Reads` *2026-08-27*
-- [Cybernetics I: Time is Work - by Nekosattva](https://nekosattva.substack.com/p/cybernetics-i-time-is-work?r=bdhc9&utm_medium=ios) `Reads` *2026-08-27*
 - [Welcome to nginx](https://archive.ph/iiDCT) `Reads` *2026-08-27*
+- [Cybernetics I: Time is Work - by Nekosattva](https://nekosattva.substack.com/p/cybernetics-i-time-is-work?r=bdhc9&utm_medium=ios) `Reads` *2026-08-27*
+- [Measure Up - by Dean W. Ball - Hyperdimensional](https://www.hyperdimensional.co/p/measuring-up) `Reads` *2026-08-27*
 - [EmailOSINT: Reverse email lookups in seconds](https://emailosint.org) `Tools and Interactive Websites` *2026-08-27*
 - [The Decline of Deviance - by Adam Mastroianni](https://www.experimental-history.com/p/the-decline-of-deviance) `Ideas` *2026-08-26*
 - [The Immortality Trap - by Teddy Warner - theodore.net](https://teddywarner.substack.com/p/immortalitytrap) `Ideas` *2026-08-26*
@@ -528,11 +530,11 @@ Collection of places on the internet I enjoyed.
 - [ElevenLabs, TwelveLabs, ThirteenLabs, …](https://quantumi.sh/public/labs.html) `Tech` *2026-08-23*
 - [NanoGPT Speedrun Frontier](https://www.primeintellect.ai/research/nanogpt-speedrun) `Tech` *2026-08-23*
 - [I ran Photoshop on a £0.60 computer chip - some thoughts about simpler computers](https://pointinthecloud.com/2026-08-19-144600.html) `Tech` *2026-08-23*
-- [Formally verified distributed locks for sandboxes - Scott Hao](https://scotthao.com/writing/distributed-locks) `Tech` *2026-08-23*
-- [Speculative Decoding: From Theory to Implementation](https://galacodes.hashnode.dev/speculative-decoding) `Tech` *2026-08-23*
 - [You Probably Don’t Get Why Stripe Bought OpenRouter — Research — AMP PBC](https://www.amppublic.com/research/openrouter) `Tech` *2026-08-23*
-- [lyra](https://lyraaaa.dev/blog/weirdest-tokenizer) `Tech` *2026-08-23*
 - [Pushing the Speed-Cost Frontier for Qwen3-TTS | Nari Labs](https://nari-labs.com/blog/qwen3-tts-speed-cost-frontier) `Tech` *2026-08-23*
+- [Formally verified distributed locks for sandboxes - Scott Hao](https://scotthao.com/writing/distributed-locks) `Tech` *2026-08-23*
+- [lyra](https://lyraaaa.dev/blog/weirdest-tokenizer) `Tech` *2026-08-23*
+- [Speculative Decoding: From Theory to Implementation](https://galacodes.hashnode.dev/speculative-decoding) `Tech` *2026-08-23*
 - [Welcome to nginx](https://archive.ph/lPpRz) `Reads` *2026-08-23*
 - [Halvar’s Guide to Entrepreneurship – Thomas Dullien / Halvar Flake](https://thomasdullien.github.io/guides/entrepreneurship) `Reads` *2026-08-23*
 - [The best general advice on earth &laquo; the jsomers.net blog](https://jsomers.net/blog/william-james-advice) `Ideas` *2026-08-23*
@@ -551,28 +553,28 @@ Collection of places on the internet I enjoyed.
 - [Git at any scale · Cursor](https://cursor.com/blog/git-at-any-scale) `Tech` *2026-08-19*
 - [The Tail at Scale — Communications of the ACM](https://cacm.acm.org/research/the-tail-at-scale) `Tech` *2026-08-19*
 - [Fixing a bricked AMD 7040 series Framework 13” laptop with $20 tools | Quantum](https://quantum5.ca/2026/08/16/fixing-bricked-amd-7040-series-framework-13-laptop-with-20-tools/#fnref:quality) `Tech` *2026-08-19*
-- [Where Human Sleep Went Wrong](https://nautil.us/where-human-sleep-went-wrong-1283797) `Reads` *2026-08-19*
 - [The Dark Ages – About Iceland](https://about.iceland.co.uk/our-story/the-dark-ages) `Reads` *2026-08-19*
+- [Where Human Sleep Went Wrong](https://nautil.us/where-human-sleep-went-wrong-1283797) `Reads` *2026-08-19*
 - [Being ambitious and being a dad | Nicholas Charriere](https://nicholascharriere.com/blog/being-ambitious-and-being-a-dad) `Ideas` *2026-08-19*
 - [Norway Should Buy OpenAI - by Zachary Jones](https://www.onethousandmeans.com/p/norway-should-buy-openai) `Ideas` *2026-08-19*
 - [Berd — Less chatting, more building.](https://berd.xyz) `Tools and Interactive Websites` *2026-08-19*
 - [RF Cafe Homepage](https://www.rfcafe.com) `Museums - Indexers` *2026-08-19*
 - [How things win &mdash; Steph Ango](https://stephango.com/moats) `Tech` *2026-08-18*
 - [Networking and the Internet | Faza](https://fazamhd.com/mental-models/networking) `Tech` *2026-08-18*
-- [The Big Man — Protocolized](https://protocolized.io/p/the-big-man) `Reads` *2026-08-17*
 - [All You Can Do Here Is Leave — Protocolized](https://protocolized.io/p/all-you-can-do-here-is-leave) `Reads` *2026-08-17*
+- [The Big Man — Protocolized](https://protocolized.io/p/the-big-man) `Reads` *2026-08-17*
 - [T.R.O.(L.L.) — Protocolized](https://protocolized.io/p/troll) `Reads` *2026-08-17*
 - [China's Best Music in 2026 (So Far) - by Jake - ChinaTalk](https://www.chinatalk.media/p/chinas-best-music-in-2026-so-far?utm_source=%2Finbox&utm_medium=reader2) `Arts` *2026-08-16*
 - [How to ship a database every day](https://turbopuffer.com/blog/control-plane) `Tech` *2026-08-16*
 - [(Some of) The Models, They Just Don't Want to Learn | Tilde](https://blog.tilderesearch.com/blog/one-layer-deeper) `Tech` *2026-08-16*
 - [Notes on Egypt - by Nick Corvino - ChinaTalk](https://www.chinatalk.media/p/notes-on-egypt?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-08-16*
 - [Welcome to nginx](https://archive.ph/rfMAt) `Reads` *2026-08-16*
-- [Vercel Security Checkpoint](https://www.piratewires.com/p/inside-the-coke-fueled-rise-and-fall) `Reads` *2026-08-14*
 - [Health Insurance is a Big Union - by Nicholas Decker](https://nicholasdecker.substack.com/p/health-insurance-is-a-big-union?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-08-14*
+- [Vercel Security Checkpoint](https://www.piratewires.com/p/inside-the-coke-fueled-rise-and-fall) `Reads` *2026-08-14*
 - [The DeepSeek Thesis - by Irene Zhang - ChinaTalk](https://www.chinatalk.media/p/the-deepseek-thesis?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-08-13*
-- [Good Linux Hardware · Omacom · DHH](https://learn.omacom.io/3/omacom/74/good-linux-hardware) `Tech` *2026-08-13*
-- [How Tailscale helped find the SQLite WAL-Reset bug](https://tailscale.com/blog/sqlite-wal-reset-bug?utm_source=twitter&utm_medium=owned-social&utm_campaign=blog) `Tech` *2026-08-13*
 - [China's Quantum Flywheel - by Lily Ottinger - ChinaTalk](https://www.chinatalk.media/p/chinas-quantum-flywheel?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-08-13*
+- [How Tailscale helped find the SQLite WAL-Reset bug](https://tailscale.com/blog/sqlite-wal-reset-bug?utm_source=twitter&utm_medium=owned-social&utm_campaign=blog) `Tech` *2026-08-13*
+- [Good Linux Hardware · Omacom · DHH](https://learn.omacom.io/3/omacom/74/good-linux-hardware) `Tech` *2026-08-13*
 - [Pigs vs. democracy](https://www.theargumentmag.com/p/pigs-vs-democracy?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-08-13*
 - [Eclipse of Thales - Wikipedia](https://en.wikipedia.org/wiki/Eclipse_of_Thales) `Wikis` *2026-08-12*
 - [The Last Angel of History (1996) | Full Film | Afrofuturism, Sci-Fi, Music & Culture - YouTube](https://www.youtube.com/watch?v=udtXh2ut7QQ&feature=youtu.be) `Arts` *2026-08-12*
@@ -590,18 +592,18 @@ Collection of places on the internet I enjoyed.
 - [The Shape of Things to Come, Part 2: Model Welfare for Agentic Engineers — Steve Yegge](https://yegge.ai/essays/model-welfare) `Tech` *2026-08-06*
 - [NVIDIA’s Vera Whitepaper Has a Thread Loose](https://chipsandcheese.com/p/nvidias-vera-whitepaper-has-a-thread) `Tech` *2026-08-06*
 - [Mario meets Pareto](https://www.mayerowitz.io/blog/mario-meets-pareto) `Tools and Interactive Websites` *2026-08-06*
-- [Frontier Wire — AI labs hiring monitor](https://dash.mts.now) `Museums - Indexers` *2026-08-06*
 - [Reading List &mdash; Crime Pays But Botany Doesn't](https://www.crimepaysbutbotanydoesnt.com/reading-list) `Museums - Indexers` *2026-08-06*
 - [Jamverse — Extended Universe Fiction · Protocolized](https://jamverse.protocolized.io) `Museums - Indexers` *2026-08-06*
+- [Frontier Wire — AI labs hiring monitor](https://dash.mts.now) `Museums - Indexers` *2026-08-06*
 - [Introducing Shieldstral. | Mistral AI](https://mistral.ai/news/shieldstral) `Tech` *2026-08-05*
 - [Pi, Minimal and Performant | EARENDIL](https://earendil.com/posts/pi-autoresearch-and-databricks) `Tech` *2026-08-05*
-- [The Beauty Of Settled Science - by Scott Alexander](https://www.astralcodexten.com/p/the-beauty-of-settled-science) `Reads` *2026-08-05*
 - [In Memory of My Wife, Elise Cawley (1961–2026) — Stephen Wolfram](https://writings.stephenwolfram.com/2026/08/in-memory-of-my-wife-elise-cawley-1961-2026-with-thanks-for-36-wonderful-years) `Reads` *2026-08-05*
+- [IPFS Service Worker Gateway | HEAD@4eeddd5](https://bafybeiffhy6rp4j36ttthgtlj7ue7uqxdek4lvkeg5a5z3eany7ujhbpee.ipfs.inbrowser.link) `Reads` *2026-08-05*
+- [The Beauty Of Settled Science - by Scott Alexander](https://www.astralcodexten.com/p/the-beauty-of-settled-science) `Reads` *2026-08-05*
 - [archive.ph](https://archive.ph/IGj6H) `Reads` *2026-08-05*
 - [Welcome to nginx](https://archive.ph/VZjL8) `Reads` *2026-08-05*
-- [IPFS Service Worker Gateway | HEAD@4eeddd5](https://bafybeiffhy6rp4j36ttthgtlj7ue7uqxdek4lvkeg5a5z3eany7ujhbpee.ipfs.inbrowser.link) `Reads` *2026-08-05*
-- [Fast · Patrick Collison](https://patrickcollison.com/fast) `Museums - Indexers` *2026-08-05*
 - [The Pneumatics of Hero of Alexandria](https://www.thehopkinthomasproject.com/TheHopkinThomasProject/TimeLine/Wales/Steam/URochesterCollection/Hero/index-2.html) `Museums - Indexers` *2026-08-05*
+- [Fast · Patrick Collison](https://patrickcollison.com/fast) `Museums - Indexers` *2026-08-05*
 - [The Yale Review | Homepage](https://yalereview.org) `Collectives and Magazines` *2026-08-05*
 - [CARMA: Fair and efficient bottleneck congestion management via non-tradable karma credits (arXiv)](https://arxiv.org/pdf/2208.07113) `Academic Papers and Resources` *2026-08-03*
 - [I'm Scared a Stranger Will Call My Novel AI, So I Built GitHub for Words (Meet VellumProof, Formerly WritHub, Lol) - dylan's blog](https://dylan.blog/2026/08/03/im-scared-a-stranger-will.html) `Blogs` *2026-08-03*
@@ -632,10 +634,10 @@ Collection of places on the internet I enjoyed.
 - [Neologisms of Jeremy Bentham | Faculty of Laws](https://www.ucl.ac.uk/laws/research/research-projects/bentham-project/neologisms-jeremy-bentham) `Museums - Indexers` *2026-07-28*
 - [PGSimCity · How PostgreSQL Works, in 3D](https://nikolays.github.io/PGSimCity) `Tech` *2026-07-27*
 - [Creating Passionate Users: How to be an expert](https://web.archive.org/web/20221223190207/https://headrush.typepad.com/creating_passionate_users/2006/03/how_to_be_an_ex.html) `Reads` *2026-07-27*
-- [Adiós a la verja. Seis mapas para entender las relaciones entre España y Gibraltar - Mapas de El Orden Mundial - EOM](https://elordenmundial.com/mapas-y-graficos/mapas-relaciones-espana-gibraltar/?utm_campaign=40076808-Bolet%C3%ADn%2520Semanal%2520EOM&utm_medium=email&_hsmi=428845893&utm_content=428845893&utm_source=hs_email) `Reads` *2026-07-27*
 - [Destroying the universe: How hard can it be?](https://www.theseedsofscience.pub/p/destroying-the-universe-how-hard?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-07-27*
-- [Atoms](https://atoms.co/vision) `Ideas` *2026-07-27*
+- [Adiós a la verja. Seis mapas para entender las relaciones entre España y Gibraltar - Mapas de El Orden Mundial - EOM](https://elordenmundial.com/mapas-y-graficos/mapas-relaciones-espana-gibraltar/?utm_campaign=40076808-Bolet%C3%ADn%2520Semanal%2520EOM&utm_medium=email&_hsmi=428845893&utm_content=428845893&utm_source=hs_email) `Reads` *2026-07-27*
 - [I Was Wrong About Fertilizer in Africa - by Nicholas Decker](https://nicholasdecker.substack.com/p/i-was-wrong-about-fertilizer-in-africa?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-07-27*
+- [Atoms](https://atoms.co/vision) `Ideas` *2026-07-27*
 - [How a Beam Engine Works — An Interactive Guide](https://glinscott.github.io/beam-engine) `Tech` *2026-07-26*
 - [Everyone Should Know SIMD – Mitchell Hashimoto](https://mitchellh.com/writing/everyone-should-know-simd) `Tech` *2026-07-26*
 - [research review: aella girl - erika milktea](https://substack.com/home/post/p-202263260) `Reads` *2026-07-26*
@@ -647,58 +649,58 @@ Collection of places on the internet I enjoyed.
 - [Dot Dot Dot (@dotdottdottt): "Traffic light figures around the world… By Maya Barkai "](https://substack.com/@dotdottdottt/note/c-281781315?utm_source=notes-share-action&r=6qjp9o) `Arts` *2026-07-23*
 - [Hatchet · The startup's Postgres survival guide](https://hatchet.run/blog/postgres-survival-guide) `Tech` *2026-07-23*
 - [damnlines — NYC Restaurant Line Cameras & Wait Times](https://damnlines.com) `Tech` *2026-07-23*
-- [Scanning for Pangram errors - VeryFinePrint](https://veryfineprint.substack.com/p/scanning-for-pangram-errors) `Tech` *2026-07-23*
 - [Agents need Work Data](https://anjalishriva.com/work-data) `Tech` *2026-07-23*
+- [Scanning for Pangram errors - VeryFinePrint](https://veryfineprint.substack.com/p/scanning-for-pangram-errors) `Tech` *2026-07-23*
 - [George Hotz AMD Advancing AI 2026 - YouTube](https://youtu.be/QyrQeeDZUG4) `Tech` *2026-07-23*
-- [New UK Prime Minister Supports Land Value Tax. What’s Next?](https://progressandpoverty.substack.com/p/new-uk-prime-minister-supports-land?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-07-23*
-- [The left’s climate denial problem - by John Robert Thomason](https://www.theargumentmag.com/p/the-lefts-climate-denial-problem?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-07-23*
 - [An Economic Perspective on the Potential Challenges of AI — Roger Myerson (PDF)](https://home.uchicago.edu/~rmyerson/humagnif.pdf) `Reads` *2026-07-23*
+- [New UK Prime Minister Supports Land Value Tax. What’s Next?](https://progressandpoverty.substack.com/p/new-uk-prime-minister-supports-land?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-07-23*
 - [Jon Stewart has become his own worst nightmare](https://www.theargumentmag.com/p/jon-stewart-has-become-his-own-worst) `Reads` *2026-07-23*
-- [The myth of medieval childhood](https://www.worksinprogress.news/p/did-medieval-people-love-their-children?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-07-23*
+- [The left’s climate denial problem - by John Robert Thomason](https://www.theargumentmag.com/p/the-lefts-climate-denial-problem?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-07-23*
 - [AI Alignment is the Default - by Nicholas Decker](https://nicholasdecker.substack.com/p/ai-alignment-is-the-default?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-07-23*
+- [The myth of medieval childhood](https://www.worksinprogress.news/p/did-medieval-people-love-their-children?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-07-23*
 - [Grist – Climate and environmental news | Grist](https://grist.org) `Collectives and Magazines` *2026-07-23*
-- [Agent swarms and the new model economics · Cursor](https://cursor.com/blog/agent-swarm-model-economics) `Tech` *2026-07-22*
 - [Introducing Laguna S 2.1 — Poolside](https://poolside.ai/blog/introducing-laguna-s-2-1) `Tech` *2026-07-22*
-- [Sarah Guo's Wager - Colossus](https://colossus.com/article/sarah-guo-conviction) `Reads` *2026-07-21*
-- [The Digerati — Edge.org](https://www.edge.org/digerati) `Reads` *2026-07-21*
-- [Who’s Afraid of Chinese Models? – Stratechery by Ben Thompson](https://stratechery.com/2026/whos-afraid-of-chinese-models) `Reads` *2026-07-21*
+- [Agent swarms and the new model economics · Cursor](https://cursor.com/blog/agent-swarm-model-economics) `Tech` *2026-07-22*
 - [U.S. foodservice market insights for plant-based foods 2021–2025 — GFI (PDF)](https://gfi.org/wp-content/uploads/2026/06/U.S.-foodservice-market-insights-for-plant-based-foods-2021-2025.pdf) `Reads` *2026-07-21*
+- [Sarah Guo's Wager - Colossus](https://colossus.com/article/sarah-guo-conviction) `Reads` *2026-07-21*
+- [Who’s Afraid of Chinese Models? – Stratechery by Ben Thompson](https://stratechery.com/2026/whos-afraid-of-chinese-models) `Reads` *2026-07-21*
 - [Palantir’s greatest enemy — Dispatch](https://dispatch-media.com/palantirs-greatest-enemy/?ref=dispatch-articles-newsletter&action=signin&success=true) `Reads` *2026-07-21*
 - [The Pope and the Antichrist - First Things](https://firstthings.com/the-pope-and-the-antichrist) `Reads` *2026-07-21*
+- [The Digerati — Edge.org](https://www.edge.org/digerati) `Reads` *2026-07-21*
 - [Europe Won’t Live By Deporting | Dark Thoughts](https://dark.ronacher.eu/2026/7/17/live-by-deporting) `Ideas` *2026-07-21*
 - [Edge.org](https://www.edge.org) `Collectives and Magazines` *2026-07-21*
 - [Scrying the AMD GFX1250 LLVM Tea Leaves - by Aurora Nockert](https://chipsandcheese.com/p/scrying-the-amd-gfx1250-llvm-tea) `Tech` *2026-07-19*
 - [Regressive JPEGs: (Maurycy's blog)](https://maurycyz.com/projects/bad_jpeg) `Tech` *2026-07-18*
-- [Are.na](https://www.are.na/editorial/an-interview-with-the-people-behind-the-cybernetics-library) `Reads` *2026-07-18*
 - [Are.na](https://www.are.na/editorial/cybernetics-conference?utm_source=aredotna&utm_medium=email&utm_campaign=product-news-cybernetics-library-processing) `Reads` *2026-07-18*
+- [Are.na](https://www.are.na/editorial/an-interview-with-the-people-behind-the-cybernetics-library) `Reads` *2026-07-18*
 - [More Bounce to the Ounce! - by Maciej Cegłowski](https://mceglowski.substack.com/p/more-bounce-to-the-ounce) `Ideas` *2026-07-17*
 - [Inkling: Our open-weights model - Thinking Machines Lab](https://thinkingmachines.ai/news/introducing-inkling) `Tech` *2026-07-16*
 - [Job queues are deceptively tricky](https://typesanitizer.com/blog/job-queues.html) `Tech` *2026-07-16*
-- [The Monkey Supply Chain - by Nick Corvino - ChinaTalk](https://open.substack.com/pub/chinatalk/p/the-monkey-supply-chain?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-07-16*
 - [The Lost Joy of Music Piracy: WhatCD, Oink, and Spotify | Pigeons and Planes](https://www.pigeonsandplanes.com/read/music-piracy-what-cd-oink-nine-inch-nails-streaming) `Reads` *2026-07-16*
+- [The Monkey Supply Chain - by Nick Corvino - ChinaTalk](https://open.substack.com/pub/chinatalk/p/the-monkey-supply-chain?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-07-16*
 - [Humans are not automatically strategic — LessWrong](https://www.lesswrong.com/posts/PBRWb2Em5SNeWYwwB/humans-are-not-automatically-strategic) `Ideas` *2026-07-15*
 - [The Darwinian Honeymoon - Why I am not as impressed by human progress as I used to be](https://substack.com/home/post/p-196657070) `Ideas` *2026-07-15*
 - [How we collected 10,000 hours of neuro-language data in our basement - Conduit](https://condu.it/thought/10k-hours) `Tech` *2026-07-14*
 - [The web’s clipboard, and how it stores data of different types](https://alexharri.com/blog/clipboard) `Tech` *2026-07-14*
 - [Jacobin Logo](https://jacobin.com/2026/07/ai-nationalization-sanders-libertarians-property) `Reads` *2026-07-14*
-- [A love letter to the Old World - Sarah’s Substack](https://longerramblings.substack.com/p/a-love-letter-to-the-old-world?r=969eb&utm_medium=ios&triedRedirect=true) `Reads` *2026-07-14*
 - [15 theses on the optimization crisis - by Daniel Frank](https://notnottalmud.substack.com/p/15-theses-on-the-optimization-crisis) `Reads` *2026-07-14*
+- [A love letter to the Old World - Sarah’s Substack](https://longerramblings.substack.com/p/a-love-letter-to-the-old-world?r=969eb&utm_medium=ios&triedRedirect=true) `Reads` *2026-07-14*
 - [Community Radio Index | A map & index of community radio and the culture around it](https://www.community-radio-index.com) `Museums - Indexers` *2026-07-14*
 - [A reading list for generalists — LessWrong](https://www.lesswrong.com/posts/sH4cFDDjRdGrn3p2o/a-reading-list-for-generalists) `Museums - Indexers` *2026-07-14*
 - [SURAGU](https://web.archive.org/web/20250816022902/https://suragu.net) `Blogs` *2026-07-13*
+- [El Cochetril de Lidia | ¡Terror y diversión!](https://lidiarock.one) `Blogs` *2026-07-13*
 - [Vamos a Ber cool fishing spot](https://vamosabercoolspot.blogspot.com) `Blogs` *2026-07-13*
 - [Pàgina de Dusk](https://web.archive.org/web/20250831120123/https://dusk.fai.st) `Blogs` *2026-07-13*
-- [maki.cafe](https://maki.cafe) `Blogs` *2026-07-13*
-- [El Cochetril de Lidia | ¡Terror y diversión!](https://lidiarock.one) `Blogs` *2026-07-13*
 - [aorivoid's site](https://web.archive.org/web/20250816153034/https://aorivoid.net) `Blogs` *2026-07-13*
+- [maki.cafe](https://maki.cafe) `Blogs` *2026-07-13*
 - [Inference cost at scale with napkin math](https://injuly.in/blog/napkin-inference-cost/index.html) `Tech` *2026-07-13*
 - [Retrospectiva -9 - Duarte O.Carmo](https://duarteocarmo.com/blog/retrospectiva-9) `Reads` *2026-07-13*
 - [In Praise of Observational Evidence—Asterisk](https://asteriskmag.com/issues/14/in-praise-of-observational-evidence) `Reads` *2026-07-13*
 - [Count Binface](https://countbinface.com) `Ideas` *2026-07-13*
-- [Investigando la estupidez - blog](https://web.archive.org/web/20240226100956/https://aorivoid.net/blog/6_es.php) `Weird` *2026-07-13*
-- [Straight to hell (Hetera en el infierno)](https://latranacavernalesboinfernal.blogspot.com) `Weird` *2026-07-13*
 - [nitrobear.gay](https://nitrobear.gay) `Weird` *2026-07-13*
 - [districts off Neocities](https://districts.neocities.org) `Weird` *2026-07-13*
+- [Straight to hell (Hetera en el infierno)](https://latranacavernalesboinfernal.blogspot.com) `Weird` *2026-07-13*
+- [Investigando la estupidez - blog](https://web.archive.org/web/20240226100956/https://aorivoid.net/blog/6_es.php) `Weird` *2026-07-13*
 - [Cyberpunk Comics, Manga and Graphic Novels – SHELLZINE](https://shellzine.net/cyberpunk-comics) `Museums - Indexers` *2026-07-13*
 - [Billion Dollar PDFs](https://billiondollarpdf.com) `Museums - Indexers` *2026-07-13*
 - [Basic Principles of Explosives — Abbottabad compound files, CIA (PDF)](https://www.cia.gov/library/abbottabad-compound/A9/A9B61854A333CA7CBC949AD221379EB0_BASIC_PRINCIPLES_OF_EXPLOSIVES.pdf) `Reads` *2026-07-12*
@@ -706,22 +708,22 @@ Collection of places on the internet I enjoyed.
 - [Collections: The Late Bronze Age Collapse, A Very Brief Introduction – A Collection of Unmitigated Pedantry](https://acoup.blog/2026/01/30/collections-the-late-bronze-age-collapse-a-very-brief-introduction) `Reads` *2026-07-11*
 - [The Future Worth Building Is Human - Thinking Machines Lab](https://thinkingmachines.ai/blog/the-future-worth-building-is-human) `Ideas` *2026-07-11*
 - [Kagi Small Web](https://kagi.com/smallweb/?url=https%3A%2F%2Fwww.magicaltrash.com%2Fpost%2F821532599240540160) `Museums - Indexers` *2026-07-11*
+- [noise~lang — a probabilistic programming language](https://noiselang.com) `Tech` *2026-07-10*
 - [Auto-research with codex: How I achieved a 232x Faster Kernel over baseline with Codex in GPU Mode's qr_v2 problem – sankalp's blog](https://sankalp.bearblog.dev/autoresearch) `Tech` *2026-07-10*
 - [My Thoughts on the Bun Rust Rewrite - Andrew Kelley](https://andrewkelley.me/post/my-thoughts-bun-rust-rewrite.html) `Tech` *2026-07-10*
-- [AI 2040: Plan A](https://ai-2040.com) `Tech` *2026-07-10*
 - [GitLost: How We Tricked GitHub’s AI Agent into Leaking Private Repos - Noma Security](https://noma.security/blog/gitlost-how-we-tricked-githubs-ai-agent-into-leaking-private-repos) `Tech` *2026-07-10*
+- [AI 2040: Plan A](https://ai-2040.com) `Tech` *2026-07-10*
 - [xorpd](https://www.xorpd.net) `Tech` *2026-07-10*
-- [noise~lang — a probabilistic programming language](https://noiselang.com) `Tech` *2026-07-10*
+- [DPG Media Privacy Gate](https://www.volkskrant.nl/kijkverder/v/2026/russia-ukraine-intelligence-netherlands-investigation~v3114923) `Reads` *2026-07-10*
 - [archive.ph](https://archive.ph/iYUso) `Reads` *2026-07-10*
 - [Jordan Mechner - The 1993 Journals: Prince of Persia 2 and The Last Express](https://www.jordanmechner.com/en/library/1993-journals) `Reads` *2026-07-10*
 - [Contributions to E-commerce platforms economic theory: shadow subscription — EA Forum](https://forum.effectivealtruism.org/posts/dnac6aFciPG9AGgBu/contributions-to-e-commerce-platforms-economic-theory-shadow?utm_source=notification&utm_medium=email&utm_campaign=newPost&utm_user_id=cfLhyrKSRR4Ghxmbb&utm_content=A6RP4wP5mor56P7kd) `Reads` *2026-07-10*
-- [DPG Media Privacy Gate](https://www.volkskrant.nl/kijkverder/v/2026/russia-ukraine-intelligence-netherlands-investigation~v3114923) `Reads` *2026-07-10*
 - [Great Memos - Historic Business Documents Archive](https://greatmemos.com) `Museums - Indexers` *2026-07-10*
 - [Silkscreen](https://www.silkscreens.art) `Museums - Indexers` *2026-07-10*
-- [EU Parliament greenlights Chat Control 1.0 – Breyer: “Our children lose out” – Patrick Breyer](https://www.patrick-breyer.de/en/eu-parliament-greenlights-chat-control-1-0-breyer-our-children-lose-out) `Tech` *2026-07-09*
-- [Tris Sherliker](https://tris.sherliker.net/blog/obfuscated-self-evaluating-bash-script-by-cdn-akamai-being-supplied-to-consumers-via-retail-stores) `Tech` *2026-07-09*
-- [Harness Engineering for Self-Improvement | Lil'Log](https://lilianweng.github.io/posts/2026-07-04-harness) `Tech` *2026-07-09*
 - [Rewriting Bun in Rust | Bun Blog](https://bun.com/blog/bun-in-rust) `Tech` *2026-07-09*
+- [EU Parliament greenlights Chat Control 1.0 – Breyer: “Our children lose out” – Patrick Breyer](https://www.patrick-breyer.de/en/eu-parliament-greenlights-chat-control-1-0-breyer-our-children-lose-out) `Tech` *2026-07-09*
+- [Harness Engineering for Self-Improvement | Lil'Log](https://lilianweng.github.io/posts/2026-07-04-harness) `Tech` *2026-07-09*
+- [Tris Sherliker](https://tris.sherliker.net/blog/obfuscated-self-evaluating-bash-script-by-cdn-akamai-being-supplied-to-consumers-via-retail-stores) `Tech` *2026-07-09*
 - [Behind the Collaboration: UNIQLO x Akamai PEACE FOR ALL Shirt Interview | Akamai Connections - YouTube](https://www.youtube.com/watch?v=RqwdNXvgSlo) `Arts` *2026-07-08*
 - [Dolos - Wikipedia](https://en.wikipedia.org/wiki/Dolos) `Wikis` *2026-07-07*
 - [A global workspace in language models \ Anthropic](https://www.anthropic.com/research/global-workspace) `Academic Papers and Resources` *2026-07-07*
@@ -732,27 +734,27 @@ Collection of places on the internet I enjoyed.
 - [The Making of Claude Code \ Anthropic](https://www.anthropic.com/features/making-of-claude-code) `Tech` *2026-07-07*
 - [Humanity's Last Machine](https://www.humanityslastmachine.com) `Tech` *2026-07-07*
 - [A Functional Taxonomy of World Models - Dr. Fei-Fei Li](https://drfeifei.substack.com/p/a-functional-taxonomy-of-world-models) `Tech` *2026-07-07*
-- [Temporary derogation from certain provisions of the ePrivacy Directive to combat online child sexual abuse · Vote Results · HowTheyVote.eu](https://howtheyvote.eu/votes/195338) `Reads` *2026-07-07*
 - [Chat Control 1.0 vs 2.0 - Fight Chat Control](https://fightchatcontrol.eu/chat-control-overview) `Reads` *2026-07-07*
+- [Temporary derogation from certain provisions of the ePrivacy Directive to combat online child sexual abuse · Vote Results · HowTheyVote.eu](https://howtheyvote.eu/votes/195338) `Reads` *2026-07-07*
 - [Learning the integral of a diffusion model – Sander Dieleman](https://sander.ai/2026/05/06/flow-maps.html) `Academic Papers and Resources` *2026-07-06*
 - [Evolution article (Oxford Academic)](https://academic.oup.com/evolut/advance-article/doi/10.1093/evolut/qpag111/8706652?login=false&__cf_chl_f_tk=spgMg_ue9Ibd8Me8h2ABmkA5FMqJ_v3ob1Ktrnz4hWE-1783360448-1.0.1.1-Wh5SEI9XLAUvvpJyMVPpCCSzcrSuNhtxUPJDppS8cRE) `Academic Papers and Resources` *2026-07-06*
 - [La gran transferencia: quién paga y quién recibe 28.000 millones de euros en alquileres cada año en España](https://www.eldiario.es/economia/gran-transferencia-paga-recibe-28-000-millones-euros-alquileres-ano-espana_1_13336879.html) `Reads` *2026-07-06*
-- [The LLM shoggoth meme is weirder than you think](https://hedonicescalator.substack.com/p/the-llm-shoggoth-meme-is-weirder) `Reads` *2026-07-06*
-- [How to avoid being held up by the labs - by Luis Garicano](https://www.siliconcontinent.com/p/how-to-avoid-being-held-up-by-the) `Reads` *2026-07-06*
 - [My Comment to CFTC's Prediction Markets Proposed Rulemaking](https://michaellwy.substack.com/p/my-comment-to-cftcs-prediction-markets) `Reads` *2026-07-06*
 - [Should DayQuil be legal? - by Eli Richman - The Argument](https://www.theargumentmag.com/p/should-dayquil-be-legal) `Reads` *2026-07-06*
+- [How to avoid being held up by the labs - by Luis Garicano](https://www.siliconcontinent.com/p/how-to-avoid-being-held-up-by-the) `Reads` *2026-07-06*
+- [The LLM shoggoth meme is weirder than you think](https://hedonicescalator.substack.com/p/the-llm-shoggoth-meme-is-weirder) `Reads` *2026-07-06*
 - [EDM map | Storm discharge data | River health | Thames Water](https://www.thameswater.co.uk/edm-map) `Tools and Interactive Websites` *2026-07-06*
-- [The International Obfuscated C Code Contest](https://www.ioccc.org) `Museums - Indexers` *2026-07-06*
 - [Paper Trails](https://www.papertrailshq.com/share/iAl2S2863A) `Museums - Indexers` *2026-07-06*
+- [The International Obfuscated C Code Contest](https://www.ioccc.org) `Museums - Indexers` *2026-07-06*
 - [Lovecraft's Letters](https://hplovecraft.com/writings/letters) `Museums - Indexers` *2026-07-06*
 - [Salami slicing tactics - Wikipedia](https://en.wikipedia.org/wiki/Salami_slicing_tactics?wprov=sfti1#) `Wikis` *2026-07-05*
-- [The Winning Essays for the Big Questions About AI](https://www.dwarkesh.com/p/blog-prize-winners) `Tech` *2026-07-05*
 - [The Case for Co-Locating Workflow State with Your Data | DBOS](https://www.dbos.dev/blog/co-locating-workflow-state-with-your-data) `Tech` *2026-07-05*
-- [El mapa de los siete millones de viviendas que podrían construirse en España](https://www.elconfidencial.com/inmobiliario/2026-07-01/mapa-siete-millones-viviendas-construirse-espana-cbtr_4381166) `Reads` *2026-07-05*
-- [Is The Economist always wrong? — The Economist](https://www.economist.com/interactive/finance-and-economics/2026/07/02/is-the-economist-always-wrong) `Reads` *2026-07-05*
-- [The beautiful game (theory) of why penalty takers ignore statistics | plus.maths.org](https://plus.maths.org/beautiful-game-theory-why-penalty-takers-ignore-statistics) `Reads` *2026-07-05*
-- [DIALECTICAL IMAGINATION](https://dialectical-imagination.com) `Reads` *2026-07-05*
+- [The Winning Essays for the Big Questions About AI](https://www.dwarkesh.com/p/blog-prize-winners) `Tech` *2026-07-05*
 - [archive.ph](https://archive.ph/7A8cW) `Reads` *2026-07-05*
+- [The beautiful game (theory) of why penalty takers ignore statistics | plus.maths.org](https://plus.maths.org/beautiful-game-theory-why-penalty-takers-ignore-statistics) `Reads` *2026-07-05*
+- [Is The Economist always wrong? — The Economist](https://www.economist.com/interactive/finance-and-economics/2026/07/02/is-the-economist-always-wrong) `Reads` *2026-07-05*
+- [El mapa de los siete millones de viviendas que podrían construirse en España](https://www.elconfidencial.com/inmobiliario/2026-07-01/mapa-siete-millones-viviendas-construirse-espana-cbtr_4381166) `Reads` *2026-07-05*
+- [DIALECTICAL IMAGINATION](https://dialectical-imagination.com) `Reads` *2026-07-05*
 - [Centro de Vacaciones de Morillo de Tou - CCOO CAT](https://es.ccoo.cat/descomptes/centre-de-vacances-de-morillo-de-tou) `Weird` *2026-07-05*
 - [Meta Compute: Everyone Wants To Be A Neocloud](https://newsletter.semianalysis.com/p/meta-compute-everyone-wants-to-be) `Tech` *2026-07-03*
 - [The end-to-end cost-performance of real-time analytics: Snowflake vs. ClickHouse Cloud | ClickHouse](https://clickhouse.com/blog/real-time-analytics-cost-performance-snowflake-vs-clickhouse) `Tech` *2026-07-03*
@@ -761,32 +763,32 @@ Collection of places on the internet I enjoyed.
 - [Core dump epidemiology: a data infrastructure bug | OpenAI](https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug) `Tech` *2026-07-02*
 - [Air conditioning cannot solve Europe's climate crisis](https://open.substack.com/pub/nonhoa/p/air-conditioning-cannot-solve-europes?r=bdhc9&utm_medium=ios) `Ideas` *2026-07-02*
 - [Unreachable Tokens in Unigram Tokenization - by Sander Land](https://tokencontributions.substack.com/p/unreachable-tokens-in-unigram-tokenization) `Academic Papers and Resources` *2026-07-01*
-- [Taking Jaggedness Seriously - by Helen Toner - Rising Tide](https://helentoner.substack.com/p/taking-jaggedness-seriously?triedRedirect=true) `Tech` *2026-07-01*
 - [Overview | Warden](https://warden.sentry.dev/benchmarking) `Tech` *2026-07-01*
 - [My First Hackathon | micr.dev](http://blog.micr.dev/blog/my-first-hackathon-experience) `Tech` *2026-07-01*
-- [RL Octocopter -- Karolina Dubiel](https://karolina.mgdubiel.com/drone) `Tech` *2026-06-30*
+- [Taking Jaggedness Seriously - by Helen Toner - Rising Tide](https://helentoner.substack.com/p/taking-jaggedness-seriously?triedRedirect=true) `Tech` *2026-07-01*
 - [Popping the GPU Bubble | Moondream](https://moondream.ai/blog/popping-the-gpu-bubble) `Tech` *2026-06-30*
+- [RL Octocopter -- Karolina Dubiel](https://karolina.mgdubiel.com/drone) `Tech` *2026-06-30*
 - [UnigramLM: An Attempt at Writing The Missing Manual | Clara Meister](https://cimeister.github.io/blog/unigramlm) `Tech` *2026-06-30*
 - [Should People Avoid Whole-Body Screening Info?](https://www.astralcodexten.com/p/should-people-avoid-whole-body-screening?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-06-30*
+- [Transmission Dominance with Chinese Characteristics](https://www.chinatalk.media/p/transmission-dominance-with-chinese?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-06-29*
 - [The Intolerable Hypocrisy of Cyberlibertarianism — matduggan.com](https://matduggan.com/the-intolerable-hypocrisy-of-cyberlibertarianism) `Tech` *2026-06-29*
-- [Light mode](https://jzhao.xyz/posts/24h-lemons-telem?utm_source=jrdi&utm_medium=email&utm_campaign=2026w26-1ff2) `Tech` *2026-06-29*
 - [How China's Unitree Will Dominate Global Robotics](https://newsletter.semianalysis.com/p/chinas-unitree-will-dominate-global) `Tech` *2026-06-29*
 - [Search](https://www.magicarmotors.com) `Tech` *2026-06-29*
-- [Transmission Dominance with Chinese Characteristics](https://www.chinatalk.media/p/transmission-dominance-with-chinese?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-06-29*
+- [Light mode](https://jzhao.xyz/posts/24h-lemons-telem?utm_source=jrdi&utm_medium=email&utm_campaign=2026w26-1ff2) `Tech` *2026-06-29*
 - [How to get 7th graders to smoke - by Adam Mastroianni](https://www.experimental-history.com/p/how-to-get-7th-graders-to-smoke) `Reads` *2026-06-29*
 - [The Many Foundational Issues of Lab-grown Meat](https://www.theseedsofscience.pub/p/the-many-foundational-issues-of-lab?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-06-29*
 - [Blue Glade Farm: Master Plan (First Draft)](https://thecounterpoint.substack.com/p/blue-glade-farm-master-plan-first) `Reads` *2026-06-29*
 - [I'm not a cat](https://www.scattered-thoughts.net/writing/im-not-a-cat/?utm_source=jrdi&utm_medium=email&utm_campaign=2026w26-1ff2) `Ideas` *2026-06-29*
 - [A History of Menus is a Menu of History](https://pudding.cool/2026/06/menu-story) `Museums - Indexers` *2026-06-29*
-- [The next big breakthrough will be AIs learning on the job](https://www.dwarkesh.com/p/the-next-paradigm) `Tech` *2026-06-28*
 - [AI Learns the “Dark Art” of RFIC Design - IEEE Spectrum](https://spectrum.ieee.org/ai-radio-chip-design) `Tech` *2026-06-28*
-- [Ultrasound imaging of the brain — Aleph](https://alephneuro.com/blog/ultrasound-brain) `Tech` *2026-06-27*
+- [The next big breakthrough will be AIs learning on the job](https://www.dwarkesh.com/p/the-next-paradigm) `Tech` *2026-06-28*
 - [The Realpolitik of the Permanent Underclass - by Gabe](https://cognition.cafe/p/the-realpolitik-of-the-permanent) `Tech` *2026-06-27*
+- [Ultrasound imaging of the brain — Aleph](https://alephneuro.com/blog/ultrasound-brain) `Tech` *2026-06-27*
 - [Memory Mania: How a Once-in-Four-Decades Shortage Is Fueling a Memory Boom](https://newsletter.semianalysis.com/p/memory-mania-how-a-once-in-four-decades) `Tech` *2026-06-27*
-- [Blog – Uncertainty](https://nonentity.bearblog.dev/blog) `Reads` *2026-06-27*
-- [Surprising facts about the slave trade — LessWrong](https://www.lesswrong.com/posts/yDZcsojmRXo5qKNBm/surprising-facts-about-the-slave-trade) `Reads` *2026-06-27*
-- [No-One Escapes the Permanent Underclass](https://borretti.me/article/no-one-escapes-the-permanent-underclass) `Reads` *2026-06-27*
 - [52-hertz whale - Wikipedia](https://en.wikipedia.org/wiki/52-hertz_whale) `Reads` *2026-06-27*
+- [Surprising facts about the slave trade — LessWrong](https://www.lesswrong.com/posts/yDZcsojmRXo5qKNBm/surprising-facts-about-the-slave-trade) `Reads` *2026-06-27*
+- [Blog – Uncertainty](https://nonentity.bearblog.dev/blog) `Reads` *2026-06-27*
+- [No-One Escapes the Permanent Underclass](https://borretti.me/article/no-one-escapes-the-permanent-underclass) `Reads` *2026-06-27*
 - [Notes from a burning Paris - by Sarah Wilson](https://sarahwilson.substack.com/p/notes-from-a-burning-paris) `Ideas` *2026-06-27*
 - [Blink if you're human - DYNOMIGHT INTERNET NEWSLETTER](https://open.substack.com/pub/dynomight/p/blink?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Ideas` *2026-06-27*
 - [Zen and the Art of Machine Learning Research](https://blog.jxmo.io/p/zen-and-the-art-of-machine-learning?hide_intro_popup=true) `Ideas` *2026-06-27*
@@ -816,9 +818,9 @@ Collection of places on the internet I enjoyed.
 - [The least understood driver of AI progress | Epoch AI](https://epoch.ai/gradient-updates/the-least-understood-driver-of-ai-progress) `Reads` *2026-06-22*
 - [Optimization is often immoral. - by Duncan Sabien](https://homosabiens.substack.com/p/optimization-is-often-immoral?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-06-22*
 - [FreeMoCap | Free Motion Capture for Everyone](https://freemocap.org) `Tech` *2026-06-19*
-- [Betting On Humans - by Anton Leicht and Dean W. Ball](https://writing.antonleicht.me/cp/200603941?hide_intro_popup=true) `Reads` *2026-06-19*
-- [The AirPods Effect - The Escape with Markham Heid](https://www.theescapenewsletter.com/p/the-airpods-effect) `Reads` *2026-06-19*
 - [archive.ph](https://archive.ph/IgFFJ) `Reads` *2026-06-19*
+- [The AirPods Effect - The Escape with Markham Heid](https://www.theescapenewsletter.com/p/the-airpods-effect) `Reads` *2026-06-19*
+- [Betting On Humans - by Anton Leicht and Dean W. Ball](https://writing.antonleicht.me/cp/200603941?hide_intro_popup=true) `Reads` *2026-06-19*
 - [Wiki Spy — neal.fun](https://neal.fun/wiki-spy/similar/23749) `Tools and Interactive Websites` *2026-06-19*
 - [Rudi Cilibrasi - Google Scholar](https://scholar.google.com/citations?user=upG1440AAAAJ&hl=en) `Academic Papers and Resources` *2026-06-18*
 - [Vercel Security Checkpoint](https://www.makingsoftware.com/chapters/image-compression) `Tech` *2026-06-18*
@@ -831,8 +833,8 @@ Collection of places on the internet I enjoyed.
 - [Will China, Inc. be zombified? - by Noah Smith - Noahpinion](https://www.noahpinion.blog/p/will-china-inc-be-zombified?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-06-17*
 - [Should European housing politics be Americanized?](https://www.worksinprogress.news/p/europes-housing-shortages-are-even?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-06-17*
 - [Collingridge dilemma - Wikipedia](https://en.wikipedia.org/wiki/Collingridge_dilemma) `Wikis` *2026-06-16*
-- [Dealflow.es -517: Theker raised $85M. OpenAI and Legora to open Spanish office. 100 RevenueCat lessons.](https://newsletter.dealflow.es/p/dealflowes-517-theker-raised-85m?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-06-16*
 - [Dario Amodei — Policy on the AI Exponential](https://darioamodei.com/post/policy-on-the-ai-exponential) `Reads` *2026-06-16*
+- [Dealflow.es -517: Theker raised $85M. OpenAI and Legora to open Spanish office. 100 RevenueCat lessons.](https://newsletter.dealflow.es/p/dealflowes-517-theker-raised-85m?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-06-16*
 - [Ask Almost A Doctor: A Functional Health Joint](https://www.corememory.com/p/ask-almost-a-doctor-a-functional?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-06-15*
 - [What are the real problems of continual learning?](https://infinitefaculty.substack.com/p/what-are-the-real-problems-of-continual) `Tech` *2026-06-15*
 - [How Go Players Disempower Themselves to AI — LessWrong](https://www.lesswrong.com/posts/nR3DkyivzF4ve97oM/how-go-players-disempower-themselves-to-ai) `Reads` *2026-06-15*
@@ -844,25 +846,25 @@ Collection of places on the internet I enjoyed.
 - [OpenCV 5 Deep Dive: A New Foundation for Computer Vision](https://opencv.org/opencv-5/#h-how-fast-is-it-opencv-5-vs-onnx-runtime) `Tech` *2026-06-09*
 - [thi.ng - Open source building blocks for computational design & art. Est. 2006 (TypeScript, Zig, GLSL, Clojure, C, SideFX Houdini)](https://thi.ng) `Museums - Indexers` *2026-06-09*
 - [Old'aVista: Home](https://oldavista.com) `Museums - Indexers` *2026-06-09*
-- [Reasons to be pessimistic (and optimistic) on the future of biosecurity](https://www.theseedsofscience.pub/p/reasons-to-be-pessimistic-and-optimistic?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-06-08*
+- [Patching my guitar amp's firmware - mforney.org](https://mforney.org/blog/2026-05-28-patching-my-guitar-amps-firmware.html) `Tech` *2026-06-08*
 - [How the hell is Groq raising more money? - zach's tech blog](https://www.zach.be/p/how-the-hell-is-groq-raising-more) `Tech` *2026-06-08*
 - [RefusaLLM](https://refusallm.rachel.systems) `Tech` *2026-06-08*
-- [Patching my guitar amp's firmware - mforney.org](https://mforney.org/blog/2026-05-28-patching-my-guitar-amps-firmware.html) `Tech` *2026-06-08*
+- [Reasons to be pessimistic (and optimistic) on the future of biosecurity](https://www.theseedsofscience.pub/p/reasons-to-be-pessimistic-and-optimistic?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-06-08*
 - [archive.ph](https://archive.ph/rvxtf) `Reads` *2026-06-08*
-- [The Cypherpunk Library](https://www.cypherpunkbooks.com) `Museums - Indexers` *2026-06-08*
 - [Founder Profiles](https://www.founderprofiles.ai) `Museums - Indexers` *2026-06-08*
+- [The Cypherpunk Library](https://www.cypherpunkbooks.com) `Museums - Indexers` *2026-06-08*
 - [Toward a working definition of paperclip-punk](https://www.virtualelena.co/p/toward-a-working-definition-of-paperclip?hide_intro_popup=true) `Arts` *2026-06-05*
-- [Fernando S. Cardo](https://www.ferscardo.com) `Tech` *2026-06-05*
-- [Samuel Corsan | 16-year-old full stack developer](https://disam.dev) `Tech` *2026-06-05*
 - [When AI builds itself \ Anthropic](https://www.anthropic.com/institute/recursive-self-improvement) `Tech` *2026-06-05*
+- [Samuel Corsan | 16-year-old full stack developer](https://disam.dev) `Tech` *2026-06-05*
+- [Fernando S. Cardo](https://www.ferscardo.com) `Tech` *2026-06-05*
 - [archive.ph](https://archive.ph/bcpZl) `Reads` *2026-06-05*
 - [MAIN CHARACTER ENERGY - by anna - chiasm](https://chiasm.substack.com/p/main-character-energy) `Ideas` *2026-06-05*
 - [The Biggest Tech Fellowship List | fellows.best](https://fellows.best) `Museums - Indexers` *2026-06-05*
 - [River](https://river.site) `Collectives and Magazines` *2026-06-05*
 - [doble.io](https://doble.io) `Tech` *2026-06-04*
-- [PlayStation Architecture | A Practical Analysis](https://www.copetti.org/writings/consoles/playstation) `Tech` *2026-06-03*
 - [Is Frontier Asynchronous RL Solved? — Luke J. Huang](https://luk-huang.github.io/personal-website/blog/is-frontier-asynchronous-rl-solved.html) `Tech` *2026-06-03*
 - [1-Click GitHub Token Stealing via a VSCode Bug – Ammar's Blog](https://blog.ammaraskar.com/github-token-stealing) `Tech` *2026-06-03*
+- [PlayStation Architecture | A Practical Analysis](https://www.copetti.org/writings/consoles/playstation) `Tech` *2026-06-03*
 - [If you let AI do your writing, I will come to your house and kill you](https://samkriss.substack.com/p/if-you-let-ai-do-your-writing-i-will) `Reads` *2026-06-03*
 - [purplepill.vision](http://purplepill.vision) `Ideas` *2026-06-03*
 - [The Bloomberg terminal for AI research · Sophon](https://sophon.at/homepage) `Museums - Indexers` *2026-06-03*
@@ -875,8 +877,8 @@ Collection of places on the internet I enjoyed.
 - [Letterform Archive](https://letterformarchive.org) `Collectives and Magazines` *2026-06-01*
 - [Domain Expertise Has Always Been the Real Moat | Aaron Brethorst](https://www.brethorsting.com/blog/2026/05/domain-expertise-has-always-been-the-real-moat) `Tech` *2026-05-31*
 - [When AI Starts Writing Systems Code | Core Automation](https://www.coreauto.com/blog/when-ai-starts-writing-systems-code) `Tech` *2026-05-30*
-- [Snowboard Kids 2 is 100% Decompiled | Chris' Blog](https://blog.chrislewis.au/snowboard-kids-2-is-100-decompiled) `Tech` *2026-05-30*
 - [On Rendering Diffs :: Pierre Computer Company](https://pierre.computer/writing/on-rendering-diffs) `Tech` *2026-05-30*
+- [Snowboard Kids 2 is 100% Decompiled | Chris' Blog](https://blog.chrislewis.au/snowboard-kids-2-is-100-decompiled) `Tech` *2026-05-30*
 - [The Last Technical Interview — Steve Yegge](https://steve-yegge.medium.com/the-last-technical-interview-bc13ddcf4564) `Reads` *2026-05-30*
 - [DEMON: Diffusion Engine for Musical Orchestrated Noise](https://daydreamlive.github.io/DEMON) `Academic Papers and Resources` *2026-05-29*
 - [China's Robotics Dream Began in 1972 - by Irene Zhang](https://open.substack.com/pub/chinatalk/p/chinas-father-of-robotics?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-05-29*
@@ -890,26 +892,26 @@ Collection of places on the internet I enjoyed.
 - [nothing will change your life more than saying what you actually want to say](https://www.avabear.xyz/p/nothing-will-change-your-life-more) `Ideas` *2026-05-26*
 - [Jira IS Turing-Complete](https://seriot.ch/computation/jira.html) `Tech` *2026-05-25*
 - [Personalization in the Era of LLMs - Shivam Verma, Spotify - YouTube](https://youtu.be/5YSJEP0HWzM?is=9Djm8TdHPWTkgWkZ) `Tech` *2026-05-25*
+- [archive.ph](https://archive.ph/iUvP0) `Reads` *2026-05-25*
 - [Why British nuclear flopped - by Alex Chalmers](https://www.worksinprogress.news/p/why-british-nuclear-flopped?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-25*
 - [Endometriosis is an incredibly interesting disease](https://www.owlposting.com/p/endometriosis-is-an-incredibly-interesting) `Reads` *2026-05-25*
-- [archive.ph](https://archive.ph/iUvP0) `Reads` *2026-05-25*
 - [Home - CyPhy Life](https://cyphy.life) `Collectives and Magazines` *2026-05-25*
 - [Stable Audio 3](https://arxiv.org/html/2605.17991v1) `Academic Papers and Resources` *2026-05-24*
 - [Frontier labs don’t use most AI compute (yet) - by Josh You](https://substack.com/@joshyou/note/p-198579194?utm_source=notes-share-action&r=bdhc9) `Tech` *2026-05-24*
 - [Stable Audio 3, explained in 5 figures - by Jordi Pons](https://artintech.substack.com/p/stable-audio-3-explained-in-5-figures) `Tech` *2026-05-24*
-- [The PMA: Nockchain’s Persistent Memory Arena](https://nockchain.ghost.io/the-pma/?ref=nockchain-newsletter) `Tech` *2026-05-23*
 - [The Hardware Lottery](https://hardwarelottery.github.io) `Tech` *2026-05-23*
-- [Leaving the Physical World | Electronic Frontier Foundation](https://www.eff.org/pages/leaving-physical-world) `Reads` *2026-05-23*
-- [China’s AI optimism isn’t what it seems - by Zilan Qian](https://open.substack.com/pub/chinatalk/p/chinas-ai-optimism-isnt-what-it-seems?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-05-23*
+- [The PMA: Nockchain’s Persistent Memory Arena](https://nockchain.ghost.io/the-pma/?ref=nockchain-newsletter) `Tech` *2026-05-23*
 - [Why Japanese companies do so many different things](https://davidoks.blog/p/why-japanese-companies-do-so-many) `Reads` *2026-05-23*
 - [EVERY SUPPLY CHAIN IN THE WORLD - by vincent huang](https://mindslice.substack.com/p/every-supply-chain-in-the-world) `Reads` *2026-05-23*
+- [Leaving the Physical World | Electronic Frontier Foundation](https://www.eff.org/pages/leaving-physical-world) `Reads` *2026-05-23*
+- [China’s AI optimism isn’t what it seems - by Zilan Qian](https://open.substack.com/pub/chinatalk/p/chinas-ai-optimism-isnt-what-it-seems?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-05-23*
 - [Model disproves a discrete geometry conjecture | OpenAI](https://openai.com/index/model-disproves-discrete-geometry-conjecture) `Tech` *2026-05-21*
 - [A data driven study of a large scale micro component architecture Niklas Gustavsson -GSAS23 - YouTube](https://www.youtube.com/watch?v=sfCQmjRJ7TI) `Tech` *2026-05-21*
 - [Map of Metal](https://mapofmetal.com) `Tools and Interactive Websites` *2026-05-21*
 - [The Types Of Candidate You Find In The California Gubernatorial Race](https://open.substack.com/pub/astralcodexten/p/the-types-of-candidate-you-find-in?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-05-19*
 - [Soundscape Zone: multi-zone separation demo — GPU Audio](https://gpu.audio/newsfeed/soundscape-zone-multi-zone-separation-demo-78) `Tech` *2026-05-18*
-- [Why Are Testosterone Levels Rising? - Cremieux Recueil](https://open.substack.com/pub/cremieux/p/why-are-testosterone-levels-rising?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Ideas` *2026-05-17*
 - [how to enter side doors - by maja - velvet noise](https://velvetnoise.substack.com/p/how-to-enter-side-doors?r=1gcxb&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true&triedRedirect=true&_src_ref=t.co) `Ideas` *2026-05-17*
+- [Why Are Testosterone Levels Rising? - Cremieux Recueil](https://open.substack.com/pub/cremieux/p/why-are-testosterone-levels-rising?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Ideas` *2026-05-17*
 - [Autonomous AI research for nanogpt speedrun](https://www.primeintellect.ai/auto-nanogpt) `Tech` *2026-05-15*
 - [Mullvad exit IPs as a fingerprinting vector | tmctmt](https://tmctmt.com/posts/mullvad-exit-ips-as-a-fingerprinting-vector) `Tech` *2026-05-15*
 - [What's with all the slide decks?](https://open.substack.com/pub/dynomight/p/slides?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Ideas` *2026-05-15*
@@ -926,67 +928,67 @@ Collection of places on the internet I enjoyed.
 - [The Hashish Cook Book : Panama Rose : Free Download, Borrow, and Streaming : Internet Archive](https://archive.org/details/hashishcookbook00pana/page/10/mode/2up) `Weird` *2026-05-10*
 - [Loveland frog - Wikipedia](https://en.wikipedia.org/wiki/Loveland_frog) `Wikis` *2026-05-09*
 - [A New Rose: The First Simple Symmetric 11-Venn Diagram (arXiv)](https://arxiv.org/pdf/1207.6452) `Academic Papers and Resources` *2026-05-09*
-- [Proceedings of the Institute for a Christian Machine Intelligence](https://icmi-proceedings.com) `Academic Papers and Resources` *2026-05-09*
 - [APA PsycNet article 2018-03783-002](https://psycnet.apa.org/buy/2018-03783-002) `Academic Papers and Resources` *2026-05-09*
+- [Proceedings of the Institute for a Christian Machine Intelligence](https://icmi-proceedings.com) `Academic Papers and Resources` *2026-05-09*
 - [tresguiastext.htm](https://www.hronir.org/tresguiastext.htm) `Arts` *2026-05-09*
 - [Víctor Nubla - Wikipedia, la enciclopedia libre](https://es.wikipedia.org/wiki/V%C3%ADctor_Nubla) `Arts` *2026-05-09*
 - [MACROMASSA 79-97 on Vimeo](http://vimeo.com/showcase/1541697) `Arts` *2026-05-09*
 - [portalcast.htm](https://www.hronir.org/portalcast.htm) `Arts` *2026-05-09*
-- [The God Protocols | Satoshi Nakamoto Institute](https://nakamotoinstitute.org/library/the-god-protocols) `Tech` *2026-05-09*
-- [All In On Fusion - by Caleb Harding - ChinaTalk](https://www.chinatalk.media/p/all-in-on-fusion?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-05-09*
 - [How to Buy Cheap Claude Tokens in China - by Zilan Qian](https://www.chinatalk.media/p/how-to-buy-cheap-claude-tokens-in?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-05-09*
 - [How to Score Economic Security - ChinaTalk](https://www.chinatalk.media/p/measuring-americas-chokepoints?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-05-09*
 - [Notes from inside China's AI labs - by Nathan Lambert](https://www.interconnects.ai/p/notes-from-inside-chinas-ai-labs?hide_intro_popup=true) `Tech` *2026-05-09*
+- [All In On Fusion - by Caleb Harding - ChinaTalk](https://www.chinatalk.media/p/all-in-on-fusion?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-05-09*
+- [The God Protocols | Satoshi Nakamoto Institute](https://nakamotoinstitute.org/library/the-god-protocols) `Tech` *2026-05-09*
 - [My Internet: Sam Kriss - by Nick Catucci - Embedded](https://substack.com/home/post/p-196423817) `Reads` *2026-05-09*
-- [Notes on Jensen v Dwarkesh - by Jordan Schneider](https://www.chinatalk.media/p/notes-on-jensen-v-dwarkesh?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-09*
 - [The Magical Methane Machine - by Brendan Borrell](https://www.corememory.com/p/the-magical-methane-machine-casey-handmer-terraform?hide_intro_popup=true) `Reads` *2026-05-09*
 - [Notes on the Hantavirus Outbreak](https://borretti.me/article/notes-on-the-hantavirus-outbreak) `Reads` *2026-05-09*
-- [The anti-market delusion at the heart of the housing crisis](https://www.theargumentmag.com/p/the-anti-market-delusion-at-the-heart?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-09*
 - [The AI Becker problem - by Luis Garicano](https://www.siliconcontinent.com/p/the-ai-becker-problem) `Reads` *2026-05-09*
+- [The anti-market delusion at the heart of the housing crisis](https://www.theargumentmag.com/p/the-anti-market-delusion-at-the-heart?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-09*
 - [UBI advocates should watch South Korea - by Lars Doucet](https://progressandpoverty.substack.com/p/ubi-advocates-should-watch-south?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-09*
 - [The Bad Econ Takes Bracket 2026 - by Jack Whitcomb](https://jackonomics.substack.com/p/the-bad-econ-takes-bracket-2026) `Reads` *2026-05-09*
+- [Notes on Jensen v Dwarkesh - by Jordan Schneider](https://www.chinatalk.media/p/notes-on-jensen-v-dwarkesh?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-09*
 - [Feynman's Razor - Defender’s Corner](https://defenderofthebasic.substack.com/p/feynmans-razor) `Ideas` *2026-05-09*
-- [moloch and the machines - by Adam Aleksic](https://etymology.substack.com/p/moloch-and-the-machines?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-05-09*
 - [Contra Everyone On Taste - by Scott Alexander](https://www.astralcodexten.com/p/contra-everyone-on-taste?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-05-09*
-- [Where Are You in the Context Supply Chain?](https://educatedguesser.substack.com/p/where-are-you-in-the-context-supply?triedRedirect=true) `Ideas` *2026-05-09*
 - [City parenting has become a financial flex — The Economist](https://www.economist.com/united-states/2026/05/06/city-parenting-has-become-a-financial-flex?giftId=NTBmYTQxN2EtNTU5OC00ZTg1LTg2ZjktNGRjYjFjNDcwODE5&utm_campaign=gifted_article) `Ideas` *2026-05-09*
+- [moloch and the machines - by Adam Aleksic](https://etymology.substack.com/p/moloch-and-the-machines?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-05-09*
+- [Where Are You in the Context Supply Chain?](https://educatedguesser.substack.com/p/where-are-you-in-the-context-supply?triedRedirect=true) `Ideas` *2026-05-09*
 - [Evidence — Musk v. Altman](https://evidence.mts.now) `Tools and Interactive Websites` *2026-05-09*
 - [My Dad Is Gay For Pussy - by Thailand Strip Club Reviewer](https://zoomtarded.substack.com/p/my-dad-is-gay-for-pussy?utm_source=%2Finbox&utm_medium=reader2) `Weird` *2026-05-09*
 - [ACX Review Archive](https://acxreviews.robennals.org) `Museums - Indexers` *2026-05-09*
 - [Arbitrage Analysis in Polymarket NBA Markets (arXiv)](https://arxiv.org/pdf/2605.00864) `Academic Papers and Resources` *2026-05-08*
 - [The map that keeps Burning Man honest](https://www.not-ship.com/burning-man-moop) `Reads` *2026-05-08*
 - [Trouble in YIMBYLand: What Can We Learn from Singapore's Housing Miracle?](https://www.global-developments.org/p/trouble-in-yimbyland-singapores-housing?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-08*
-- [Africa is Doing Worse Than You Think - by Nicholas Decker](https://nicholasdecker.substack.com/p/africa-is-doing-worse-than-you-think?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-08*
 - [What will be scarce? - by Alex Imas - Ghosts of Electricity](https://aleximas.substack.com/p/what-will-be-scarce) `Reads` *2026-05-08*
+- [Africa is Doing Worse Than You Think - by Nicholas Decker](https://nicholasdecker.substack.com/p/africa-is-doing-worse-than-you-think?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-08*
 - [Don’t Reject Data Centers. Negotiate Harder.](https://progressandpoverty.substack.com/p/dont-reject-data-centers-negotiate?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-05-08*
 - [Delivering low-latency voice AI at scale | OpenAI](https://openai.com/index/delivering-low-latency-voice-ai-at-scale) `Tech` *2026-05-07*
 - [Roboflow 100: A New Object Detection Benchmark](https://www.rf100.org) `Academic Papers and Resources` *2026-05-06*
 - [archive.ph](https://archive.ph/Id25K) `Reads` *2026-05-06*
 - [Stuck Culture: El museo del Presente - by Gala - GirlPope](https://girlpope.substack.com/p/stuck-culture-el-museo-del-presente?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-06*
-- [Why shoplifting is bad - by Noah Smith - Noahpinion](https://www.noahpinion.blog/p/why-shoplifting-is-bad?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-06*
 - [Your Power Tools Got Worse On Purpose | Who Really Owns DeWalt, Craftsman, and Milwaukee?](https://www.worseonpurpose.com/p/your-power-tools-got-worse-on-purpose) `Reads` *2026-05-06*
+- [Why shoplifting is bad - by Noah Smith - Noahpinion](https://www.noahpinion.blog/p/why-shoplifting-is-bad?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-06*
 - [Pope Leo on AI: new generations must be helped, not hindered](https://0x0.st/Pjmb.html) `Ideas` *2026-05-06*
 - [No Jensen, Not All Compute is Created Equal](https://www.chinatalk.media/p/no-jensen-not-all-compute-is-created?utm_source=%2Finbox&utm_medium=reader2) `Tech` *2026-05-05*
 - [Lying for a Climate Crusade - Cremieux Recueil](https://www.cremieux.xyz/p/lying-for-climate-crusading) `Reads` *2026-05-05*
 - [Epistemic Fences - Theory & Practice - Defender’s Corner](https://defenderofthebasic.substack.com/p/epistemic-fences-theory-and-practice?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-05*
 - [So, why is this game getting so much ATTENTION? (Part V)](https://vidhvat.substack.com/p/so-why-is-this-game-getting-so-much-326) `Reads` *2026-05-05*
 - [Asociación Amigos de los Relojes de Sol (AARS) | "Defecit sol, nemo respicit" (G175)](https://relojesdesol.info) `Collectives and Magazines` *2026-05-05*
-- [Inicio - Barcelona Zettascale Lab](https://bzl.es) `Tech` *2026-05-04*
-- [magecart injection on evilcontrollers](https://blog.spin.rip/evilcontrollers-magecart-injection) `Tech` *2026-05-04*
 - [Talking to Transformers — Mira Blog](https://miraos.org/blog/2026/05/02/talking-to-transformers) `Tech` *2026-05-04*
 - [Agentic Coding is a Trap | Lars Faye](https://larsfaye.com/articles/agentic-coding-is-a-trap) `Tech` *2026-05-04*
 - [Laws of Tech: Commoditize Your Complement · Gwern.net](https://gwern.net/complement) `Tech` *2026-05-04*
-- [Why Is Schizophrenia So Hard to Tackle?](https://www.theseedsofscience.pub/p/why-is-schizophrenia-so-hard-to-tackle?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Reads` *2026-05-04*
-- [The smelly baby problem - by Virginia Postrel](https://www.worksinprogress.news/p/how-disposable-diapers-conquered?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-04*
+- [Inicio - Barcelona Zettascale Lab](https://bzl.es) `Tech` *2026-05-04*
+- [magecart injection on evilcontrollers](https://blog.spin.rip/evilcontrollers-magecart-injection) `Tech` *2026-05-04*
 - [“Self-experiment risk-taking interview”, by Elizabeth van Nostrand, Gwern · Gwern.net](https://gwern.net/interview-risk) `Reads` *2026-05-04*
 - [How an Oil Refinery Works - by Brian Potter](https://www.construction-physics.com/p/how-an-oil-refinery-works?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-04*
 - [Do Women Reproduce More than Men? - by Tomas Pueyo](https://unchartedterritories.tomaspueyo.com/p/do-women-reproduce-more-than-men?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Reads` *2026-05-04*
+- [The smelly baby problem - by Virginia Postrel](https://www.worksinprogress.news/p/how-disposable-diapers-conquered?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-05-04*
+- [Why Is Schizophrenia So Hard to Tackle?](https://www.theseedsofscience.pub/p/why-is-schizophrenia-so-hard-to-tackle?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Reads` *2026-05-04*
+- [Hacking Smartphone ESP Apps · Gwern.net](https://gwern.net/esp-hacking) `Ideas` *2026-05-04*
+- [Make Your Own Micro Forest - Offrange](https://ambrook.com/offrange/environment/a-forest-in-your-pocket) `Ideas` *2026-05-04*
 - [The Most Important Charts In The World - by Zvi Mowshowitz](https://thezvi.substack.com/p/the-most-important-charts-in-the?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-05-04*
 - [An environmentalist gets lunch](https://www.worksinprogress.news/p/notes-on-progress-an-environmentalist) `Ideas` *2026-05-04*
 - [My Talk at the European Parliament - by Joshua Citarella](https://joshuacitarella.substack.com/p/my-talk-at-the-european-parliament?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-05-04*
 - [Your Attempt To Solve Debate Will Not Work](https://www.astralcodexten.com/p/your-attempt-to-solve-debate-will?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-05-04*
-- [Hacking Smartphone ESP Apps · Gwern.net](https://gwern.net/esp-hacking) `Ideas` *2026-05-04*
-- [Make Your Own Micro Forest - Offrange](https://ambrook.com/offrange/environment/a-forest-in-your-pocket) `Ideas` *2026-05-04*
 - [The Tech Emails Files](https://files.techemails.com) `Museums - Indexers` *2026-05-04*
 - [What Makes Art Great? - Nabeel S. Qureshi](https://open.substack.com/pub/nabeelqu/p/what-makes-art-great?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Arts` *2026-05-03*
 - [stupid nyt](https://walzr.com/stupid-nyt) `Collectives and Magazines` *2026-05-03*
@@ -996,15 +998,15 @@ Collection of places on the internet I enjoyed.
 - [The Coding Assistant Breakdown: More Tokens Please](https://newsletter.semianalysis.com/p/the-coding-assistant-breakdown-more?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Tech` *2026-05-02*
 - [The Mystery in the Medicine Cabinet—Asterisk](https://asteriskmag.com/issues/14/the-mystery-in-the-medicine-cabinet) `Reads` *2026-05-02*
 - [Notes on a non-profit indicted for bank fraud](https://www.bitsaboutmoney.com/archive/nonprofit-indicted-bank-fraud) `Reads` *2026-05-02*
-- [A promised land of esperanto and zinc - by Jonn Elledge](https://open.substack.com/pub/jonn/p/a-promised-land-of-esperanto-and?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-05-02*
 - [openai burns the boats - by Ethan Ding - mandates](https://ethanding.substack.com/p/openai-burns-the-boats) `Reads` *2026-05-02*
-- [What Deontological Bars? - by Scott Alexander](https://open.substack.com/pub/astralcodexten/p/what-deontological-bars?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-05-02*
+- [A promised land of esperanto and zinc - by Jonn Elledge](https://open.substack.com/pub/jonn/p/a-promised-land-of-esperanto-and?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-05-02*
 - [Notes on the Future of Quantitative Social Science](https://rohanalexander.github.io/notes_on_the_future) `Reads` *2026-05-02*
-- [Cloud Labs and the Floodlight Effect - by William H. Bragg](https://open.substack.com/pub/partialagonism/p/cloud-labs-and-the-floodlight-effect?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Ideas` *2026-05-02*
+- [What Deontological Bars? - by Scott Alexander](https://open.substack.com/pub/astralcodexten/p/what-deontological-bars?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-05-02*
 - [Social Credit - by Nicholas Decker - Homo Economicus](https://nicholasdecker.substack.com/p/social-credit?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-05-02*
+- [Cloud Labs and the Floodlight Effect - by William H. Bragg](https://open.substack.com/pub/partialagonism/p/cloud-labs-and-the-floodlight-effect?r=bdhc9&utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Ideas` *2026-05-02*
 - [Ourensec - Asociación de Ciberseguridad de Ourense](https://ourensec.org) `Collectives and Magazines` *2026-05-02*
-- [Peeking into VALORANT's Netcode | Riot Games](https://www.riotgames.com/en/news/peeking-valorants-netcode) `Tech` *2026-05-01*
 - [Articles - Toni López](https://www.tonilopezmr.com/articles) `Tech` *2026-05-01*
+- [Peeking into VALORANT's Netcode | Riot Games](https://www.riotgames.com/en/news/peeking-valorants-netcode) `Tech` *2026-05-01*
 - [Apocalypse Early Warning System](https://ews.kylemcdonald.net) `Tools and Interactive Websites` *2026-05-01*
 - [Reiner Pope on Dwarkesh Podcast — Practice Questions](https://reiner-flashcards.vercel.app) `Academic Papers and Resources` *2026-04-30*
 - [Thinking_with_Visual_Primitives.pdf · NodeLinker/deepseek-ai-Thinking-with-Visual-Primitives-deleted-repo at main](https://huggingface.co/datasets/NodeLinker/deepseek-ai-Thinking-with-Visual-Primitives-deleted-repo/blob/main/Thinking_with_Visual_Primitives.pdf) `Academic Papers and Resources` *2026-04-30*
@@ -1013,8 +1015,8 @@ Collection of places on the internet I enjoyed.
 - [Are Prediction Markets Good for Anything?—Asterisk](https://asteriskmag.com/issues/14/are-prediction-markets-good-for-anything?mc_cid=76767e11aa) `Reads` *2026-04-29*
 - [Introducing talkie: a 13B vintage language model from 1930](https://talkie-lm.com/introducing-talkie) `Academic Papers and Resources` *2026-04-28*
 - [GTFOBins](https://gtfobins.org) `Tech` *2026-04-28*
-- [LOLBAS](https://lolbas-project.github.io/#) `Tech` *2026-04-28*
 - [How I Broke the Anti-Bot Behind Nike, Kick, and Twitch — emro.cat](https://emro.cat/blog/how-i-broke-the-anti-bot-behind-nike-kick-and-twitch) `Tech` *2026-04-28*
+- [LOLBAS](https://lolbas-project.github.io/#) `Tech` *2026-04-28*
 - [THE INEFFABLE, COSMIC QUALITY OF ATTRACTION - by anna](https://chiasm.substack.com/p/the-ineffable-cosmic-quality-of-attraction) `Reads` *2026-04-28*
 - [ATTENTION ECONOMY - by anna - chiasm](https://chiasm.substack.com/p/attention-economy) `Reads` *2026-04-28*
 - [PRAGMA: Revolut Foundation Model](https://arxiv.org/html/2604.08649v1) `Academic Papers and Resources` *2026-04-27*
@@ -1031,8 +1033,8 @@ Collection of places on the internet I enjoyed.
 - [Ink & Switch](https://www.inkandswitch.com) `Collectives and Magazines` *2026-04-24*
 - [Si... (Kipling) - Wikipedia, la enciclopedia libre](https://es.wikipedia.org/wiki/Si..._(Kipling)) `Wikis` *2026-04-22*
 - [Tim Cook’s Impeccable Timing – Stratechery by Ben Thompson](https://stratechery.com/2026/tim-cooks-impeccable-timing) `Reads` *2026-04-22*
-- [Random thoughts while gazing at the misty AI Frontier](https://blog.eladgil.com/p/random-thoughts-while-gazing-at-the?publication_id=1119759&post_id=194229552&isFreemail=true&r=4vq35&triedRedirect=true) `Ideas` *2026-04-22*
 - [Bans on highly toxic pesticides could be an effective way to save lives from suicide - Our World in Data](https://ourworldindata.org/pesticide-bans-suicide-prevention?utm_source=OWID+Newsletter&utm_campaign=64f4828aba-RSS_EMAIL_CAMPAIGN&utm_medium=email&utm_term=0_2e166c1fc1-77833dd717-599516816) `Ideas` *2026-04-22*
+- [Random thoughts while gazing at the misty AI Frontier](https://blog.eladgil.com/p/random-thoughts-while-gazing-at-the?publication_id=1119759&post_id=194229552&isFreemail=true&r=4vq35&triedRedirect=true) `Ideas` *2026-04-22*
 - [Home | TimZaman.com](https://timzaman.com) `Tech` *2026-04-21*
 - [There are only four skills: design, technical, management and physical — LessWrong](https://www.lesswrong.com/posts/KRLGxCaqdgrotyB8z/there-are-only-four-skills-design-technical-management-and) `Ideas` *2026-04-19*
 - [Byte Magazine Volume 00 Number 01 - The Worlds Greatest Toy : Free Download, Borrow, and Streaming : Internet Archive](https://archive.org/details/byte-magazine-1975-09/mode/2up) `Museums - Indexers` *2026-04-19*
@@ -1045,9 +1047,9 @@ Collection of places on the internet I enjoyed.
 - [Center for Responsible, Decentralized Intelligence at Berkeley](https://rdi.berkeley.edu/blog/trustworthy-benchmarks-cont) `Academic Papers and Resources` *2026-04-13*
 - [The 2026 AI Index Report | Stanford HAI](https://hai.stanford.edu/ai-index/2026-ai-index-report) `Tech` *2026-04-13*
 - [anuraag — notes](https://anuraagw.me) `Tech` *2026-04-13*
+- [The secrets of the shinkansen](https://www.worksinprogress.news/p/the-secret-behind-japans-railways?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Reads` *2026-04-13*
 - [The China That Deng Built - by Coolest Cat - ChinaTalk](https://www.chinatalk.media/p/the-china-that-deng-built?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-04-13*
 - [Beyond the Sky - Colossus](https://colossus.com/article/beyond-the-sky-jeffrey-yan-hyperliquid) `Reads` *2026-04-13*
-- [The secrets of the shinkansen](https://www.worksinprogress.news/p/the-secret-behind-japans-railways?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Reads` *2026-04-13*
 - [Igor Girkin - Wikipedia](https://en.wikipedia.org/wiki/Igor_Girkin) `Wikis` *2026-04-12*
 - [WeakC4](https://2swap.github.io/WeakC4/explanation) `Tech` *2026-04-12*
 - [Agent Orange Did Not Cause Diabetes - by Nicholas Decker](https://open.substack.com/pub/nicholasdecker/p/agent-orange-did-not-cause-diabetes?r=bdhc9&utm_medium=ios) `Reads` *2026-04-12*
@@ -1067,8 +1069,8 @@ Collection of places on the internet I enjoyed.
 - [Lessons from scaling PostgreSQL queues to 100K events](https://www.rudderstack.com/blog/scaling-postgres-queue) `Tech` *2026-04-10*
 - [The Terrarium — LessWrong](https://www.lesswrong.com/posts/znbfRXHq285nS7NAh/the-terrarium) `Reads` *2026-04-10*
 - [Porting Mac OS X to the Nintendo Wii | Bryan Keller’s Dev Blog](https://bryankeller.github.io/2026/04/08/porting-mac-os-x-nintendo-wii.html) `Tech` *2026-04-09*
-- [S3 Files and the changing face of S3 | All Things Distributed](https://www.allthingsdistributed.com/2026/04/s3-files-and-the-changing-face-of-s3.html) `Tech` *2026-04-08*
 - [The Git Commands I Run Before Reading Any Code](https://piechowski.io/post/git-commands-before-reading-code) `Tech` *2026-04-08*
+- [S3 Files and the changing face of S3 | All Things Distributed](https://www.allthingsdistributed.com/2026/04/s3-files-and-the-changing-face-of-s3.html) `Tech` *2026-04-08*
 - [nytimes.com](https://www.nytimes.com/2026/04/08/business/bitcoin-satoshi-nakamoto-identity-adam-back.html?unlocked_article_code=1.ZVA.5_s8.hTKeCkV97kow&smid=tw-share) `Reads` *2026-04-08*
 - [Cyc - Wikipedia](https://en.wikipedia.org/wiki/Cyc) `Wikis` *2026-04-07*
 - [All Roads Lead to Robotics | Eric Jang](https://evjang.com/2024/03/03/all-roads-robots.html) `Tech` *2026-04-07*
@@ -1094,15 +1096,15 @@ Collection of places on the internet I enjoyed.
 - [Anatomy of the .claude/ Folder - by Avi Chawla](https://blog.dailydoseofds.com/p/anatomy-of-the-claude-folder) `Tech` *2026-03-28*
 - [Improving Composer through real-time RL · Cursor](https://cursor.com/blog/real-time-rl-for-composer) `Tech` *2026-03-28*
 - [Cancer - Sytse.com](https://sytse.com/cancer) `Reads` *2026-03-28*
-- [Reducing our monorepo size to improve developer velocity - Dropbox](https://dropbox.tech/infrastructure/reducing-our-monorepo-size-to-improve-developer-velocity) `Tech` *2026-03-27*
 - [The Proliferation of DarkSword: iOS Exploit Chain Adopted by Multiple Threat Actors | Google Cloud Blog](https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain) `Tech` *2026-03-27*
+- [Reducing our monorepo size to improve developer velocity - Dropbox](https://dropbox.tech/infrastructure/reducing-our-monorepo-size-to-improve-developer-velocity) `Tech` *2026-03-27*
 - [Why So Many Control Rooms Were Seafoam Green](https://bethmathews.substack.com/p/why-so-many-control-rooms-were-seafoam) `Reads` *2026-03-27*
 - [Running Tesla Model 3's Computer on My Desk Using Parts From Crashed Cars - bugs.xdavidhu.me](https://bugs.xdavidhu.me/tesla/2026/03/23/running-tesla-model-3s-computer-on-my-desk-using-parts-from-crashed-cars) `Tech` *2026-03-26*
 - [The Future of Trash — NYC DSNY, 2023 (PDF)](https://dsny.cityofnewyork.us/wp-content/uploads/reports/future-of-trash-april-2023.pdf) `Reads` *2026-03-26*
 - [Why America is so much better than Europe at immigration](https://www.theargumentmag.com/p/why-america-is-so-much-better-than?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-03-26*
 - [Chinese Titanium - by Irene Zhang - ChinaTalk](https://open.substack.com/pub/chinatalk/p/the-story-of-chinese-titanium?utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-03-25*
-- [Inside Gen 13: how we built our most powerful server yet](https://blog.cloudflare.com/gen13-config) `Tech` *2026-03-24*
 - [Fast regex search: indexing text for agent tools · Cursor](https://cursor.com/blog/fast-regex-search) `Tech` *2026-03-24*
+- [Inside Gen 13: how we built our most powerful server yet](https://blog.cloudflare.com/gen13-config) `Tech` *2026-03-24*
 - [WindowSwap - the calmest place on the internet](https://www.window-swap.com/Window) `Tools and Interactive Websites` *2026-03-24*
 - [Future Strategic Issues / Future Warfare Circa 2025 — NASA (PDF)](https://alachuacounty.us/Depts/epd/EPAC/Future%20Strategic%20Issues%20-%20Future%20Warfare%20Circa%202025%20-%20NASA.pdf) `Ideas` *2026-03-22*
 - [[2201.06387] The free energy principle made simpler but not too simple](https://arxiv.org/abs/2201.06387) `Academic Papers and Resources` *2026-03-21*
@@ -1120,8 +1122,8 @@ Collection of places on the internet I enjoyed.
 - [The case against conversational interfaces &laquo; julian.digital](https://julian.digital/2025/03/27/the-case-against-conversational-interfaces) `Ideas` *2026-03-18*
 - [Leanstral: Open-Source foundation for trustworthy vibe-coding | Mistral AI](https://mistral.ai/news/leanstral) `Tech` *2026-03-17*
 - [3000 Autists vs the World - by Rxmeen - RDX Written](https://open.substack.com/pub/rxmeen4201738/p/3000-autists-vs-the-world?utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-03-17*
-- [Why every cavity in your teeth leads to irreparable brain damage](https://open.substack.com/pub/lukasxp/p/why-every-cavity-in-your-teeth-leads?utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-03-16*
 - [Why poor countries stopped catching up - David Oks](https://open.substack.com/pub/davidoks/p/why-poor-countries-stopped-catching-690?utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-03-16*
+- [Why every cavity in your teeth leads to irreparable brain damage](https://open.substack.com/pub/lukasxp/p/why-every-cavity-in-your-teeth-leads?utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-03-16*
 - [How far back in time can you understand English?](https://open.substack.com/pub/colingorrie/p/how-far-back-in-time-understand-english?utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Reads` *2026-03-16*
 - [It's Time - by Jordan Schneider - ChinaTalk](https://open.substack.com/pub/chinatalk/p/its-time?utm_campaign=post-expanded-share&utm_medium=post%20viewer) `Ideas` *2026-03-16*
 - [Littlewood’s Law and the Global Media · Gwern.net](https://gwern.net/littlewood) `Ideas` *2026-03-16*
@@ -1130,11 +1132,11 @@ Collection of places on the internet I enjoyed.
 - [Carnaval Oleiros 2012 actuación Gelo - YouTube](https://youtu.be/_ThTwN4R7Fc?is=Pp1oLO5v3Ek7HjGJ) `Weird` *2026-03-15*
 - [Library of Short Stories](https://www.libraryofshortstories.com) `Museums - Indexers` *2026-03-15*
 - [Scaling Postgres connections with PgBouncer — PlanetScale](https://planetscale.com/blog/scaling-postgres-connections-with-pgbouncer) `Tech` *2026-03-14*
-- [Sophie Wang](https://www.sophielwang.com/blog/jpeg) `Tech` *2026-03-14*
 - [How Stripe’s document databases supported 99.999% uptime with zero-downtime data migrations](https://stripe.com/blog/how-stripes-document-databases-supported-99.999-uptime-with-zero-downtime-data-migrations?utm_source=perplexity) `Tech` *2026-03-14*
+- [Sophie Wang](https://www.sophielwang.com/blog/jpeg) `Tech` *2026-03-14*
 - [Xah Lee](http://xahlee.info) `Tech` *2026-03-14*
-- [ARTÍCULOS | radiohacking](https://www.davidmarugan.es/articulos) `Tech` *2026-03-13*
 - [Can LLMs Be Computers? | Percepta](https://www.percepta.ai/blog/can-llms-be-computers) `Tech` *2026-03-13*
+- [ARTÍCULOS | radiohacking](https://www.davidmarugan.es/articulos) `Tech` *2026-03-13*
 - [SEÑALES CURIOSAS | radiohacking](https://www.davidmarugan.es/senales-curiosas) `Reads` *2026-03-13*
 - [Digest | Jan/Feb 2026 | kipply's blog](https://kipp.ly/jan-feb-2026) `Reads` *2026-03-13*
 - [Willingness to look stupid is a genuine moat in creative work](https://sharif.io/looking-stupid) `Ideas` *2026-03-13*
@@ -1146,17 +1148,17 @@ Collection of places on the internet I enjoyed.
 - [getting absolutely eviscerated in my first substack beef](https://www.dannyjli.com/p/getting-absolutely-eviscerated-in?utm_campaign=post-expanded-share&utm_medium=web&triedRedirect=true) `Reads` *2026-03-12*
 - [Bubble Sorted Amen Break by Vee 🥑](https://parametricavocado.itch.io/amen-sorting) `Ideas` *2026-03-12*
 - [Bus und Reu](https://busundreu.com) `Arts` *2026-03-11*
-- [John Vining](https://jvining.com) `Tech` *2026-03-11*
 - [LLM Neuroanatomy: How I Topped the AI Leaderboard Without Changing a Single Weight | David Noel Ng](https://dnhkng.github.io/posts/rys) `Tech` *2026-03-11*
-- [Building a High-End AI Desktop | David Noel Ng](https://dnhkng.github.io/posts/hopper) `Tech` *2026-03-11*
+- [John Vining](https://jvining.com) `Tech` *2026-03-11*
 - [Remastera - Give Life Back to Music](https://remastera.com) `Tech` *2026-03-11*
+- [Building a High-End AI Desktop | David Noel Ng](https://dnhkng.github.io/posts/hopper) `Tech` *2026-03-11*
 - [I Ching / Table of Contents](https://iching.r053.org) `Reads` *2026-03-11*
 - [Ceride-i Adliye](https://adaletdergisi.adalet.gov.tr/ceride-i-adliye.html) `Museums - Indexers` *2026-03-11*
 - [RealTuner.online - Tune on a real Boss TU-3](https://realtuner.online) `Arts` *2026-03-10*
-- [Blog | Confer Blog](https://confer.to/blog) `Tech` *2026-03-10*
 - [AMI Labs: Real World. Real Intelligence.](https://amilabs.xyz) `Tech` *2026-03-10*
-- [RFC 3514: The Security Flag in the IPv4 Header](https://www.rfc-editor.org/rfc/rfc3514) `Tech` *2026-03-10*
 - [No, it doesn't cost Anthropic $5k per Claude Code user - Martin Alderson](https://martinalderson.com/posts/no-it-doesnt-cost-anthropic-5k-per-claude-code-user) `Tech` *2026-03-10*
+- [RFC 3514: The Security Flag in the IPv4 Header](https://www.rfc-editor.org/rfc/rfc3514) `Tech` *2026-03-10*
+- [Blog | Confer Blog](https://confer.to/blog) `Tech` *2026-03-10*
 - [ciberia.org | Flickr](https://www.flickr.com/photos/ciberia_org/with/26111710015) `Museums - Indexers` *2026-03-10*
 - [Last Statements](https://walzr.com/last-statements) `Museums - Indexers` *2026-03-09*
 - [Eval awareness in Claude Opus 4.6’s BrowseComp performance \ Anthropic](https://www.anthropic.com/engineering/eval-awareness-browsecomp) `Tech` *2026-03-08*
@@ -1183,32 +1185,32 @@ Collection of places on the internet I enjoyed.
 - [The First Fully General Computer Action Model | blog](https://si.inc/posts/fdm1) `Tech` *2026-02-25*
 - [How to build a distributed queue in a single JSON file on object storage](https://turbopuffer.com/blog/object-storage-queue) `Tech` *2026-02-25*
 - [I Taught My Dog to Vibe Code Games | Caleb Leak](https://www.calebleak.com/posts/dog-game) `Reads` *2026-02-25*
-- [Four Years at Tinybird - Jordi Villar](https://jordivillar.com/blog/tinybird) `Tech` *2026-02-24*
 - [Baguettotron Feature Explorer](https://lyramakesmusic.github.io/bread-slicer) `Tech` *2026-02-24*
-- [Inside Europe's busiest domestic abuse court](https://dispatch-media.com/inside-europes-busiest-domestic-abuse-court/?ref=dispatch-articles-newsletter) `Reads` *2026-02-24*
+- [Four Years at Tinybird - Jordi Villar](https://jordivillar.com/blog/tinybird) `Tech` *2026-02-24*
 - [FT ranking: Europe’s leading start-up hubs 2026](https://www.ft.com/content/ab05487c-72f9-4c1c-9acf-07768693b105?utm_source=Comunicaci%C3%B3n+Dozen&utm_campaign=ee321ab803-EMAIL_CAMPAIGN_2025_11_11_10_52_COPY_01&utm_medium=email&utm_term=0_-72c1a24e3a-461485423) `Reads` *2026-02-24*
+- [Inside Europe's busiest domestic abuse court](https://dispatch-media.com/inside-europes-busiest-domestic-abuse-court/?ref=dispatch-articles-newsletter) `Reads` *2026-02-24*
 - [The Hunt for Dark Breakfast – Ryan Moulton's Articles](https://moultano.wordpress.com/2026/02/22/the-hunt-for-dark-breakfast) `Ideas` *2026-02-24*
 - [Eric Slesinger | ericsles](https://ericslesinger.com) `Blogs` *2026-02-23*
-- [How I Use Claude Code | Boris Tane](https://boristane.com/blog/how-i-use-claude-code) `Tech` *2026-02-23*
-- [Look Ma, No Bubbles! Designing a Low-Latency Megakernel for Llama-1B · Hazy Research](https://hazyresearch.stanford.edu/blog/2025-05-27-no-bubbles) `Tech` *2026-02-23*
-- [How I built Timeframe, our family e-paper dashboard - Joel Hawksley](https://hawksley.org/2026/02/17/timeframe.html) `Tech` *2026-02-23*
-- [THE 2028 GLOBAL INTELLIGENCE CRISIS](https://www.citriniresearch.com/p/2028gic) `Tech` *2026-02-23*
 - [WHEN MUST I START KICKING AND SCREAMING AT YOU THAT IT IS FUCKING HAPPENING](https://ceselder.substack.com/p/when-must-i-start-kicking-and-screaming?r=bdhc9&utm_medium=ios&triedRedirect=true) `Tech` *2026-02-23*
-- [frontier model training methodologies | Alex Wa’s Blog](https://djdumpling.github.io/2026/01/31/frontier_training.html) `Tech` *2026-02-23*
-- [The Trimodal Nature of Software Engineering Salaries in the Netherlands and Europe - The Pragmatic Engineer](https://blog.pragmaticengineer.com/software-engineering-salaries-in-the-netherlands-and-europe) `Tech` *2026-02-23*
+- [Look Ma, No Bubbles! Designing a Low-Latency Megakernel for Llama-1B · Hazy Research](https://hazyresearch.stanford.edu/blog/2025-05-27-no-bubbles) `Tech` *2026-02-23*
 - [GitHub - anomalyco/opencode: The open source coding agent.](https://github.com/anomalyco/opencode) `Tech` *2026-02-23*
 - [Agent Skills | OpenCode](https://opencode.ai/docs/skills) `Tech` *2026-02-23*
+- [How I Use Claude Code | Boris Tane](https://boristane.com/blog/how-i-use-claude-code) `Tech` *2026-02-23*
+- [THE 2028 GLOBAL INTELLIGENCE CRISIS](https://www.citriniresearch.com/p/2028gic) `Tech` *2026-02-23*
+- [How I built Timeframe, our family e-paper dashboard - Joel Hawksley](https://hawksley.org/2026/02/17/timeframe.html) `Tech` *2026-02-23*
+- [frontier model training methodologies | Alex Wa’s Blog](https://djdumpling.github.io/2026/01/31/frontier_training.html) `Tech` *2026-02-23*
+- [The Trimodal Nature of Software Engineering Salaries in the Netherlands and Europe - The Pragmatic Engineer](https://blog.pragmaticengineer.com/software-engineering-salaries-in-the-netherlands-and-europe) `Tech` *2026-02-23*
 - [My journey to the microwave alternate timeline — LessWrong](https://www.lesswrong.com/posts/8m6AM5qtPMjgTkEeD/my-journey-to-the-microwave-alternate-timeline) `Reads` *2026-02-23*
 - [On Craft in an Age of Abundance - by Sophie](https://www.inevitabilityresearch.com/p/on-craft-in-an-age-of-abundance?publication_id=1501680&utm_campaign=email-post-title&r=hjfy1&utm_medium=email) `Reads` *2026-02-23*
 - [Conviction](https://www.conviction.com/startups) `Ideas` *2026-02-23*
 - [Welcome • freemediaheckyeah](https://fmhy.net) `Museums - Indexers` *2026-02-23*
 - [La Bonilista — ¿Y si ardiera la Administración? 🔥](https://app.supermo.no/share/fe3cef7bf85b86e0/47d4a492b1) `Tech` *2026-02-22*
 - [Cost of Failure, Disruptive Innovation and Targeted Flexicurity — IEP Bocconi (PDF)](https://iep.unibocconi.eu/sites/default/files/media/attach/WP_Cost%20of%20Failure%2C%20Disruptive%20Innovation%20and%20Targeted%20Flexicurity_0.pdf) `Academic Papers and Resources` *2026-02-20*
+- [Child’s Play, by Sam Kriss](https://harpers.org/archive/2026/03/childs-play-sam-kriss-ai-startup-roy-lee) `Reads` *2026-02-20*
+- [Crime As Proxy For Disorder - by Scott Alexander](https://www.astralcodexten.com/p/crime-as-proxy-for-disorder) `Reads` *2026-02-20*
 - [Chinese Peptides](https://www.chinatalk.media/p/chinese-peptides) `Reads` *2026-02-20*
 - [The Kaggle Grandmasters Playbook: 7 Battle-Tested Modeling Techniques for Tabular Data | NVIDIA Technical Blog](https://developer.nvidia.com/blog/the-kaggle-grandmasters-playbook-7-battle-tested-modeling-techniques-for-tabular-data) `Reads` *2026-02-20*
 - [Cosmologically Unique IDs | Jason Fantl](https://jasonfantl.com/posts/Universal-Unique-IDs) `Reads` *2026-02-20*
-- [Child’s Play, by Sam Kriss](https://harpers.org/archive/2026/03/childs-play-sam-kriss-ai-startup-roy-lee) `Reads` *2026-02-20*
-- [Crime As Proxy For Disorder - by Scott Alexander](https://www.astralcodexten.com/p/crime-as-proxy-for-disorder) `Reads` *2026-02-20*
 - [Paged Out! -8 (PDF)](https://pagedout.institute/download/PagedOut_008.pdf) `Collectives and Magazines` *2026-02-20*
 - [The State of Machine Learning Competitions](https://mlcontests.com/state-of-machine-learning-competitions-2025/?ref=eo-s25-cta) `Tech` *2026-02-19*
 - [Google vs IPIDEA: Anatomy of a Residential Proxy Takedown](https://substack.thewebscraping.club/p/google-vs-ipidea-takedown?utm_source=share&utm_medium=android&r=1ned0w&triedRedirect=true) `Tech` *2026-02-18*
@@ -1226,9 +1228,9 @@ Collection of places on the internet I enjoyed.
 - [What Happened With Bio Anchors? - by Scott Alexander](https://www.astralcodexten.com/p/what-happened-with-bio-anchors) `Reads` *2026-02-13*
 - [Hard is Not Defensible &mdash; Alex Crompton](https://www.alexcrompton.com/blog/2017/05/26/hard-is-not-defensible) `Ideas` *2026-02-13*
 - [Pascual Merita](https://www.pascualmerita.com) `Blogs` *2026-02-12*
+- [Is China Cooking Waymo? - by Nick Corvino - ChinaTalk](https://www.chinatalk.media/p/is-china-cooking-waymo) `Tech` *2026-02-12*
 - [Text classification with Python 3.14's zstd module • Max Halford](https://maxhalford.github.io/blog/text-classification-zstd) `Tech` *2026-02-12*
 - [blog | Pascual Merita](https://www.pascualmerita.com/blog) `Tech` *2026-02-12*
-- [Is China Cooking Waymo? - by Nick Corvino - ChinaTalk](https://www.chinatalk.media/p/is-china-cooking-waymo) `Tech` *2026-02-12*
 - [Kanchipuram Saris & Thinking Machines | Alter Magazine](https://altermag.com/articles/kanchipuram-saris-and-thinking-machines) `Reads` *2026-02-12*
 - [New Literary Writing on Science, Technology & Progress.](https://altermag.com) `Collectives and Magazines` *2026-02-12*
 - [2025: Desde las alturas hasta las profundidades — César Alberca](https://www.cesalberca.com/es/blog/2025-reflexiones-en-profundidad) `Tech` *2026-02-11*
@@ -1252,9 +1254,9 @@ Collection of places on the internet I enjoyed.
 - [Lessons Learned Shipping 500 Units of my First Hardware Product](https://www.simonberens.com/p/lessons-learned-shipping-500-units) `Tech` *2026-02-04*
 - [Tax – Visualize and compare taxes worldwide](https://www.howmuch.tax) `Tools and Interactive Websites` *2026-02-04*
 - [The Universe of Discourse : About me](https://blog.plover.com/meta/about-me.html) `Blogs` *2026-02-03*
-- [queck⠶cog](https://cog.spin.systems) `Tech` *2026-02-03*
-- [Direct Current Data Centers – Terraform Industries Blog](https://terraformindustries.wordpress.com/2026/01/30/direct-current-data-centers) `Tech` *2026-02-03*
 - [minichord](https://minichord.com) `Tech` *2026-02-03*
+- [Direct Current Data Centers – Terraform Industries Blog](https://terraformindustries.wordpress.com/2026/01/30/direct-current-data-centers) `Tech` *2026-02-03*
+- [queck⠶cog](https://cog.spin.systems) `Tech` *2026-02-03*
 - [💎 ONNX](https://ocu.spin.systems/onnx) `Tech` *2026-02-03*
 - [Ian's Shoelace Site](https://www.fieggen.com/shoelace) `Museums - Indexers` *2026-02-03*
 - [Ashcan comic - Wikipedia](https://en.wikipedia.org/wiki/Ashcan_comic) `Wikis` *2026-02-02*
@@ -1268,8 +1270,8 @@ Collection of places on the internet I enjoyed.
 - [As Xubias Os Castros A Gaiteira | Historia de una barriada en imágenes y fotos antiguas](https://asxubiasoscastrosagaiteira.wordpress.com) `Reads` *2026-01-30*
 - [ROBOTON](http://bitcrusher.free.fr/roboton.html) `Arts` *2026-01-29*
 - [Arcee AI | Trinity Large: An Open 400B Sparse MoE Model](https://www.arcee.ai/blog/trinity-large) `Tech` *2026-01-29*
-- [ASCII Art Exhibition](http://ascii.netart-datenbank.org/start.html) `Tech` *2026-01-29*
 - [Henry Segerman](http://www.segerman.org) `Tech` *2026-01-29*
+- [ASCII Art Exhibition](http://ascii.netart-datenbank.org/start.html) `Tech` *2026-01-29*
 - [Lean Essays: Wicked Problems](https://www.leanessays.com/2002/01/wicked-problems.html) `Ideas` *2026-01-29*
 - [-SILVIOBERLUSCONI É UN BASTARDO PEDOFILO STRA ASSASSINO! SI, É PROPRIO COSÍ! É UN GENOCIDA, FIGLIO, MARITO, PADRE E MEGA PAGATORE DI PUTTANE: IL SATANISTA NAZISTA, IL SATA卐NAZISTA PEDOFILO, MAFIOSO, STRAGISTA SILVIO BERLUSCONI! NE SCRIVE IL MIO......](https://groups.google.com/g/alt.ascii-art/c/vMDBa5few-4?pli=1) `Weird` *2026-01-29*
 - [Naslovnica](https://wiki.ljudmila.org/Naslovnica) `Collectives and Magazines` *2026-01-29*
@@ -1277,29 +1279,29 @@ Collection of places on the internet I enjoyed.
 - [Analog hole - Wikipedia](https://en.wikipedia.org/wiki/Analog_hole) `Wikis` *2026-01-26*
 - [The Coming War on Car Ownership | the singularity is nearer](https://geohot.github.io//blog/jekyll/update/2026/01/25/war-on-car-ownership.html) `Tech` *2026-01-26*
 - [The Coming War on General Computation - Wikisource, the free online library](https://en.wikisource.org/wiki/The_Coming_War_on_General_Computation) `Tech` *2026-01-26*
-- [Yabir's blog](https://yabirgb.com/posts/dark-age) `Tech` *2026-01-26*
 - [GitHub · Where software is built](https://github.com/zartbot/blog/issues) `Tech` *2026-01-26*
+- [Yabir's blog](https://yabirgb.com/posts/dark-age) `Tech` *2026-01-26*
 - [The Possessed Machines: Dostoevsky's Demons and the Coming AGI Catastrophe](https://possessedmachines.com) `Reads` *2026-01-26*
 - [Dario Amodei — The Adolescence of Technology](https://www.darioamodei.com/essay/the-adolescence-of-technology) `Reads` *2026-01-26*
 - [Blog - Igor Babuschkin](https://babuschk.in/blog.html) `Blogs` *2026-01-25*
-- [DSHR's Blog: Internet Archive's Storage](https://blog.dshr.org/2026/01/internet-archives-storage.html) `Tech` *2026-01-25*
 - [Booting from a vinyl record – BOGIN, JR.](https://boginjr.com/it/sw/dev/vinyl-boot) `Tech` *2026-01-25*
 - [Gas Town’s Agent Patterns, Design Bottlenecks, and Vibecoding at Scale](https://maggieappleton.com/gastown) `Tech` *2026-01-25*
+- [DSHR's Blog: Internet Archive's Storage](https://blog.dshr.org/2026/01/internet-archives-storage.html) `Tech` *2026-01-25*
 - [Ronald Fisher - Wikipedia](https://en.wikipedia.org/wiki/Ronald_Fisher) `Wikis` *2026-01-24*
 - [phase8 - ACOUSTIC SYNTHESIZER | KORG (USA)](https://www.korg.com/us/products/dj/phase8/index.php) `Arts` *2026-01-24*
 - [About | elliot.my](https://elliot.my/about) `Blogs` *2026-01-24*
-- [Isometric NYC — cannoneyed](https://cannoneyed.com/projects/isometric-nyc) `Tech` *2026-01-24*
 - [Scaling PostgreSQL | OpenAI](https://openai.com/index/scaling-postgresql) `Tech` *2026-01-24*
+- [Isometric NYC — cannoneyed](https://cannoneyed.com/projects/isometric-nyc) `Tech` *2026-01-24*
 - [The Story | Proof of Corn](https://proofofcorn.com/story) `Tech` *2026-01-24*
+- [Video Games as Art · Gwern.net](https://gwern.net/video-game-art) `Reads` *2026-01-24*
 - [Sixteen thoughts on Greenland](https://www.siliconcontinent.com/p/sixteen-thoughts-on-greenland?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-01-24*
 - [Longing for the Cultural Revolution in China Today](https://www.chinatalk.media/p/longing-for-the-cultural-revolution?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-01-24*
 - [Does Pentagon Pizza Theory Work?](https://goflaw.substack.com/p/does-pentagon-pizza-theory-work) `Reads` *2026-01-24*
-- [Video Games as Art · Gwern.net](https://gwern.net/video-game-art) `Reads` *2026-01-24*
-- [A manifesto on shower temperature control](https://benholmen.com/blog/shower-temperature-control) `Reads` *2026-01-24*
 - [The CIA Poisoned My Dog - Never the Same River Twice](https://neverthesamerivertwice.substack.com/p/the-cia-poisoned-my-dog) `Reads` *2026-01-24*
 - [How Many Shower Controls Are There?, by Gwern, GPT-5.2 Pro · Gwern.net](https://gwern.net/shower-controls) `Reads` *2026-01-24*
-- [Why read novels? - DYNOMIGHT INTERNET NEWSLETTER](https://dynomight.substack.com/p/novels?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-01-24*
+- [A manifesto on shower temperature control](https://benholmen.com/blog/shower-temperature-control) `Reads` *2026-01-24*
 - [How To Cancel Someone - by Aella - Knowingless](https://aella.substack.com/p/how-to-cancel-someone?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-01-24*
+- [Why read novels? - DYNOMIGHT INTERNET NEWSLETTER](https://dynomight.substack.com/p/novels?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2026-01-24*
 - [archive.ph](https://archive.ph/3PGIf) `Reads` *2026-01-22*
 - [node.music // electroacoustic timeline](https://nodemusic.cc) `Arts` *2026-01-21*
 - [Foundation MoE Training Worklogs Part 1 - NOUS RESEARCH](https://nousresearch.com/moe-scaling-field-notes) `Tech` *2026-01-21*
@@ -1308,44 +1310,44 @@ Collection of places on the internet I enjoyed.
 - [OpenMAIL - OpenAI lawsuit emails](https://openmail.one/?6=) `Tools and Interactive Websites` *2026-01-18*
 - [abelard public education website](https://www.abelard.org/index.htm) `Weird` *2026-01-18*
 - [manifesto :: moonboy archive | Are.na](https://www.are.na/ertekin-erdin/manifesto-moonboy-archive) `Museums - Indexers` *2026-01-18*
-- [From Tokens to Burgers – A Water Footprint Face-Off](https://newsletter.semianalysis.com/p/from-tokens-to-burgers-a-water-footprint?utm_source=post-email-title&publication_id=6349492&post_id=184660216&utm_campaign=email-post-title&isFreemail=true&r=hjfy1&triedRedirect=true&utm_medium=email) `Tech` *2026-01-16*
 - [When Models Manipulate Manifolds: The Geometry of a Counting Task](https://transformer-circuits.pub/2025/linebreaks/index.html#prediction) `Tech` *2026-01-16*
+- [From Tokens to Burgers – A Water Footprint Face-Off](https://newsletter.semianalysis.com/p/from-tokens-to-burgers-a-water-footprint?utm_source=post-email-title&publication_id=6349492&post_id=184660216&utm_campaign=email-post-title&isFreemail=true&r=hjfy1&triedRedirect=true&utm_medium=email) `Tech` *2026-01-16*
 - [Hacking Kia: Remotely Controlling Cars With Just a License Plate](https://samcurry.net/hacking-kia) `Tech` *2026-01-16*
 - [Private inference | Confer Blog](https://confer.to/blog/2026/01/private-inference) `Tech` *2026-01-15*
-- [Rethinking Fast and Slow - by Carl Hendrick](https://carlhendrick.substack.com/p/rethinking-fast-and-slow) `Reads` *2026-01-15*
 - [Thinking vs Unfolding — LessWrong](https://www.lesswrong.com/posts/N7QtcqrN5hQwkjpGg/thinking-vs-unfolding) `Reads` *2026-01-15*
+- [Rethinking Fast and Slow - by Carl Hendrick](https://carlhendrick.substack.com/p/rethinking-fast-and-slow) `Reads` *2026-01-15*
 - [Solving the Electroporation Bottleneck](https://www.asimov.press/p/electroporation) `Reads` *2026-01-15*
 - [ASCII Clouds](https://caidan.dev/portfolio/ascii_clouds) `Tools and Interactive Websites` *2026-01-15*
 - [REVIEW: McDonald's Sprite - donald boat](https://donaldboat.substack.com/p/review-mcdonalds-sprite-b8f) `Weird` *2026-01-15*
 - [List of prematurely reported obituaries - Wikipedia](https://en.wikipedia.org/wiki/List_of_prematurely_reported_obituaries?ref=dispatch-media.com) `Wikis` *2026-01-11*
 - [Spite house - Wikipedia](https://en.wikipedia.org/wiki/Spite_house?ref=dispatch-media.com) `Wikis` *2026-01-11*
 - [The State of European Tech 2025](https://www.stateofeuropeantech.com) `Tech` *2026-01-11*
-- [GeoHistory Magazine Part 1 | 2025 Q4 - by Tomas Pueyo](https://unchartedterritories.tomaspueyo.com/p/geohistory-magazine-part-1-2025-q4?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Reads` *2026-01-11*
-- [a16z: The Power Brokers - Not Boring by Packy McCormick](https://www.notboring.co/p/a16z-the-power-brokers) `Reads` *2026-01-11*
-- [Venezuela’s Excrement - by Tomas Pueyo](https://unchartedterritories.tomaspueyo.com/p/venezuelas-excrement) `Reads` *2026-01-11*
-- [How Did TVs Get So Cheap? - by Brian Potter](https://www.construction-physics.com/p/how-did-tvs-get-so-cheap) `Reads` *2026-01-11*
-- [Why I'm a Quaker - by Ozy Brennan - Thing of Things](https://thingofthings.substack.com/p/why-im-a-quaker) `Reads` *2026-01-11*
 - [China's Rare Earths Chokehold: A Primer - ChinaTalk](https://www.chinatalk.media/p/chinas-rare-earths-chokehold-a-primer) `Reads` *2026-01-11*
 - [archive.is](https://archive.is/Y1xcB) `Reads` *2026-01-11*
-- [Is morality relative? - Optimally Irrational](https://www.optimallyirrational.com/p/is-morality-relative) `Reads` *2026-01-11*
+- [a16z: The Power Brokers - Not Boring by Packy McCormick](https://www.notboring.co/p/a16z-the-power-brokers) `Reads` *2026-01-11*
+- [How Did TVs Get So Cheap? - by Brian Potter](https://www.construction-physics.com/p/how-did-tvs-get-so-cheap) `Reads` *2026-01-11*
+- [Why I'm a Quaker - by Ozy Brennan - Thing of Things](https://thingofthings.substack.com/p/why-im-a-quaker) `Reads` *2026-01-11*
 - [Georgism through Land Leasing - by Jeff Fong](https://progressandpoverty.substack.com/p/georgism-through-land-leasing) `Reads` *2026-01-11*
 - [Highlights From The Comments On Boomers](https://www.astralcodexten.com/p/highlights-from-the-comments-on-boomers) `Reads` *2026-01-11*
+- [Is morality relative? - Optimally Irrational](https://www.optimallyirrational.com/p/is-morality-relative) `Reads` *2026-01-11*
 - [Is morality relative? - Optimally Irrational](https://www.optimallyirrational.com/p/is-morality-relative?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-01-11*
 - [What I've been reading recently - Jan 10, 2026](https://www.dwarkesh.com/p/notes-jan-10-2026) `Reads` *2026-01-11*
 - [Max Hodak - Do words mean anything?](https://maxhodak.com/writings/2021/01/30/do-words-mean-anything) `Reads` *2026-01-11*
+- [GeoHistory Magazine Part 1 | 2025 Q4 - by Tomas Pueyo](https://unchartedterritories.tomaspueyo.com/p/geohistory-magazine-part-1-2025-q4?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Reads` *2026-01-11*
+- [Venezuela’s Excrement - by Tomas Pueyo](https://unchartedterritories.tomaspueyo.com/p/venezuelas-excrement) `Reads` *2026-01-11*
 - [Stop focusing on your lack - by Neel Khare - Pipedreams](https://szplugz.substack.com/p/stop-focusing-on-your-lack?utm_medium=ios) `Ideas` *2026-01-11*
 - [London–Calcutta bus service - Wikipedia](https://en.wikipedia.org/wiki/London%E2%80%93Calcutta_bus_service) `Wikis` *2026-01-09*
 - [[Jan 7 2026] nanochat miniseries v1 · karpathy nanochat · Discussion -420 · GitHub](https://github.com/karpathy/nanochat/discussions/420) `Academic Papers and Resources` *2026-01-09*
 - [LaTeX Coffee Stains (PDF)](https://ctan.math.illinois.edu/graphics/pgf/contrib/coffeestains/coffeestains-en.pdf) `Academic Papers and Resources` *2026-01-09*
+- [Moravec's Paradox and the Robot Olympics](https://www.pi.website/blog/olympics) `Tech` *2026-01-09*
+- [RL Environments and RL for Science: Data Foundries and Multi-Agent Architectures](https://newsletter.semianalysis.com/p/rl-environments-and-rl-for-science) `Tech` *2026-01-09*
+- [The Final Offshoring](https://finaloffshoring.com) `Tech` *2026-01-09*
 - [BLAKE2s Hashing Accelerator: A Solo Tapeout Journey · Tales on the wire](https://essenceia.github.io/projects/blake2s_hashing_accelerator_a_solo_tapeout_journey) `Tech` *2026-01-09*
 - [A closer look at a BGP anomaly in Venezuela](https://blog.cloudflare.com/bgp-route-leak-venezuela) `Tech` *2026-01-09*
-- [RL Environments and RL for Science: Data Foundries and Multi-Agent Architectures](https://newsletter.semianalysis.com/p/rl-environments-and-rl-for-science) `Tech` *2026-01-09*
-- [Moravec's Paradox and the Robot Olympics](https://www.pi.website/blog/olympics) `Tech` *2026-01-09*
-- [The Final Offshoring](https://finaloffshoring.com) `Tech` *2026-01-09*
 - [How not to do research - Rajan Agarwal](https://www.rajan.sh/multiplayer) `Tech` *2026-01-09*
+- [GitHub - LRitzdorf/TheJeffDeanFacts: A consolidated list of the Jeff Dean Facts!](https://github.com/LRitzdorf/TheJeffDeanFacts) `Reads` *2026-01-09*
 - [Venezuela, el Futuro de la IA y el Nuevo Mapa Energético](https://esandrearomano.substack.com/p/venezuela-el-futuro-de-la-ia-y-el?r=6k752k&utm_medium=ios&shareImageVariant=overlay&triedRedirect=true) `Reads` *2026-01-09*
 - [The Dangers of Weak Men in The Society of the Antichrist](https://www.troynikov.io/essays/weak_men_antichrist) `Reads` *2026-01-09*
-- [GitHub - LRitzdorf/TheJeffDeanFacts: A consolidated list of the Jeff Dean Facts!](https://github.com/LRitzdorf/TheJeffDeanFacts) `Reads` *2026-01-09*
 - [Why Deepseek Appeasing Karens is Key to CCP Stability](https://www.chinatalk.media/p/why-deepseek-appeasing-karens-is) `Reads` *2026-01-09*
 - [Do You Know What You Know? — The Success Equation](http://confidence.success-equation.com) `Ideas` *2026-01-09*
 - [Art as a Leading Indicator - Shakos Metaheuristics](https://shakoist.substack.com/p/art-as-a-leading-indicator) `Ideas` *2026-01-09*
@@ -1365,15 +1367,15 @@ Collection of places on the internet I enjoyed.
 - [Cultural Eigenclusters](https://www.eigencultures.com/?dataset=american_cultural_evolution_2019_2023&clusters=1_bio_political_state_of_exception%2C2_remote_atomization_and_digital_dualism%2C3_epistemic_fragmentation_and_conspiracy) `Tools and Interactive Websites` *2026-01-04*
 - [Carrington Event - Wikipedia](https://en.wikipedia.org/wiki/Carrington_Event) `Wikis` *2026-01-03*
 - [Not For Human Consumption - by Somewhere - Vectorculture](https://vectorculture.substack.com/p/not-for-human-consumption) `Reads` *2026-01-03*
-- [When will computer hardware match the human brain? by Hans Moravec](https://jetpress.org/volume1/moravec.htm) `Academic Papers and Resources` *2026-01-02*
 - [INTELLIGENCE - ws563sd6050.pdf](https://stacks.stanford.edu/file/druid:ws563sd6050/ws563sd6050.pdf) `Academic Papers and Resources` *2026-01-02*
+- [When will computer hardware match the human brain? by Hans Moravec](https://jetpress.org/volume1/moravec.htm) `Academic Papers and Resources` *2026-01-02*
 - [Command Line Accounting in Context - Beancount Documentation](https://beancount.github.io/docs/command_line_accounting_in_context.html) `Tech` *2026-01-02*
 - [Reflections on 2025 - Samuel Albanie](https://samuelalbanie.substack.com/p/reflections-on-2025?utm_medium=web&triedRedirect=true) `Reads` *2026-01-02*
 - [Readme | Zhengdong](https://zhengdongwang.com/readme) `Tech` *2026-01-01*
 - [2025 letter | Zhengdong](https://zhengdongwang.com/2025/12/30/2025-letter.html) `Reads` *2026-01-01*
 - [Times New American: A Tale of Two Fonts - neverland](https://hsu.cy/2025/12/times-new-american) `Reads` *2026-01-01*
-- [The Electric Slide - by Packy McCormick and Sam D'Amico](https://www.notboring.co/p/the-electric-slide) `Ideas` *2026-01-01*
 - [the friendship theory of everything - by Ava](https://www.avabear.xyz/p/the-friendship-theory-of-everything) `Ideas` *2026-01-01*
+- [The Electric Slide - by Packy McCormick and Sam D'Amico](https://www.notboring.co/p/the-electric-slide) `Ideas` *2026-01-01*
 - [Ex-All: A-Gen v.01](https://ex-all.com/a-gen) `Arts` *2025-12-31*
 - [Bringing 4K and HDR to Anime at Netflix with Sol Levante | by Netflix Technology Blog | Netflix TechBlog](https://netflixtechblog.com/bringing-4k-and-hdr-to-anime-at-netflix-with-sol-levante-fa68105067cd) `Tech` *2025-12-31*
 - [Animated AI](https://animatedai.github.io) `Tech` *2025-12-31*
@@ -1386,14 +1388,14 @@ Collection of places on the internet I enjoyed.
 - [Cryptophasia - Wikipedia](https://en.wikipedia.org/wiki/Cryptophasia) `Wikis` *2025-12-29*
 - [List of people who have lived in airports - Wikipedia](https://en.wikipedia.org/wiki/List_of_people_who_have_lived_in_airports) `Wikis` *2025-12-29*
 - [∘.computer junk](https://outerproduct.net) `Tech` *2025-12-29*
-- [A Guide to Claude Code 2.0 and getting better at using coding agents | sankalp's blog](https://sankalp.bearblog.dev/my-experience-with-claude-code-20-and-how-to-get-better-at-using-coding-agents) `Tech` *2025-12-29*
 - [RickCarlino.com](https://rickcarlino.com/notes/electronics/my-first-meshtastic-network.html) `Tech` *2025-12-29*
+- [A Guide to Claude Code 2.0 and getting better at using coding agents | sankalp's blog](https://sankalp.bearblog.dev/my-experience-with-claude-code-20-and-how-to-get-better-at-using-coding-agents) `Tech` *2025-12-29*
 - [Christine Ye - Research](https://christine8888.github.io/work.html) `Tech` *2025-12-29*
 - [Inside the CIA’s secret mission to sabotage Afghanistan’s opium](https://archive.ph/S5dJJ) `Reads` *2025-12-29*
-- [How to be more agentic - by Cate Hall - Useful Fictions](https://usefulfictions.substack.com/p/how-to-be-more-agentic?utm_medium=web&triedRedirect=true) `Ideas` *2025-12-29*
 - [San Francisco Identities](https://walzr.com/sf-identities) `Ideas` *2025-12-29*
-- [Links for Winter 2026 - by Malmesbury - Telescopic Turnip](https://malmesbury.substack.com/p/links-for-winter-2026?utm_medium=web&triedRedirect=true) `Museums - Indexers` *2025-12-29*
+- [How to be more agentic - by Cate Hall - Useful Fictions](https://usefulfictions.substack.com/p/how-to-be-more-agentic?utm_medium=web&triedRedirect=true) `Ideas` *2025-12-29*
 - [Multiplayer browser games](https://wiki.migueldeoleiros.com/notes/20250801105822-multiplayer_browser_games) `Museums - Indexers` *2025-12-29*
+- [Links for Winter 2026 - by Malmesbury - Telescopic Turnip](https://malmesbury.substack.com/p/links-for-winter-2026?utm_medium=web&triedRedirect=true) `Museums - Indexers` *2025-12-29*
 - [Miguel Carranza - My role as a founder CTO: Year Eight](https://miguelcarranza.es/cto-year-8) `Tech` *2025-12-27*
 - [Rehn–Meidner model - Wikipedia](https://en.wikipedia.org/wiki/Rehn%E2%80%93Meidner_model) `Wikis` *2025-12-26*
 - [Lizardman's Constant - Wiktionary, the free dictionary](https://en.wiktionary.org/wiki/Lizardman%27s_Constant) `Wikis` *2025-12-26*
@@ -1410,48 +1412,48 @@ Collection of places on the internet I enjoyed.
 - [2025 LLM Year in Review | karpathy](https://karpathy.bearblog.dev/year-in-review-2025) `Tech` *2025-12-21*
 - [18,000 Reasons It’s So Hard to Build a Chip Factory in America - The New York Times](https://archive.ph/BnGZ1) `Tech` *2025-12-21*
 - [The Friendship That Made Google Huge | The New Yorker](https://archive.ph/usLjB) `Tech` *2025-12-21*
-- [you have all these rules, and you think they'll save you](https://mindslice.substack.com/p/you-have-all-these-rules-and-you) `Reads` *2025-12-21*
 - [1. Hiperstición - by NKR-OS - Tecgnosis y occultura.](https://nkr424503.substack.com/p/1-hipersticion) `Reads` *2025-12-21*
 - [All I Want for Christmas Are Unregulated Chinese Peptides](https://www.corememory.com/p/sf-rave-chinese-peptides) `Reads` *2025-12-21*
+- [you have all these rules, and you think they'll save you](https://mindslice.substack.com/p/you-have-all-these-rules-and-you) `Reads` *2025-12-21*
 - [How To Ask Questions The Smart Way](http://www.catb.org/esr/faqs/smart-questions.html) `Reads` *2025-12-21*
 - [Life on Britain's prison island](https://archive.ph/H21eE) `Reads` *2025-12-21*
 - [My Weirdest Experience — LessWrong](https://www.lesswrong.com/posts/FxjJn8ZyWPbm75qpP/my-weirdest-experience) `Ideas` *2025-12-21*
 - [Always Discard Fascist Policies — LessWrong](https://www.lesswrong.com/posts/bXoaRShdqbf2P9Ma9/always-discard-fascist-policies) `Ideas` *2025-12-21*
 - [Home - The XY Problem](https://xyproblem.info) `Ideas` *2025-12-21*
-- [The Frontier in 2025](https://frontier2025.netlify.app) `Tools and Interactive Websites` *2025-12-21*
-- [Swift Bricks - Cheap & Easy!](https://www.swift-conservation.org/swift_bricks.htm) `Tools and Interactive Websites` *2025-12-21*
 - [Latent Domains](https://latent.domains/met-public-art/index.html) `Tools and Interactive Websites` *2025-12-21*
+- [Swift Bricks - Cheap & Easy!](https://www.swift-conservation.org/swift_bricks.htm) `Tools and Interactive Websites` *2025-12-21*
+- [The Frontier in 2025](https://frontier2025.netlify.app) `Tools and Interactive Websites` *2025-12-21*
 - [Department of Justice | Epstein Library | United States Department of Justice](https://www.justice.gov/epstein) `Weird` *2025-12-21*
 - [coolthingsifoundontheinternet.com/brian](https://coolthingsifoundontheinternet.com/brian) `Museums - Indexers` *2025-12-21*
 - [Alexandria](https://sfalexandria.com/posts) `Collectives and Magazines` *2025-12-21*
 - [Principles of Vasocomputation: A Unification of Buddhist Phenomenology, Active Inference, and Physical Reflex (Part I) – Opentheory.net](https://opentheory.net/2023/07/principles-of-vasocomputation-a-unification-of-buddhist-phenomenology-active-inference-and-physical-reflex-part-i) `Academic Papers and Resources` *2025-12-19*
-- [DGoettlich/history-llms: Information hub for our project training the largest possible historical LLMs.](https://github.com/DGoettlich/history-llms) `Tech` *2025-12-19*
-- [Redacted by Counsel: A supply chain postmortem](https://heartbreak.ing) `Tech` *2025-12-19*
-- [How we pwned X (Twitter), Vercel, Cursor, Discord, and hundreds of companies through a supply-chain attack](https://gist.github.com/hackermondev/5e2cdc32849405fff6b46957747a2d28) `Tech` *2025-12-19*
 - [how to hack discord, vercel and more with one easy trick - eva's site](https://kibty.town/blog/mintlify) `Tech` *2025-12-19*
+- [How we pwned X (Twitter), Vercel, Cursor, Discord, and hundreds of companies through a supply-chain attack](https://gist.github.com/hackermondev/5e2cdc32849405fff6b46957747a2d28) `Tech` *2025-12-19*
+- [Redacted by Counsel: A supply chain postmortem](https://heartbreak.ing) `Tech` *2025-12-19*
+- [DGoettlich/history-llms: Information hub for our project training the largest possible historical LLMs.](https://github.com/DGoettlich/history-llms) `Tech` *2025-12-19*
 - [Empire of AI is wildly misleading on AI water use](https://andymasley.substack.com/p/empire-of-ai-is-wildly-misleading) `Tech` *2025-12-19*
 - [La insoportable levedad del shitpost - by Gala](https://girlpope.substack.com/p/la-insoportable-levedad-del-shitpost?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2025-12-19*
-- [Contra DSPy and GEPA](https://benanderson.work/blog/contra-dspy-gepa) `Tech` *2025-12-18*
 - [Cloudflare Radar 2025 Year in Review](https://radar.cloudflare.com/year-in-review/2025) `Tech` *2025-12-18*
+- [Contra DSPy and GEPA](https://benanderson.work/blog/contra-dspy-gepa) `Tech` *2025-12-18*
 - [Yakub (Nation of Islam) - Wikipedia](https://en.wikipedia.org/wiki/Yakub_(Nation_of_Islam)) `Wikis` *2025-12-17*
 - [Economics of Orbital vs Terrestrial Data Centers](https://andrewmccalip.com/space-datacenters) `Tech` *2025-12-17*
 - [nicholaschen.me/blogs/ontology-text-to-sql](https://nicholaschen.me/blogs/ontology-text-to-sql) `Tech` *2025-12-17*
-- [AI_s_Thermal_Cliff.pdf](https://www.jaguaranalytics.com/wp-content/uploads/2025/12/AI_s_Thermal_Cliff.pdf) `Tech` *2025-12-17*
 - [Liar's Valuation - by Nikunj Kothari - Balancing Act](https://writing.nikunjk.com/p/liars-valuation) `Tech` *2025-12-17*
+- [AI_s_Thermal_Cliff.pdf](https://www.jaguaranalytics.com/wp-content/uploads/2025/12/AI_s_Thermal_Cliff.pdf) `Tech` *2025-12-17*
 - [How We Built a Leading Reasoning Model (Olmo 3) - YouTube](https://www.youtube.com/watch?v=uaZ3yRdYg8A) `Academic Papers and Resources` *2025-12-16*
 - [Nature's many attempts to evolve a Nostr](https://newsletter.squishy.computer/p/natures-many-attempts-to-evolve-a) `Tech` *2025-12-16*
 - [Current Market Valuation | Data-Driven US Stock Market Valuation Models](https://www.currentmarketvaluation.com) `Reads` *2025-12-16*
 - [Why is South Korean fertility so low?](https://www.worksinprogress.news/p/why-is-south-korean-fertility-so) `Reads` *2025-12-16*
 - [Fun Life Experiments](https://docs.google.com/document/d/14fzPPAGdscb4wP-2tHTNQHV8BlK1jCSzeCPRn8zDojE/mobilebasic#cmnt_ref1) `Ideas` *2025-12-16*
 - [Heaven's Gate - How and When It May Be Entered](https://heavensgate.com) `Weird` *2025-12-16*
+- [Unambitious (v3) - by Vishal Prasad - Vishal’s Substack](https://vishalblog.substack.com/p/unambitious-v3) `Reads` *2025-12-15*
 - [How critical is ASML to GPU progress?](https://algon-33.github.io/2025-11-19-How%20critical%20is%20ASML%20to%20GPU%20progress.html) `Reads` *2025-12-15*
 - [The History of Xerox - by Bradford Morgan White](https://www.abortretry.fail/p/the-history-of-xerox) `Reads` *2025-12-15*
-- [Unambitious (v3) - by Vishal Prasad - Vishal’s Substack](https://vishalblog.substack.com/p/unambitious-v3) `Reads` *2025-12-15*
 - [Observations in China](https://hudzah.substack.com/p/observations-in-china?triedRedirect=true) `Ideas` *2025-12-15*
+- [Caracalla - Wikipedia](https://en.wikipedia.org/wiki/Caracalla) `Wikis` *2025-12-14*
 - [Black Army of Hungary - Wikipedia](https://en.wikipedia.org/wiki/Black_Army_of_Hungary) `Wikis` *2025-12-14*
 - [Sicilian Expedition - Wikipedia](https://en.wikipedia.org/wiki/Sicilian_Expedition) `Wikis` *2025-12-14*
 - [Lysenkoism - Wikipedia](https://en.wikipedia.org/wiki/Lysenkoism) `Wikis` *2025-12-14*
-- [Caracalla - Wikipedia](https://en.wikipedia.org/wiki/Caracalla) `Wikis` *2025-12-14*
 - [Cat gap - Wikipedia](https://en.wikipedia.org/wiki/Cat_gap) `Wikis` *2025-12-14*
 - [Stanford CRFM](https://crfm.stanford.edu/2023/06/16/anticipatory-music-transformer.html) `Academic Papers and Resources` *2025-12-14*
 - [Anticipatory Music Transformer](https://arxiv.org/html/2306.08620v2) `Academic Papers and Resources` *2025-12-14*
@@ -1474,10 +1476,10 @@ Collection of places on the internet I enjoyed.
 - [You can just do things: 5 frames](https://algon-33.github.io/2025-11-23-You%20can%20just%20do%20things%205%20frames.html) `Ideas` *2025-12-13*
 - [Space Industries Are Lifting Off - by Tomas Pueyo](https://substack.com/inbox/post/181162926) `Tech` *2025-12-10*
 - [EigenLoRAx](https://eigenlora.webflow.io) `Academic Papers and Resources` *2025-12-09*
-- [Abdelhadi | عبدالهادي](https://thegeeko.me) `Tech` *2025-12-08*
-- [How to put Tailscale on a jailbroken Kindle (and why you should)](https://tailscale.com/blog/tailscale-jailbroken-kindle) `Tech` *2025-12-08*
 - [Turtletoy](https://turtletoy.net) `Tech` *2025-12-08*
 - [Recortes 2025 - Javi Santana](https://javisantana.substack.com/p/recortes-2025) `Tech` *2025-12-08*
+- [Abdelhadi | عبدالهادي](https://thegeeko.me) `Tech` *2025-12-08*
+- [How to put Tailscale on a jailbroken Kindle (and why you should)](https://tailscale.com/blog/tailscale-jailbroken-kindle) `Tech` *2025-12-08*
 - [Bandcamp Daily](https://daily.bandcamp.com) `Collectives and Magazines` *2025-12-08*
 - [i cracked a $200 software protection in a day with xcopy](https://www.ud2.rip/blog/enigma-protector) `Tech` *2025-12-06*
 - [Perpetual futures, explained](https://www.bitsaboutmoney.com/archive/perpetual-futures-explained) `Reads` *2025-12-06*
@@ -1490,20 +1492,20 @@ Collection of places on the internet I enjoyed.
 - [Discover Great Writing - Paragraph](https://paragraph.com/home) `Collectives and Magazines` *2025-12-03*
 - [Focal point (game theory) - Wikipedia](https://en.wikipedia.org/wiki/Focal_point_(game_theory)) `Wikis` *2025-12-02*
 - [Lunar Society of Birmingham - Wikipedia](https://en.wikipedia.org/wiki/Lunar_Society_of_Birmingham) `Wikis` *2025-12-02*
-- [You and Your Research](https://www.cs.virginia.edu/~robins/YouAndYourResearch.html) `Reads` *2025-12-02*
 - [Experiences in Groups | Issue 51 | n+1 | Lily Scherlis](https://www.nplusonemag.com/issue-51/essays/experiences-in-groups) `Reads` *2025-12-02*
+- [You and Your Research](https://www.cs.virginia.edu/~robins/YouAndYourResearch.html) `Reads` *2025-12-02*
 - [How prompt caching works - Paged Attention and Automatic Prefix Caching plus practical tips | sankalp's blog](https://sankalp.bearblog.dev/how-prompt-caching-works) `Tech` *2025-12-01*
 - [The space of minds | karpathy](https://karpathy.bearblog.dev/the-space-of-minds) `Ideas` *2025-12-01*
 - [Underrated reasons to be thankful V](https://substack.com/inbox/post/180116489) `Ideas` *2025-12-01*
 - [Seeing Theory](https://seeing-theory.brown.edu) `Tools and Interactive Websites` *2025-11-30*
 - [Lumine: An Open Recipe for Building Generalist Agents in 3D Open Worlds - 2511.08892v1.pdf](https://arxiv.org/pdf/2511.08892) `Tech` *2025-11-28*
 - [A LITTLE RATTLESNAKE’S THEOXENY | APOCALYPSE CONFIDENTIAL](https://apocalypse-confidential.com/2022/08/02/a-little-rattlesnakes-theoxeny) `Reads` *2025-11-28*
-- [Intelligence and metabolism](https://raypeat.com/articles/articles/intelligence.shtml) `Reads` *2025-11-28*
 - [Meet Rey, the Admin of ‘Scattered Lapsus$ Hunters’ – Krebs on Security](https://krebsonsecurity.com/2025/11/meet-rey-the-admin-of-scattered-lapsus-hunters) `Reads` *2025-11-28*
+- [Intelligence and metabolism](https://raypeat.com/articles/articles/intelligence.shtml) `Reads` *2025-11-28*
 - [𐐔𐐯𐑅𐐲𐑉𐐯𐐻𐐮𐐿𐐪𐑌](https://fabled.sigilante.red/desereticon/blog) `Weird` *2025-11-28*
 - [Home | APOCALYPSE CONFIDENTIAL](https://apocalypse-confidential.com/home) `Collectives and Magazines` *2025-11-28*
-- [INTELLECT-3: A 100B+ MoE trained with large-scale RL](https://www.primeintellect.ai/blog/intellect-3) `Tech` *2025-11-27*
 - [INTELLECT_3_Technical_Report.pdf](https://storage.googleapis.com/intellect-3-paper/INTELLECT_3_Technical_Report.pdf) `Tech` *2025-11-27*
+- [INTELLECT-3: A 100B+ MoE trained with large-scale RL](https://www.primeintellect.ai/blog/intellect-3) `Tech` *2025-11-27*
 - [Effective harnesses for long-running agents \ Anthropic](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) `Tech` *2025-11-27*
 - [Building Sovereign Applications with NockApp](https://www.nockchain.org/nockapp/?ref=nockchain-newsletter) `Tech` *2025-11-27*
 - [Miguel Carranza - My role as a founder CTO: Year Seven](https://miguelcarranza.es/cto-year-7) `Tech` *2025-11-26*
@@ -1522,8 +1524,8 @@ Collection of places on the internet I enjoyed.
 - [ITSMR :: Secure Terminal](https://typememetics.institute) `Weird` *2025-11-23*
 - [Vista de Vol. 76 Núm. 307 (2025): Hormigón y Acero](https://www.hormigonyacero.com/index.php/ache/issue/view/348/301) `Reads` *2025-11-22*
 - [In Praise Of Useless Robots | The MIT Press Reader](https://thereader.mitpress.mit.edu/in-praise-of-useless-robots) `Reads` *2025-11-22*
-- [FR8 Manifesto](https://fr8manifes.to) `Collectives and Magazines` *2025-11-22*
 - [Hormigón y Acero](https://www.hormigonyacero.com/index.php/ache) `Collectives and Magazines` *2025-11-22*
+- [FR8 Manifesto](https://fr8manifes.to) `Collectives and Magazines` *2025-11-22*
 - [Offrange](https://ambrook.com/offrange) `Collectives and Magazines` *2025-11-21*
 - [How ASML Got EUV - by Brian Potter - Construction Physics](https://www.construction-physics.com/p/how-asml-got-euv?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Reads` *2025-11-20*
 - [The New AI Consciousness Paper - by Scott Alexander](https://www.astralcodexten.com/p/the-new-ai-consciousness-paper?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2025-11-20*
@@ -1547,17 +1549,17 @@ Collection of places on the internet I enjoyed.
 - [Running Your Own ISP at Home Part.5 - How to Get a North Korea / Antarctica VPS (New Concept: Light Up the Globe)](https://blog.lyc8503.net/en/post/asn-5-worldwide-servers) `Tech` *2025-11-14*
 - [S&P 500 Map](https://finviz.com/map.ashx) `Tools and Interactive Websites` *2025-11-14*
 - [Fovea detector](https://www.shadertoy.com/view/4dsXzM) `Arts` *2025-11-13*
-- [How Amps Work](https://robrobinette.com/How_Amps_Work.htm) `Reads` *2025-11-13*
 - [Quick Updates on Chongqing Machinery & Electric Co., Ltd ($2722.HK)](https://capytalmanagement.substack.com/p/quick-updates-on-chongqing-machinery?r=bdhc9&utm_medium=ios&triedRedirect=true) `Reads` *2025-11-13*
-- [The Constitution of Innovation](https://constitutionofinnovation.eu) `Tech` *2025-11-12*
+- [How Amps Work](https://robrobinette.com/How_Amps_Work.htm) `Reads` *2025-11-13*
 - [Startup Operating Principles - by Sam Gerstenzang](https://samgerstenzang.substack.com/p/startup-operating-principles) `Tech` *2025-11-12*
+- [The Constitution of Innovation](https://constitutionofinnovation.eu) `Tech` *2025-11-12*
 - [Two Hundred Years to Flatten the Curve — The New Atlantis](https://www.thenewatlantis.com/publications/two-hundred-years-to-flatten-the-curve) `Reads` *2025-11-12*
 - [Numb at Burning Man - Numb at the Lodge](https://samkriss.substack.com/p/numb-at-burning-man?utm_campaign=post) `Reads` *2025-11-12*
 - [Prison Map — Josh Begley](http://prisonmap.com) `Tools and Interactive Websites` *2025-11-12*
-- [Lukas F. Münzel](https://lukasmuenzel.com) `Tech` *2025-11-10*
 - [XSLT.RIP - Google are killing XSLT!](https://xslt.rip) `Tech` *2025-11-10*
-- [The Pudding](https://pudding.cool) `Tools and Interactive Websites` *2025-11-10*
+- [Lukas F. Münzel](https://lukasmuenzel.com) `Tech` *2025-11-10*
 - [The Evolution of Trust](https://ncase.me/trust) `Tools and Interactive Websites` *2025-11-10*
+- [The Pudding](https://pudding.cool) `Tools and Interactive Websites` *2025-11-10*
 - [Kodava people - Wikipedia](https://en.wikipedia.org/wiki/Kodava_people) `Wikis` *2025-11-09*
 - [High-Tech Europe](https://publishing.cdlib.org/ucpressebooks/view?docId=ft609nb394;brand=ucpress) `Academic Papers and Resources` *2025-11-09*
 - [RL Learning with LoRA: A Diverse Deep Dive | kalomaze's kalomazing blog](https://kalomaze.bearblog.dev/rl-lora-ddd) `Tech` *2025-11-09*
@@ -1572,11 +1574,11 @@ Collection of places on the internet I enjoyed.
 - [HeheStreams and Me](https://prison.josh.mn) `Tech` *2025-11-07*
 - [Leaving Meta and PyTorch](https://soumith.ch/blog/2025-11-06-leaving-meta-and-pytorch.md.html) `Tech` *2025-11-07*
 - [home / sacha.house](https://sacha.house) `Tech` *2025-11-06*
-- [Evan Conrad | Making supercomputers.](https://evanjconrad.com) `Tech` *2025-11-06*
 - [Jessy Lin](https://jessylin.com) `Tech` *2025-11-06*
+- [Evan Conrad | Making supercomputers.](https://evanjconrad.com) `Tech` *2025-11-06*
 - [GPU Cloud ClusterMAX™ Rating System | How to Rent GPUs](https://www.clustermax.ai) `Tech` *2025-11-06*
-- [Why Solarpunk is already happening in Africa](https://climatedrift.substack.com/p/why-solarpunk-is-already-happening) `Reads` *2025-11-06*
 - [How to feel good | Evan Conrad](https://evanjconrad.com/posts/how-to-feel-good#fn-1) `Reads` *2025-11-06*
+- [Why Solarpunk is already happening in Africa](https://climatedrift.substack.com/p/why-solarpunk-is-already-happening) `Reads` *2025-11-06*
 - [TinyBox vs SIGKITTEN: When $50k Hardware Gets Price Checked on Twitter](https://www.dramafund.ing/blog/tinybox-sigkitten-gpu-showdown) `Reads` *2025-11-06*
 - [Gottfried Wilhelm Leibniz - Wikipedia](https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz) `Wikis` *2025-11-04*
 - [Cornelis Drebbel - Wikipedia](https://en.wikipedia.org/wiki/Cornelis_Drebbel) `Wikis` *2025-11-04*
@@ -1584,8 +1586,8 @@ Collection of places on the internet I enjoyed.
 - [The Dark Arts of Tokenization or: How I learned to start worrying and love LLMs' undecoded outputs — LessWrong](https://www.lesswrong.com/posts/g9DmSzHxJXBD9poJR/the-dark-arts-of-tokenization-or-how-i-learned-to-start) `Academic Papers and Resources` *2025-11-04*
 - [modded-nanogpt medium world record: Re-using intermediate activations in the output latents](https://snimu.github.io/2025/10/19/modded-nanogpt-backout.html) `Academic Papers and Resources` *2025-11-04*
 - [Drawn In Perspective](https://mynamelowercase.com) `Tech` *2025-11-04*
-- [Robert Hooke's "Cyberpunk" letter to Gottfried Leibniz — Drawn In Perspective](https://mynamelowercase.com/blog/robert-hookes-cyberpunk-letter-to-gottfried-leibniz) `Reads` *2025-11-04*
 - [Model City Monday 10/27/25 - by Scott Alexander](https://www.astralcodexten.com/p/model-city-monday-102725?utm_source=post-email-title&publication_id=89120&post_id=176628472&utm_campaign=email-post-title&isFreemail=false&r=3o9&triedRedirect=true&utm_medium=email) `Reads` *2025-11-04*
+- [Robert Hooke's "Cyberpunk" letter to Gottfried Leibniz — Drawn In Perspective](https://mynamelowercase.com/blog/robert-hookes-cyberpunk-letter-to-gottfried-leibniz) `Reads` *2025-11-04*
 - [Will AI Resist Your Efforts To Change Its Totally Fake Values?](https://1a3orn.com/sub/ai-doom-consistency.html) `Ideas` *2025-11-04*
 - [Some things I learnt studying philosophy 2019-2021 — Drawn In Perspective](https://mynamelowercase.com/blog/things-i-learnt-on-my-philosophy-masters) `Ideas` *2025-11-04*
 - [Emergent introspective awareness in large language models \ Anthropic](https://www.anthropic.com/research/introspection) `Academic Papers and Resources` *2025-11-03*
@@ -1617,9 +1619,9 @@ Collection of places on the internet I enjoyed.
 - [Why Nigeria Accepted GMOs - Asimov Press](https://www.asimov.press/p/nigeria-crops) `Reads` *2025-10-24*
 - [Summary of the Amazon DynamoDB Service Disruption in Northern Virginia (US-EAST-1) Region](https://aws.amazon.com/es/message/101925) `Tech` *2025-10-23*
 - [The Lamp Magazine | Against Human Resources](https://thelampmagazine.com/issues/issue-21/against-human-resources) `Reads` *2025-10-22*
-- [Shelling Out: The Origins of Money | Satoshi Nakamoto Institute](https://nakamotoinstitute.org/library/shelling-out) `Reads` *2025-10-22*
 - [Tech PACs Are Closing In On The Almonds](https://www.astralcodexten.com/p/tech-pacs-are-closing-in-on-the-almonds?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-10-22*
 - [US 60/735,250 and the roots of Bitcoin - by Curtis Yarvin](https://graymirror.substack.com/p/us-60735250-and-the-roots-of-bitcoin?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-10-22*
+- [Shelling Out: The Origins of Money | Satoshi Nakamoto Institute](https://nakamotoinstitute.org/library/shelling-out) `Reads` *2025-10-22*
 - [The China Tech Canon—Asterisk](https://asteriskmag.com/issues/12-books/the-china-tech-canon?utm_source=Asterisk&utm_campaign=e2fe40c4dc-EMAIL_CAMPAIGN_9_2_2025_7_16_COPY_01&utm_medium=email&utm_term=0_e0307a4ab2-e2fe40c4dc-585690599) `Reads` *2025-10-22*
 - [Why aren't smart people happier? - Seeds of Science](https://substack.com/inbox/post/176846081) `Reads` *2025-10-22*
 - [Homomorphically encrypted consciousness and its implications – Unstable Ontology](https://unstableontology.com/2025/10/22/homomorphically-encrypted-consciousness-and-its-implications) `Ideas` *2025-10-22*
@@ -1628,15 +1630,15 @@ Collection of places on the internet I enjoyed.
 - [Beaver-engineered dam in the Czech Republic - Wikipedia](https://en.wikipedia.org/wiki/Beaver-engineered_dam_in_the_Czech_Republic) `Wikis` *2025-10-20*
 - [1804.02767v1.pdf](https://arxiv.org/pdf/1804.02767) `Academic Papers and Resources` *2025-10-20*
 - [BERT is just a Single Text Diffusion Step | nathan.rs](https://nathan.rs/posts/roberta-diffusion) `Academic Papers and Resources` *2025-10-20*
-- [AOTM - die with the most likes](https://aotm.gallery/artist/die-with-the-most-likes) `Arts` *2025-10-20*
 - [Future Forms – Space Age Electronics & Design](https://www.future-forms.com) `Arts` *2025-10-20*
+- [AOTM - die with the most likes](https://aotm.gallery/artist/die-with-the-most-likes) `Arts` *2025-10-20*
 - [HOME | BEEPLE | the work of mike winkelmann](https://www.beeple-crap.com) `Arts` *2025-10-20*
 - [XCOPY](https://xcopy.art) `Arts` *2025-10-20*
-- [Rearchitecting GitHub Pages - The GitHub Blog](https://github.blog/news-insights/rearchitecting-github-pages) `Tech` *2025-10-20*
 - [/research - Insights and blogs from the AI Group building Fin at Intercom](https://fin.ai/research) `Tech` *2025-10-20*
-- [Quadruped State of The Market - Unitree, Boston Dynamics, ANYbotics, DEEP Robotics, and The Rising Application Ecosystem](https://newsletter.semianalysis.com/p/quadruped-state-of-the-market-unitree) `Tech` *2025-10-20*
-- [Why Europe Lost Semiconductors? - by Jukanlosreve](https://www.semiconsam.com/p/why-europe-lost-semiconductors?utm_campaign=post) `Tech` *2025-10-20*
+- [Rearchitecting GitHub Pages - The GitHub Blog](https://github.blog/news-insights/rearchitecting-github-pages) `Tech` *2025-10-20*
 - [ripgrep is faster than {grep, ag, git grep, ucg, pt, sift} - Andrew Gallant's Blog](https://burntsushi.net/ripgrep) `Tech` *2025-10-20*
+- [Why Europe Lost Semiconductors? - by Jukanlosreve](https://www.semiconsam.com/p/why-europe-lost-semiconductors?utm_campaign=post) `Tech` *2025-10-20*
+- [Quadruped State of The Market - Unitree, Boston Dynamics, ANYbotics, DEEP Robotics, and The Rising Application Ecosystem](https://newsletter.semianalysis.com/p/quadruped-state-of-the-market-unitree) `Tech` *2025-10-20*
 - [Posts | nathan.rs](https://nathan.rs/posts) `Tech` *2025-10-20*
 - [terminalmente online - by brunella - qué vergüenza](https://www.queverguenza.com/p/harakiri-dox) `Reads` *2025-10-20*
 - [Collection: Oldschool Rave Flyer archive 1989-2000+ from all over the US & Canada <3](https://www.flickr.com/photos/villalobosjayse/collections/72157626196424298) `Museums - Indexers` *2025-10-20*
@@ -1652,8 +1654,8 @@ Collection of places on the internet I enjoyed.
 - [Home | Archive of Our Own](https://archiveofourown.org) `Museums - Indexers` *2025-10-18*
 - [Project Sifter](https://sifter.org) `Collectives and Magazines` *2025-10-18*
 - [Cybersecurity AI: Humanoid Robots as Attack Vectors - 2509.14139v3.pdf](https://arxiv.org/pdf/2509.14139) `Academic Papers and Resources` *2025-10-17*
-- [GenAI Architecture Series: Streamlining Background Checks with Fine-Tuned Language Models](https://www.linkedin.com/pulse/genai-architecture-series-streamlining-background-robert-schwentker-hexic) `Tech` *2025-10-17*
 - [anticloud hopecore | the singularity is nearer](https://geohot.github.io//blog/jekyll/update/2025/10/17/anticloud-hopecore.html) `Tech` *2025-10-17*
+- [GenAI Architecture Series: Streamlining Background Checks with Fine-Tuned Language Models](https://www.linkedin.com/pulse/genai-architecture-series-streamlining-background-robert-schwentker-hexic) `Tech` *2025-10-17*
 - [Recursive Language Models | Alex L. Zhang](https://alexzhang13.github.io/blog/2025/rlm) `Academic Papers and Resources` *2025-10-16*
 - [Are Hard Drives Getting Better? Let’s Revisit the Bathtub Curve](https://www.backblaze.com/blog/are-hard-drives-getting-better-lets-revisit-the-bathtub-curve) `Tech` *2025-10-16*
 - [The yaml document from hell](https://ruudvanasseldonk.com/2023/01/11/the-yaml-document-from-hell) `Tech` *2025-10-16*
@@ -1661,8 +1663,8 @@ Collection of places on the internet I enjoyed.
 - [midnight computer lab](https://midnightcomputerlab.net/directory) `Museums - Indexers` *2025-10-16*
 - [dubell.io | mount](https://dubell.io/mnt) `Museums - Indexers` *2025-10-16*
 - [David Byrne | Radio](https://www.davidbyrne.com/radio#filter=all&sortby=date:desc) `Arts` *2025-10-15*
-- [Penny For Your Thoughts](https://www.pennyforyourthoughts.ai) `Tech` *2025-10-15*
 - [YouSim](https://yousim.ai) `Tech` *2025-10-15*
+- [Penny For Your Thoughts](https://www.pennyforyourthoughts.ai) `Tech` *2025-10-15*
 - [Plastic Labs 🥽](https://plasticlabs.ai) `Tech` *2025-10-15*
 - [The Alien Artifact: DSPy and the Cargo Cult of LLM Optimization — Data Monger](https://www.data-monger.com/syndeblog/the-alien-artifact-dspy-and-the-cargo-cult-of-llm-optimization) `Tech` *2025-10-15*
 - [The Hidden Drivers of HRM's Performance on ARC-AGI](https://arcprize.org/blog/hrm-analysis) `Tech` *2025-10-15*
@@ -1672,25 +1674,25 @@ Collection of places on the internet I enjoyed.
 - [Don't Look Up: There Are Sensitive Internal Links in the Clear on GEO Satellites - dontlookup_ccs25_fullpaper.pdf](https://satcom.sysnet.ucsd.edu/docs/dontlookup_ccs25_fullpaper.pdf) `Academic Papers and Resources` *2025-10-14*
 - [Oneohtrix Point Never: Archive](https://pointnever.com) `Arts` *2025-10-14*
 - [1a3orn](https://1a3orn.com) `Tech` *2025-10-14*
-- [Eric Jang | Personal website and blog of Eric Jang.](https://evjang.com) `Tech` *2025-10-14*
-- [Employment Solutions - Overview | The GitLab Handbook](https://handbook.gitlab.com/handbook/people-group/employment-solutions) `Tech` *2025-10-14*
 - [About](https://www.alexirpan.com/about) `Tech` *2025-10-14*
+- [Employment Solutions - Overview | The GitLab Handbook](https://handbook.gitlab.com/handbook/people-group/employment-solutions) `Tech` *2025-10-14*
+- [Eric Jang | Personal website and blog of Eric Jang.](https://evjang.com) `Tech` *2025-10-14*
 - [And the 2025 Economics Nobel Goes to... - by Brian Albrecht](https://www.economicforces.xyz/p/and-the-2025-economics-nobel-goes?r=bdhc9&utm_medium=ios&triedRedirect=true) `Ideas` *2025-10-14*
 - [Grouchy: My attempt at trying to use a two-stage approach for audio language modeling](https://zdtech.substack.com/p/grouchy-my-attempt-at-trying-to-use?utm_source=%2Finbox&utm_medium=reader2) `Academic Papers and Resources` *2025-10-13*
 - [AdapTive-LeArning Speculator System (ATLAS): A New Paradigm in LLM Inference via Runtime-Learning Accelerators](https://www.together.ai/blog/adaptive-learning-speculator-system-atlas) `Tech` *2025-10-13*
 - [Why do I feel a sense of fear when I see OpenAI’s DRAM orders?](https://semiconsam.substack.com/p/why-do-i-feel-a-sense-of-fear-when?utm_campaign=post) `Tech` *2025-10-13*
-- [Age of Invention, by Anton Howes | Substack](https://www.ageofinvention.xyz) `Reads` *2025-10-13*
 - [Voyages to the End of the World - First Things](https://firstthings.com/voyages-to-the-end-of-the-world) `Reads` *2025-10-13*
 - [What are we really doing on social media? - by Lionel Page](https://www.optimallyirrational.com/p/what-are-we-really-doing-on-social?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Reads` *2025-10-13*
-- [Be Nice, At Least Until You Can Coordinate Meanness | Slate Star Codex](https://slatestarcodex.com/2016/05/02/be-nice-at-least-until-you-can-coordinate-meanness) `Ideas` *2025-10-13*
-- [What makes Joel Mokyr great](https://substack.com/inbox/post/176052910) `Ideas` *2025-10-13*
+- [Age of Invention, by Anton Howes | Substack](https://www.ageofinvention.xyz) `Reads` *2025-10-13*
 - [The 24 Hour Life - peepeepoopoo](https://deepdishenjoyer.substack.com/p/the-24-hour-life) `Ideas` *2025-10-13*
 - [Fascism Can't Mean Both A Specific Ideology And A Legitimate Target](https://www.astralcodexten.com/p/fascism-cant-mean-both-a-specific?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Ideas` *2025-10-13*
+- [Be Nice, At Least Until You Can Coordinate Meanness | Slate Star Codex](https://slatestarcodex.com/2016/05/02/be-nice-at-least-until-you-can-coordinate-meanness) `Ideas` *2025-10-13*
+- [What makes Joel Mokyr great](https://substack.com/inbox/post/176052910) `Ideas` *2025-10-13*
 - [TPAW Planner](https://tpawplanner.com) `Tools and Interactive Websites` *2025-10-13*
 - [Philip Trammell](https://philiptrammell.com/home) `Academic Papers and Resources` *2025-10-10*
 - [Existential_Risk_and_Growth.pdf](https://philiptrammell.com/static/Existential_Risk_and_Growth.pdf?utm_source=perplexity) `Academic Papers and Resources` *2025-10-10*
-- [Semianalysis ClusterMAX Launch: Surprising Data](https://irrationalanalysis.substack.com/p/semianalysis-clustermax-launch-surprising?utm_campaign=post) `Tech` *2025-10-10*
 - [InferenceMAX by SemiAnalysis](https://inferencemax.semianalysis.com) `Tech` *2025-10-10*
+- [Semianalysis ClusterMAX Launch: Surprising Data](https://irrationalanalysis.substack.com/p/semianalysis-clustermax-launch-surprising?utm_campaign=post) `Tech` *2025-10-10*
 - [Chinese dams hold billions of people to ransom](https://www.worksinprogress.news/p/chinese-dams-hold-billions-of-people) `Reads` *2025-10-10*
 - [What, if not agency? — LessWrong](https://www.lesswrong.com/posts/tQ9vWm4b57HFqbaRj/what-if-not-agency) `Reads` *2025-10-09*
 - [AI and the Technological Richter Scale — LessWrong](https://www.lesswrong.com/posts/oAy72fcqDHsCvLBKz/ai-and-the-technological-richter-scale) `Reads` *2025-10-09*
@@ -1704,25 +1706,25 @@ Collection of places on the internet I enjoyed.
 - [notes towards an accelerationist theology - by Rose Lyddon](https://roselyddon.substack.com/p/notes-towards-an-accelerationist) `Ideas` *2025-10-08*
 - [Slave, Sister, Sexborg, Sphinx: Feminine Figurations in Nick Land's Philosophy | 10.1111/hypa.12464_SciHub](http://sci-hub.hlgczx.com/https://doi.org/10.1111/hypa.12464) `Academic Papers and Resources` *2025-10-07*
 - [AMD and OpenAI: The 6 Gigawatt Bet - by Dr. Ian Cutress](https://morethanmoore.substack.com/p/amd-and-openai-the-6-gigawatt-bet) `Tech` *2025-10-07*
-- [A Shift from Animal Testing - by Celia Ford - Asimov Press](https://substack.com/inbox/post/173703136) `Reads` *2025-10-07*
 - [ALIGNMENT - by vincent huang - a slice of my mind](https://mindslice.substack.com/p/alignment?utm_medium=email) `Reads` *2025-10-07*
+- [A Shift from Animal Testing - by Celia Ford - Asimov Press](https://substack.com/inbox/post/173703136) `Reads` *2025-10-07*
 - [Scam Cities—Asterisk](https://asteriskmag.com/issues/11/scam-cities) `Reads` *2025-10-07*
 - [57.25 GB folder on MEGA](https://mega.nz/folder/HxkSxJRR#0_9VLL24yzrbwekTakFkiQ) `Museums - Indexers` *2025-10-07*
 - [Antikythera](https://journal.antikythera.org) `Collectives and Magazines` *2025-10-07*
 - [Why do LLMs freak out over the seahorse emoji?](https://vgel.me/posts/seahorse) `Tech` *2025-10-06*
 - [Ambigr.am](https://ambigr.am/hall-of-fame) `Arts` *2025-10-05*
-- [.:: Phrack Magazine ::.](https://phrack.org/issues/72/7_md#article) `Tech` *2025-10-05*
 - [fi-le.net](https://fi-le.net) `Tech` *2025-10-05*
 - [James O'Claire – My personal site](https://jamesoclaire.com) `Tech` *2025-10-05*
 - [guifi.net - Open, Libre and Neutral Telecommunications Network | guifi.net](https://guifi.net) `Tech` *2025-10-05*
-- [How I had sex with a pretty girl (politics were involved)](https://www.woman-of-letters.com/p/the-story-of-how-i-had-sex-with-a?utm_source=%2Fsearch%2Fwords%20of%20affirmation&utm_medium=reader2&hide_intro_popup=true) `Weird` *2025-10-05*
+- [.:: Phrack Magazine ::.](https://phrack.org/issues/72/7_md#article) `Tech` *2025-10-05*
 - [Doomsday Scoreboard](https://doomsday.march1studios.com) `Weird` *2025-10-05*
+- [How I had sex with a pretty girl (politics were involved)](https://www.woman-of-letters.com/p/the-story-of-how-i-had-sex-with-a?utm_source=%2Fsearch%2Fwords%20of%20affirmation&utm_medium=reader2&hide_intro_popup=true) `Weird` *2025-10-05*
 - [Paged Out! -7 - PagedOut_007.pdf](https://pagedout.institute/download/PagedOut_007.pdf) `Collectives and Magazines` *2025-10-05*
 - [Paged Out!](https://pagedout.institute) `Collectives and Magazines` *2025-10-05*
 - [Danger Testing](https://www.dangertesting.com) `Arts` *2025-10-04*
 - [christy carey | excerpts](https://christycarey.xyz) `Arts` *2025-10-04*
-- [How did SK hynix beat Samsung? - by Jukanlosreve](https://semiconsam.substack.com/p/how-did-sk-hynix-beat-samsung) `Tech` *2025-10-04*
 - [Redis 101](https://mrinalxdev.github.io/mrinalxblogs/blogs/redis.html) `Tech` *2025-10-04*
+- [How did SK hynix beat Samsung? - by Jukanlosreve](https://semiconsam.substack.com/p/how-did-sk-hynix-beat-samsung) `Tech` *2025-10-04*
 - [Some thoughts on the Sutton interview - by Dwarkesh Patel](https://substack.com/inbox/post/175283310) `Tech` *2025-10-04*
 - [Of Spectrograms and Discriminators - ZD’s Substack](https://zdtech.substack.com/p/of-spectrograms-and-discriminators) `Tech` *2025-10-04*
 - [On The Vital Question by Nick Lane - Dwarkesh Podcast](https://www.dwarkesh.com/p/the-vital-question) `Reads` *2025-10-04*
@@ -1733,24 +1735,24 @@ Collection of places on the internet I enjoyed.
 - [Y'all are over-complicating these AI-risk arguments](https://substack.com/inbox/post/175117875) `Ideas` *2025-10-03*
 - [Ten Modest Proposals to End the Gender Pay Gap](https://www.betonit.ai/p/ten-modest-proposals-to-end-the-gender) `Ideas` *2025-10-03*
 - [Building the heap: racking 30 petabytes of hard drives for pretraining | blog](https://si.inc/posts/the-heap) `Tech` *2025-10-02*
-- [The Fatima Sun Miracle: Much More Than You Wanted To Know](https://www.astralcodexten.com/p/the-fatima-sun-miracle-much-more?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-10-02*
 - [Why women should be tech-optimists - by Jerusalem Demsas](https://www.theargumentmag.com/p/why-women-should-be-tech-optimists) `Reads` *2025-10-02*
+- [The Fatima Sun Miracle: Much More Than You Wanted To Know](https://www.astralcodexten.com/p/the-fatima-sun-miracle-much-more?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-10-02*
 - [Which world do you live in? - Defender’s Corner](https://substack.com/inbox/post/175001761) `Ideas` *2025-10-02*
 - [OP Core™ Porn RETURN - Permanent HardCore™ Storage Featuring Your Favorite Bitcoin Devs](https://satflation.com/gloria) `Weird` *2025-10-02*
-- [suchir.net/fair_use.html](https://suchir.net/fair_use.html) `Tech` *2025-10-01*
 - [-8991: OnehundredthCoin's NES Super Mario Bros. "arbitrary code execution" in 04:52.65 - Submission -8991 - TASVideos](https://tasvideos.org/8991S) `Tech` *2025-10-01*
+- [suchir.net/fair_use.html](https://suchir.net/fair_use.html) `Tech` *2025-10-01*
 - [How I got the highest score on ARC-AGI again swapping Python for English](https://jeremyberman.substack.com/p/how-i-got-the-highest-score-on-arc-agi-again?utm_medium=web&triedRedirect=true) `Tech` *2025-09-30*
 - [Workings of science - 3512338.pdf](https://dl.acm.org/doi/pdf/10.1145/3512338) `Academic Papers and Resources` *2025-09-29*
 - [Raymond_Eric_S_The_Cathedral_and_the_Bazaar_rev_ed.pdf](https://monoskop.org/images/e/e0/Raymond_Eric_S_The_Cathedral_and_the_Bazaar_rev_ed.pdf) `Academic Papers and Resources` *2025-09-29*
+- [sanix | THE WEIRD CONCEPT OF BRANCHLESS PROGRAMMING](https://sanixdk.xyz/blogs/the-weird-concept-of-branchless-programming) `Tech` *2025-09-29*
 - [We reverse-engineered Flash Attention 4 | Modal Blog](https://modal.com/blog/reverse-engineer-flash-attention-4) `Tech` *2025-09-29*
 - [Vintage Data | Vintage Data](https://vintagedata.org/blog) `Tech` *2025-09-29*
 - [About Me | Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org/about) `Tech` *2025-09-29*
-- [sanix | THE WEIRD CONCEPT OF BRANCHLESS PROGRAMMING](https://sanixdk.xyz/blogs/the-weird-concept-of-branchless-programming) `Tech` *2025-09-29*
-- [Christian homeschoolers in the year 3000 — LessWrong](https://www.lesswrong.com/posts/8aRFB2qGyjQGJkEdZ/christian-homeschoolers-in-the-year-3000) `Reads` *2025-09-29*
 - [What Philosophy Is Good For](https://jessylin.com/2019/11/17/what-philosophy-is-good-for/?curius=574) `Reads` *2025-09-29*
+- [Christian homeschoolers in the year 3000 — LessWrong](https://www.lesswrong.com/posts/8aRFB2qGyjQGJkEdZ/christian-homeschoolers-in-the-year-3000) `Reads` *2025-09-29*
 - [So You Want To Make Marginal Progress... — LessWrong](https://www.lesswrong.com/posts/Hgj84BSitfSQnfwW6/so-you-want-to-make-marginal-progress) `Ideas` *2025-09-29*
-- [abeto - Crafted Interactive Experiences](https://abeto.co) `Tools and Interactive Websites` *2025-09-29*
 - [URL Snake!](https://demian.ferrei.ro/snake#|%E2%9F%8B%E2%A0%A0%E2%A0%A4%E2%A0%84%E2%9F%8B%E2%A0%81%E2%9F%8B%E2%9F%8B%E2%9F%8B%E2%9F%8B%E2%9F%8B%E2%9F%8B%E2%9F%8B%E2%9F%8B%E2%9F%8B%E2%9F%8B%E2%9F%8B%E2%9F%8B%E2%9F%8B%E2%9F%8B|[score:0]) `Tools and Interactive Websites` *2025-09-29*
+- [abeto - Crafted Interactive Experiences](https://abeto.co) `Tools and Interactive Websites` *2025-09-29*
 - [mjg59 | Investigating a forged PDF](https://mjg59.dreamwidth.org/73317.html) `Tech` *2025-09-28*
 - [Why Don’t Data Centers Use More Green Energy? - The New York Times](https://archive.ph/9RnLc) `Reads` *2025-09-28*
 - [There is no such thing as a tokenizer-free lunch](https://huggingface.co/blog/catherinearnett/in-defense-of-tokenizers) `Academic Papers and Resources` *2025-09-27*
@@ -1778,41 +1780,41 @@ Collection of places on the internet I enjoyed.
 - [On agency - by Henrik Karlsson and Johanna Karlsson](https://www.henrikkarlsson.xyz/p/agency) `Reads` *2025-09-23*
 - [delete-from-users-where-location-iran.md](https://gist.github.com/avestura/ce2aa6e55dad783b1aba946161d5fef4) `Weird` *2025-09-23*
 - [The Era of Experience Paper.pdf](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf) `Academic Papers and Resources` *2025-09-22*
-- [How to be a wise optimist about science and technology?](https://michaelnotebook.com/optimism) `Tech` *2025-09-22*
 - [Cloudflare’s 2025 Annual Founders’ Letter](https://blog.cloudflare.com/cloudflare-2025-annual-founders-letter) `Tech` *2025-09-22*
+- [How to be a wise optimist about science and technology?](https://michaelnotebook.com/optimism) `Tech` *2025-09-22*
 - [Low-risk defi can be for Ethereum what search was for Google](https://vitalik.eth.limo/general/2025/09/21/low_risk_defi.html) `Tech` *2025-09-22*
 - [Seeing the light](https://www.worksinprogress.news/p/how-to-clean-the-air?r=bdhc9&utm_medium=ios&triedRedirect=true) `Reads` *2025-09-22*
 - [PUBLIC I ran out of money a year ago, spent the last of my savings on a prostitute in Hong Kong, and became a commie.](https://docs.google.com/document/d/1Am8bYA1aoXuSGFg7w7NjlHXFZiSAEt_oAVITPYdNRGo/mobilebasic) `Weird` *2025-09-22*
 - [Bouba/kiki effect - Wikipedia](https://en.wikipedia.org/wiki/Bouba/kiki_effect) `Wikis` *2025-09-21*
-- [Inside Modal Notebooks: How we built a cloud GPU notebook that boots in seconds | Modal Blog](https://modal.com/blog/notebooks-internals) `Tech` *2025-09-20*
 - [blog.sweep.dev/posts/next-edit-jetbrains](https://blog.sweep.dev/posts/next-edit-jetbrains) `Tech` *2025-09-20*
 - [Hypervisor in 1,000 Lines](https://1000hv.seiya.me/en) `Tech` *2025-09-20*
+- [Inside Modal Notebooks: How we built a cloud GPU notebook that boots in seconds | Modal Blog](https://modal.com/blog/notebooks-internals) `Tech` *2025-09-20*
 - [The Rise of Parasitic AI — LessWrong](https://www.lesswrong.com/posts/6ZnznCaTcbGYsCmqu/the-rise-of-parasitic-ai) `Weird` *2025-09-20*
 - [The Next Step: A New Generation of Artists Is Reinvigorating Dubstep | Bandcamp Daily](https://daily.bandcamp.com/lists/new-dubstep-album-guide) `Arts` *2025-09-19*
 - [A postmortem of three recent issues \ Anthropic](https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues) `Tech` *2025-09-18*
-- [War of the currents - Wikipedia](https://en.wikipedia.org/wiki/War_of_the_currents) `Wikis` *2025-09-17*
 - [Atlantropa - Wikipedia](https://en.wikipedia.org/wiki/Atlantropa) `Wikis` *2025-09-17*
+- [War of the currents - Wikipedia](https://en.wikipedia.org/wiki/War_of_the_currents) `Wikis` *2025-09-17*
 - [Letters of Note – Correspondence Deserving of a Wider Audience](https://lettersofnote.com) `Museums - Indexers` *2025-09-17*
 - [Brandolini's law - Wikipedia](https://en.wikipedia.org/wiki/Brandolini%27s_law) `Wikis` *2025-09-16*
-- [EAT-Lancet_Commission_Summary_Report.pdf](https://eatforum.org/content/uploads/2019/01/EAT-Lancet_Commission_Summary_Report.pdf#page=13) `Ideas` *2025-09-16*
 - [Ask vs guess culture - by Jean Hsu - Tech and Tea](https://jeanhsu.substack.com/p/ask-vs-guess-culture) `Ideas` *2025-09-16*
+- [EAT-Lancet_Commission_Summary_Report.pdf](https://eatforum.org/content/uploads/2019/01/EAT-Lancet_Commission_Summary_Report.pdf#page=13) `Ideas` *2025-09-16*
 - [Learning Lens Blur Fields](https://blur-fields.github.io) `Academic Papers and Resources` *2025-09-15*
 - [Grad on X: "@vikhyatk For well executed reasoning RL I would say: https://t.co/lDOE4yy4P1 https://t.co/cUa0mJFzh2 https://t.co/63ZD8ApWdS https://t.co/YMPRu1Fxpe https://t.co/AeXknn83uP https://t.co/tDpzgfPJB3 https://t.co/dpfFN0pC13 https://t.co/mVJ4HheRGb https://t.co/J9zpkB85Uo" / X](https://x.com/grad62304977/status/1967548295816819184) `Academic Papers and Resources` *2025-09-15*
+- [Blog Posts](https://cendyne.dev/posts) `Tech` *2025-09-15*
 - [Beyond Orthogonality: How Language Models Pack Billions of Concepts into 12,000 Dimensions](https://nickyoder.com/johnson-lindenstrauss) `Tech` *2025-09-15*
 - [The SSO Wall of Shame | A list of vendors that treat single sign-on as a luxury feature, not a core security requirement.](https://sso.tax) `Tech` *2025-09-15*
-- [Blog Posts](https://cendyne.dev/posts) `Tech` *2025-09-15*
 - [Hosting a WebSite on a Disposable Vape :: BogdanTheGeek's Blog](https://bogdanthegeek.github.io/blog/projects/vapeserver) `Tech` *2025-09-15*
 - [Chickenization](https://cendyne.dev/topics/chickenization.html) `Reads` *2025-09-15*
 - [Conference Fermi Problems, by Gwern · Gwern.net](https://gwern.net/blog/2025/conference-size) `Ideas` *2025-09-15*
 - [Process Engineering at a Furry Convention](https://cendyne.dev/posts/2023-04-16-process-engineering-at-a-furry-convention.html) `Weird` *2025-09-15*
 - [Fang Binxing - Wikipedia](https://en.wikipedia.org/wiki/Fang_Binxing) `Wikis` *2025-09-14*
 - [Estacions i intercanviadors - albertguillaumes.cat](http://estacions.albertguillaumes.cat) `Arts` *2025-09-14*
+- [Hot Chips 2025: Irrational Recap - Irrational Analysis](https://substack.com/inbox/post/173458075) `Tech` *2025-09-14*
+- [albertguillaumes.cat](https://albertguillaumes.cat) `Tech` *2025-09-14*
 - [Why you'd issue a branded stablecoin like McDonaldsCoin - Text Incubation](https://text-incubation.com/Why+you'd+issue+a+branded+stablecoin+like+McDonaldsCoin) `Tech` *2025-09-14*
 - [Geedge & MESA Leak: Analyzing the Great Firewall’s Largest Document Leak](https://gfw.report/blog/geedge_and_mesa_leak/en) `Tech` *2025-09-14*
-- [Synopsys is probably a buy. - Irrational Analysis](https://substack.com/inbox/post/173329917) `Tech` *2025-09-14*
-- [albertguillaumes.cat](https://albertguillaumes.cat) `Tech` *2025-09-14*
 - [Leak of Geedge Networks internal documents (100,000+ from Jira, Confluence, GitLab) · Issue -519 · net4people/bbs](https://github.com/net4people/bbs/issues/519#issuecomment-3282101626) `Tech` *2025-09-14*
-- [Hot Chips 2025: Irrational Recap - Irrational Analysis](https://substack.com/inbox/post/173458075) `Tech` *2025-09-14*
+- [Synopsys is probably a buy. - Irrational Analysis](https://substack.com/inbox/post/173329917) `Tech` *2025-09-14*
 - [China exports censorship tech to authoritarian regimes – aided by EU firms - Follow the Money - Platform for investigative journalism](https://archive.is/EIGSZ#selection-2106.0-2106.1) `Reads` *2025-09-14*
 - [chapter seven: nudge | the singularity is nearer](https://geohot.github.io/blog/jekyll/update/2025/09/08/chapter-seven.html) `Reads` *2025-09-14*
 - [Forrester_Jay_W_World_Dynamics_2nd_ed_1973.pdf](https://monoskop.org/images/d/dc/Forrester_Jay_W_World_Dynamics_2nd_ed_1973.pdf#page=15) `Academic Papers and Resources` *2025-09-13*
@@ -1824,9 +1826,9 @@ Collection of places on the internet I enjoyed.
 - [Another Giant Leap: The Rubin CPX Specialized Accelerator & Rack – SemiAnalysis](https://semianalysis.com/2025/09/10/another-giant-leap-the-rubin-cpx-specialized-accelerator-rack) `Tech` *2025-09-13*
 - [Magical systems thinking - Works in Progress Magazine](https://worksinprogress.co/issue/magical-systems-thinking) `Reads` *2025-09-13*
 - [Harry Frankfurt's "On Bullshit"](https://www.math.mcgill.ca/rags/JAC/124/bs.html) `Reads` *2025-09-13*
-- [copilot-explorer | Hacky repo to see what the Copilot extension sends to the server](https://thakkarparth007.github.io/copilot-explorer/posts/copilot-internals) `Tech` *2025-09-12*
 - [AI Coding | the singularity is nearer](https://geohot.github.io/blog/jekyll/update/2025/09/12/ai-coding.html) `Tech` *2025-09-12*
 - [Improving Cursor Tab With RL | Cursor - The AI Code Editor](https://cursor.com/blog/tab-rl) `Tech` *2025-09-12*
+- [copilot-explorer | Hacky repo to see what the Copilot extension sends to the server](https://thakkarparth007.github.io/copilot-explorer/posts/copilot-internals) `Tech` *2025-09-12*
 - [Parth Thakkar](https://thakkarparth007.github.io) `Tech` *2025-09-12*
 - [Nonlinear computation in deep linear networks | OpenAI](https://openai.com/index/nonlinear-computation-in-deep-linear-networks) `Tech` *2025-09-12*
 - [UTF-8 is a Brilliant Design — Vishnu's Pages](https://iamvishnu.com/posts/utf8-is-brilliant-design) `Tech` *2025-09-12*
@@ -1845,10 +1847,10 @@ Collection of places on the internet I enjoyed.
 - [Texas’s Gerrymander May Not Be the Worst Threat to Democrats in 2026 | The New Yorker](https://www.newyorker.com/news/q-and-a/texas-gerrymander-may-not-be-the-worst-threat-to-democrats-in-2026?utm_source=nl&utm_brand=tny&utm_mailing=TNY_Daily_090825&utm_campaign=aud-dev&utm_medium=email&utm_term=tny_daily_digest&bxid=5bd66fd02ddf9c6194389d0a&cndid=22300418&hasha=268e3cc9cd4f93e81125ff99bc15edb0&hashb=f8df4272800edcc1fe2e8ce7e5c53aa6c2b79fe9&hashc=5906abdd2530ce567de22e52d1c561df763a24583893148a04c39e9a87bfced3&esrc=AUTO_OTHER) `Reads` *2025-09-09*
 - [Egyptian-Israeli Relations: Is War likely?](https://thegrandstrategy.substack.com/p/egyptian-israeli-relations-is-war) `Reads` *2025-09-09*
 - [Evil.Com - We get it...Daily.](https://evil.com) `Weird` *2025-09-09*
-- [The honesty tax - by Kelsey Piper - The Argument](https://www.theargumentmag.com/p/the-honesty-tax) `Reads` *2025-09-08*
-- [What really caused the sriracha shortage? 2 friends and the epic breakup that left millions without their favorite hot sauce | Fortune](https://fortune.com/2024/01/30/sriracha-shortage-huy-fong-foods-tabasco-underwood-ranches) `Reads` *2025-09-08*
-- [How the Government Built the American Dream House — The New Atlantis](https://www.thenewatlantis.com/publications/how-the-government-built-the-american-dream-house) `Reads` *2025-09-08*
 - [[ih] What is the origin of the private network address 192.168.*.*?](https://lists.ding.net/othersite/isoc-internet-history/2009/oct/msg00000.html) `Reads` *2025-09-08*
+- [What really caused the sriracha shortage? 2 friends and the epic breakup that left millions without their favorite hot sauce | Fortune](https://fortune.com/2024/01/30/sriracha-shortage-huy-fong-foods-tabasco-underwood-ranches) `Reads` *2025-09-08*
+- [The honesty tax - by Kelsey Piper - The Argument](https://www.theargumentmag.com/p/the-honesty-tax) `Reads` *2025-09-08*
+- [How the Government Built the American Dream House — The New Atlantis](https://www.thenewatlantis.com/publications/how-the-government-built-the-american-dream-house) `Reads` *2025-09-08*
 - [Mimetic theory - Wikipedia](https://en.wikipedia.org/wiki/Mimetic_theory) `Wikis` *2025-09-07*
 - [muon optimizer explained to a toddler - by Yacine Mahdid](https://www.yacinemahdid.com/p/muon-optimizer-explained-to-a-toddler) `Tech` *2025-09-07*
 - [bobdahacker | Ethical Hacker & Security Enthusiast](https://bobdahacker.com) `Tech` *2025-09-07*
@@ -1858,12 +1860,12 @@ Collection of places on the internet I enjoyed.
 - [The Global Money System in 10 Pictures - by Brett Scott](https://www.asomo.co/p/the-global-money-system-in-10-pictures?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Reads` *2025-09-07*
 - [John Carmack - Steve Jobs My [edit: at-that-time] wife... | Facebook](https://www.facebook.com/permalink.php?story_fbid=2146412825593223&id=100006735798590&_rdr) `Reads` *2025-09-07*
 - [l.facebook.com/l.php?u=https%3A%2F%2Fraw.githubusercontent.com%2FESWAT%2Fjohn-carmack-plan-archive%2Fmaster%2Fby_year%2Fjohnc_plan_1999.txt&h=AT0BqhOs3Zs8MKymiwgVeMltTXu07dgOyc-uJ7-y4w1CeWXN9S9c2l6eVbXby50lCKPQLxAldhATbkpgHKgtHlMR56_xTegMUbO0WxHaTej_XQ0lKBCbjmbGhYD7qIWcttrfClNk3HIAuBFv2S5e-5ZMyIqI_Uux&__tn__=R]-R&c[0]=AT1go6jGS0UNPI20l5kkmHiZtpJRuMm9H9xZMoAPe_0H0gNdYJl-6T0i7HM3Sw8GS6arFOeEYB_G1nmouOLt3ybldoHPQfZtt6ARVB8WHTb0th0LpkoOldk6lJaSAgrvyK8kqMVMMfmjp5-Sdm2ZtWA41Jgtyr_Wtn9N_4JFm0uiuZEEqeCMR923](https://raw.githubusercontent.com/ESWAT/john-carmack-plan-archive/master/by_year/johnc_plan_1999.txt) `Reads` *2025-09-07*
-- [Reflections on Tinybird · ~/rbv](https://rbarbadillo.github.io/tinybird) `Tech` *2025-09-05*
-- [WiFi signals can measure heart rate—no wearables needed - News](https://news.ucsc.edu/2025/09/pulse-fi-wifi-heart-rate) `Tech` *2025-09-05*
-- [Why I Ditched Spotify, and How I Set Up My Own Music Stack | LeshiCodes](https://leshicodes.github.io/blog/spotify-migration) `Tech` *2025-09-05*
-- [The Jagged, Monstrous Function That Broke Calculus | Quanta Magazine](https://www.quantamagazine.org/the-jagged-monstrous-function-that-broke-calculus-20250123) `Tech` *2025-09-05*
 - [What Is the Fourier Transform? | Quanta Magazine](https://www.quantamagazine.org/what-is-the-fourier-transform-20250903) `Tech` *2025-09-05*
+- [Reflections on Tinybird · ~/rbv](https://rbarbadillo.github.io/tinybird) `Tech` *2025-09-05*
 - [reflections on palantir - Nabeel S. Qureshi](https://nabeelqu.co/reflections-on-palantir) `Tech` *2025-09-05*
+- [WiFi signals can measure heart rate—no wearables needed - News](https://news.ucsc.edu/2025/09/pulse-fi-wifi-heart-rate) `Tech` *2025-09-05*
+- [The Jagged, Monstrous Function That Broke Calculus | Quanta Magazine](https://www.quantamagazine.org/the-jagged-monstrous-function-that-broke-calculus-20250123) `Tech` *2025-09-05*
+- [Why I Ditched Spotify, and How I Set Up My Own Music Stack | LeshiCodes](https://leshicodes.github.io/blog/spotify-migration) `Tech` *2025-09-05*
 - [Shellphish](https://shellphish.net) `Tech` *2025-09-05*
 - [(5) The Global Money System in 10 Pictures - by Brett Scott](https://substack.com/inbox/post/156658801) `Reads` *2025-09-05*
 - [At least five interesting things: You Can't Just Do Things edition (-69)](https://www.noahpinion.blog/p/at-least-five-interesting-things-90e?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-09-05*
@@ -1884,10 +1886,10 @@ Collection of places on the internet I enjoyed.
 - [GusBus.Space](https://gusbus.space) `Tech` *2025-08-31*
 - [Voice AI & Voice Agents | An Illustrated Primer](https://voiceaiandvoiceagents.com) `Tech` *2025-08-31*
 - [The Anglish Times](https://theanglishtimes.com) `Collectives and Magazines` *2025-08-31*
+- [The HRT Beat | Tech Blog | Hudson River Trading](https://www.hudsonrivertrading.com/hrtbeat) `Tech` *2025-08-29*
 - [Thrashing | blarg](https://exple.tive.org/blarg) `Tech` *2025-08-29*
 - [How HRT Thinks About Data | Hudson River Trading](https://www.hudsonrivertrading.com/hrtbeat/how-hrt-thinks-about-data) `Tech` *2025-08-29*
 - [In Trading, Machine Learning Benchmarks Don’t Track What You Care About | Hudson River Trading](https://www.hudsonrivertrading.com/hrtbeat/trading-machine-learning) `Tech` *2025-08-29*
-- [The HRT Beat | Tech Blog | Hudson River Trading](https://www.hudsonrivertrading.com/hrtbeat) `Tech` *2025-08-29*
 - [Should you make stone tools? — LessWrong](https://www.lesswrong.com/posts/bkjqfhKd8ZWHK9XqF/should-you-make-stone-tools) `Reads` *2025-08-29*
 - [Yankee Candle Reviews Say 'No Smell' Amid Omicron Surge - Business Insider](https://www.businessinsider.com/yankee-candle-no-smell-amazon-reviews-omicron-covid-surge-2021-12) `Reads` *2025-08-29*
 - [Pleiotropy - Wikipedia](https://en.wikipedia.org/wiki/Pleiotropy) `Wikis` *2025-08-28*
@@ -1906,11 +1908,11 @@ Collection of places on the internet I enjoyed.
 - [Margaux Blanchard, the journalist who didn't exist](https://dispatch-media.com/margaux-blanchard-the-journalist-who-didnt-exist) `Reads` *2025-08-26*
 - [Anamorphosis - Wikipedia](https://en.wikipedia.org/wiki/Anamorphosis) `Wikis` *2025-08-25*
 - [Adversarial Preprocessing: Understanding and Preventing Image-Scaling Attacks in Machine Learning | USENIX](https://www.usenix.org/conference/usenixsecurity20/presentation/quiring) `Academic Papers and Resources` *2025-08-25*
-- [visualrambling.space](https://visualrambling.space) `Tech` *2025-08-25*
 - [Predicting our own demise | Reducible Errors](https://reducibleerrors.com/prediction-markets) `Tech` *2025-08-25*
 - [In Response To: Predicting our own demise](https://docs.google.com/document/d/1jc_46jk6UEdDY7Dc3hoX0gkTAyXAE07sjV93jPbrU40/mobilebasic) `Tech` *2025-08-25*
-- [Tiny TPU](https://www.tinytpu.com/#fn1-ref) `Tech` *2025-08-25*
 - [Susam Pal](https://susam.net) `Tech` *2025-08-25*
+- [Tiny TPU](https://www.tinytpu.com/#fn1-ref) `Tech` *2025-08-25*
+- [visualrambling.space](https://visualrambling.space) `Tech` *2025-08-25*
 - [Brute Force Manufactured Consensus is Hiding the Crime of the Century — LessWrong](https://www.lesswrong.com/posts/bMxhrrkJdEormCcLt/brute-force-manufactured-consensus-is-hiding-the-crime-of) `Reads` *2025-08-25*
 - [PolyNoob | The Ultimate Guide to Polymarket and Beyond](https://polynoob.com) `Museums - Indexers` *2025-08-25*
 - [How It Works · Prediction Swarm](https://docs.sension.torus.directory/how-it-works) `Tech` *2025-08-23*
@@ -1922,20 +1924,20 @@ Collection of places on the internet I enjoyed.
 - [Church of the SubGenius - Wikipedia](https://en.wikipedia.org/wiki/Church_of_the_SubGenius) `Wikis` *2025-08-20*
 - [Welcome!](https://www.himanshustwts.com) `Tech` *2025-08-20*
 - [How to Think About GPUs | How To Scale Your Model](https://jax-ml.github.io/scaling-book/gpus) `Tech` *2025-08-20*
-- [Mirrorshades: The Cyberpunk Anthology](https://www.rudyrucker.com/mirrorshades/HTML) `Reads` *2025-08-20*
 - [Curtis Yarvin: “Se necesita una dictadura corporativa para reemplazar a una democracia moribunda” | EL PAÍS US](https://elpais.com/us/2025-08-19/curtis-yarvin-se-necesita-una-dictadura-corporativa-para-reemplazar-a-una-democracia-moribunda.html) `Reads` *2025-08-20*
 - [How We Exploited CodeRabbit: From a Simple PR to RCE and Write Access on 1M Repositories – Kudelski Security Research](https://research.kudelskisecurity.com/2025/08/19/how-we-exploited-coderabbit-from-a-simple-pr-to-rce-and-write-access-on-1m-repositories) `Reads` *2025-08-20*
+- [Mirrorshades: The Cyberpunk Anthology](https://www.rudyrucker.com/mirrorshades/HTML) `Reads` *2025-08-20*
 - [Unreliable parts make a reliable whole - by Kasra](https://substack.com/inbox/post/171157405) `Ideas` *2025-08-20*
 - [Spotify Playlist Randomizer | Steven Aleong](https://stevenaleong.com/tools/spotifyplaylistrandomizer) `Tools and Interactive Websites` *2025-08-20*
 - [Upload as much as you need! Unlimited volume of uploaded files. - PDFCOFFEE.COM](https://pdfcoffee.com) `Museums - Indexers` *2025-08-20*
 - [Flibust | Book Brotherhood](http://flibusta.site) `Museums - Indexers` *2025-08-20*
 - [CCC | Home](https://www.ccc.de/en/home) `Collectives and Magazines` *2025-08-20*
 - [Linguistic relativity - Wikipedia](https://en.wikipedia.org/wiki/Linguistic_relativity) `Wikis` *2025-08-19*
+- [Boss Goes to China - by Angelica Oung - Taipology](https://taipology.substack.com/p/boss-goes-to-china) `Reads` *2025-08-19*
 - [Church Planting: When Venture Capital Finds Jesus — LessWrong](https://www.lesswrong.com/posts/NMoNLfX3ihXSZJwqK/church-planting-when-venture-capital-finds-jesus) `Reads` *2025-08-19*
 - [tylercosgrove.com/blog/llm-music-taste/](https://www.tylercosgrove.com/blog/llm-music-taste) `Reads` *2025-08-19*
 - [Ted Chiang: The Secret Third Thing - Linch](https://linch.substack.com/p/ted-chiang-review) `Reads` *2025-08-19*
 - [Giving people money helped less than I thought it would](https://substack.com/inbox/post/171326701) `Reads` *2025-08-19*
-- [Boss Goes to China - by Angelica Oung - Taipology](https://taipology.substack.com/p/boss-goes-to-china) `Reads` *2025-08-19*
 - [Prime Grid](https://susam.net/primegrid.html#510001-100-100) `Tools and Interactive Websites` *2025-08-19*
 - [International Association for the Preservation of Spiritualist and Occult Periodicals: Main](https://iapsop.com) `Museums - Indexers` *2025-08-19*
 - [MyRetroTVs](https://www.myretrotvs.com) `Museums - Indexers` *2025-08-19*
@@ -1955,13 +1957,13 @@ Collection of places on the internet I enjoyed.
 - [Amiri Baraka - Wikipedia](https://en.wikipedia.org/wiki/Amiri_Baraka) `Wikis` *2025-08-13*
 - [Part I: Tricks or Traps? A Deep Dive into RL for LLM Reasoning](https://arxiv.org/html/2508.08221v1#S5) `Academic Papers and Resources` *2025-08-13*
 - [MTEB Leaderboard - a Hugging Face Space by mteb](https://huggingface.co/spaces/mteb/leaderboard) `Academic Papers and Resources` *2025-08-13*
-- [Building a web search engine from scratch in two months with 3 billion neural embeddings](https://blog.wilsonl.in/search-engine) `Tech` *2025-08-13*
 - [Dr Maxim Orlovsky | Dr Maxim Orlovsky](https://dr.orlovsky.ch) `Tech` *2025-08-13*
 - [Warning: Potential Security Risk Ahead](https://yacine.ca) `Tech` *2025-08-13*
+- [Building a web search engine from scratch in two months with 3 billion neural embeddings](https://blog.wilsonl.in/search-engine) `Tech` *2025-08-13*
 - [Building a high recall vector database serving 1 billion embeddings from a single machine](https://blog.wilsonl.in/corenn) `Tech` *2025-08-13*
 - [building a bigger qwen out of two qwen models - snwy](https://snwy.substack.com/p/building-a-bigger-qwen-out-of-two) `Tech` *2025-08-13*
-- [Bitcoin's Security Budget Issue: Problems, Solutions & Myths Debunked](https://budget.day) `Reads` *2025-08-13*
 - [Economic View - It May Be Time for the Fed to Go Negative - News Analysis - NYTimes.com](https://archive.ph/uRxwE) `Reads` *2025-08-13*
+- [Bitcoin's Security Budget Issue: Problems, Solutions & Myths Debunked](https://budget.day) `Reads` *2025-08-13*
 - [Of Marx and Moloch: How My Attempt to Convince Effective Altruists to Become Socialists Backfired Completely](https://honestsignals.substack.com/p/of-marx-and-moloch-or-my-misguided) `Reads` *2025-08-13*
 - [Surprisingly, Tail Emission Is Not Inflationary](https://petertodd.org/2022/surprisingly-tail-emission-is-not-inflationary#fn:apoelstra-quote) `Ideas` *2025-08-13*
 - [Bitcoin Security Budget | Bitcoin Decentralization | Bitcoin Miner Reward](https://www.btcsecuritybudget.com) `Tools and Interactive Websites` *2025-08-13*
@@ -1982,79 +1984,79 @@ Collection of places on the internet I enjoyed.
 - [Engineering.fyi - Latest Tech Articles from Top Companies](https://engineering.fyi) `Collectives and Magazines` *2025-08-12*
 - [Are You Living in a Computer Simulation? - simulation.pdf](https://simulation-argument.com/simulation.pdf) `Academic Papers and Resources` *2025-08-08*
 - [The Simulation Argument FAQ](https://simulation-argument.com/faq) `Academic Papers and Resources` *2025-08-08*
-- [Google Spoofed Via DKIM Replay Attack | EasyDMARC](https://easydmarc.com/blog/google-spoofed-via-dkim-replay-attack-a-technical-breakdown) `Tech` *2025-08-08*
 - [No One is Really Working](https://www.humaninvariant.com/blog/working) `Tech` *2025-08-08*
-- [The evolutionary mystery of the German cockroach](https://www.johnhawks.net/p/the-mystery-of-the-german-cockroach) `Reads` *2025-08-08*
-- [Discernment is the bottleneck - Defender’s Corner](https://defenderofthebasic.substack.com/p/discernment-is-the-bottleneck?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-08-08*
-- [Civilisation being f**cking adequate - Croissanthology](https://croissanthology.com/adequate) `Reads` *2025-08-08*
-- [Headlands Technologies LLC Blog – Global quantitative trading firm](https://blog.headlandstech.com) `Reads` *2025-08-08*
-- [Minecraft but I have SEX in PARKOUR CIVILIZATION - Chapter 1 - kishdrabbles - Parkour Civilization (Web Series) [Archive of Our Own]](https://archiveofourown.org/works/59513899/chapters/151781659) `Reads` *2025-08-08*
-- [The curious case of Qingdao, China's land value tax](https://progressandpoverty.substack.com/p/the-curious-case-of-qingdao-chinas?ref=fortressofdoors.com) `Reads` *2025-08-08*
-- [Eleven Magic Words (Unlocked) - Yassine Meskhout](https://www.ymeskhout.com/p/eleven-magic-words-unlocked) `Reads` *2025-08-08*
+- [Google Spoofed Via DKIM Replay Attack | EasyDMARC](https://easydmarc.com/blog/google-spoofed-via-dkim-replay-attack-a-technical-breakdown) `Tech` *2025-08-08*
 - [My Clients, The Liars — LessWrong](https://www.lesswrong.com/posts/h99tRkpQGxwtb9Dpv/my-clients-the-liars) `Reads` *2025-08-08*
+- [The curious case of Qingdao, China's land value tax](https://progressandpoverty.substack.com/p/the-curious-case-of-qingdao-chinas?ref=fortressofdoors.com) `Reads` *2025-08-08*
+- [Civilisation being f**cking adequate - Croissanthology](https://croissanthology.com/adequate) `Reads` *2025-08-08*
+- [Discernment is the bottleneck - Defender’s Corner](https://defenderofthebasic.substack.com/p/discernment-is-the-bottleneck?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-08-08*
+- [Minecraft but I have SEX in PARKOUR CIVILIZATION - Chapter 1 - kishdrabbles - Parkour Civilization (Web Series) [Archive of Our Own]](https://archiveofourown.org/works/59513899/chapters/151781659) `Reads` *2025-08-08*
+- [The evolutionary mystery of the German cockroach](https://www.johnhawks.net/p/the-mystery-of-the-german-cockroach) `Reads` *2025-08-08*
+- [Headlands Technologies LLC Blog – Global quantitative trading firm](https://blog.headlandstech.com) `Reads` *2025-08-08*
+- [Eleven Magic Words (Unlocked) - Yassine Meskhout](https://www.ymeskhout.com/p/eleven-magic-words-unlocked) `Reads` *2025-08-08*
 - [The scale of animal agriculture — EA Forum](https://forum.effectivealtruism.org/posts/atm8wE45M6ibC9EWw/the-scale-of-animal-agriculture) `Ideas` *2025-08-08*
 - [What hurts shrimp the most? (Quantifying and prioritizing shrimp welfare threats) — EA Forum](https://forum.effectivealtruism.org/posts/XKJjz78BG2T2KCKd9/what-hurts-shrimp-the-most-quantifying-and-prioritizing) `Ideas` *2025-08-08*
 - [ChatSCP @ Things Of Interest](https://qntm.org/chatscp) `Ideas` *2025-08-08*
 - [Many prediction markets would be better off as batched auctions — LessWrong](https://www.lesswrong.com/posts/rS6tKxSWkYBgxmsma/many-prediction-markets-would-be-better-off-as-batched) `Ideas` *2025-08-08*
-- [The Simulation Argument](https://simulation-argument.com) `Museums - Indexers` *2025-08-08*
 - [Recommended:](https://www.gleech.org/rec) `Museums - Indexers` *2025-08-08*
+- [The Simulation Argument](https://simulation-argument.com) `Museums - Indexers` *2025-08-08*
 - [0080.tif - 2000_RyanDeci_SDT.pdf](https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf) `Academic Papers and Resources` *2025-08-06*
 - [Paper Discovery Explained - Inciteful Docs](https://help.inciteful.xyz/paper-disovery-explained.html) `Academic Papers and Resources` *2025-08-06*
 - [n-gate.com. we can't both be right.](http://n-gate.com) `Tech` *2025-08-06*
 - [Quantum computing for the very curious](https://quantum.country/qcvc) `Academic Papers and Resources` *2025-08-05*
-- [Security in the Vibe Coding Age — Hacking Series.so](https://charliemeyer.xyz/posts/security-in-the-vibe-coding-age-hacking-series-so) `Tech` *2025-08-05*
 - [Blogs | Mechanize Inc.](https://www.mechanize.work/blog) `Tech` *2025-08-05*
 - [About these notes](https://notes.andymatuschak.org/About_these_notes) `Tech` *2025-08-05*
 - [Andy Matuschak](https://andymatuschak.org) `Tech` *2025-08-05*
+- [Security in the Vibe Coding Age — Hacking Series.so](https://charliemeyer.xyz/posts/security-in-the-vibe-coding-age-hacking-series-so) `Tech` *2025-08-05*
 - [Max Headroom signal hijacking - Wikipedia](https://en.wikipedia.org/wiki/Max_Headroom_signal_hijacking) `Wikis` *2025-08-04*
 - [Pirate television - Wikipedia](https://en.wikipedia.org/wiki/Pirate_television) `Wikis` *2025-08-04*
 - [anglepoised - anglepoised](https://anglepoised.com) `Arts` *2025-08-04*
-- [You Suck at Securing S3, Here's Why - env.fail](https://env.fail/posts/aws-s3) `Tech` *2025-08-04*
 - [Steph Ango](https://stephango.com) `Tech` *2025-08-04*
-- [Posts · Iván Guardado](https://ivanguardado.com/posts) `Tech` *2025-08-04*
+- [You Suck at Securing S3, Here's Why - env.fail](https://env.fail/posts/aws-s3) `Tech` *2025-08-04*
 - [Blog | Adrián Mato – Product Designer in San Francisco](https://adrianmato.com/blog) `Tech` *2025-08-04*
+- [Posts · Iván Guardado](https://ivanguardado.com/posts) `Tech` *2025-08-04*
 - [Music Is A Memory Machine, By David Toop | The Quietus](https://thequietus.com/opinion-and-essays/black-sky-thinking/david-toop-music-is-a-memory-machine) `Reads` *2025-08-04*
 - [Eric Jang: My Internship Experiences at Pixar, Google, and Two Sigma](https://blog.evjang.com/2016/06/my-internship-experiences-at-pixar.html) `Reads` *2025-08-04*
-- [The surrender in Turnberry - by Luis Garicano](https://www.siliconcontinent.com/p/the-turnberry-papers?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Reads` *2025-08-04*
 - [An Interview with wug | A Man That Leaks Music & Movies - Too Far Gone](https://www.toofargone.moe/2020/03/26/interview-with-wug) `Reads` *2025-08-04*
+- [The surrender in Turnberry - by Luis Garicano](https://www.siliconcontinent.com/p/the-turnberry-papers?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Reads` *2025-08-04*
 - [The antimeme is the message of the medium - by Kevin Munger](https://kevinmunger.substack.com/p/the-antimeme-is-the-message-of-the?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2025-08-04*
 - [wug's world](https://wugs.neocities.org) `Weird` *2025-08-04*
-- [Hyperreal](http://hyperreal.org) `Museums - Indexers` *2025-08-04*
 - [anglepoised - anglepoised](https://anglepoised.com/links) `Museums - Indexers` *2025-08-04*
+- [Hyperreal](http://hyperreal.org) `Museums - Indexers` *2025-08-04*
 - [WikiBench: 76% of SOTA Models Fail - by hero thousandfaces](https://1thousandfaces.substack.com/p/wikibench-76-of-sota-models-fail?utm_campaign=post&triedRedirect=true) `Tech` *2025-08-02*
 - [Releasing Open Weights for FLUX.1 Krea](https://www.krea.ai/blog/flux-krea-open-source-release) `Academic Papers and Resources` *2025-08-01*
-- [Every Satellite Orbiting Earth and Who Owns Them | Dewesoft](https://dewesoft.com/blog/every-satellite-orbiting-earth-and-who-owns-them) `Reads` *2025-08-01*
 - [How to Win the AI Talent War - by Lulu Cheng Meservey](https://www.getflack.com/p/how-to-win-the-ai-talent-war) `Reads` *2025-08-01*
+- [Every Satellite Orbiting Earth and Who Owns Them | Dewesoft](https://dewesoft.com/blog/every-satellite-orbiting-earth-and-who-owns-them) `Reads` *2025-08-01*
 - [Planning fallacy - Wikipedia](https://en.wikipedia.org/wiki/Planning_fallacy) `Wikis` *2025-07-31*
 - [Berkson's paradox - Wikipedia](https://en.wikipedia.org/wiki/Berkson's_paradox) `Wikis` *2025-07-31*
 - [Optical neural networks: progress and challenges - s41377-024-01590-3.pdf](https://www.nature.com/articles/s41377-024-01590-3.pdf) `Academic Papers and Resources` *2025-07-31*
-- [Personal Superintelligence](https://www.meta.com/superintelligence) `Tech` *2025-07-31*
-- [Robotics Levels of Autonomy – SemiAnalysis](https://semianalysis.com/2025/07/30/robotics-levels-of-autonomy/?access_token=eyJhbGciOiJFUzI1NiIsImtpZCI6InNlbWlhbmFseXNpcy5wYXNzcG9ydC5vbmxpbmUiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOiJzZW1pYW5hbHlzaXMucGFzc3BvcnQub25saW5lIiwiYXpwIjoiS1NncVhBaGFmZmtwVjQzbmt0UU1INSIsImVudCI6eyJ1cmkiOlsiaHR0cHM6Ly9zZW1pYW5hbHlzaXMuY29tLzIwMjUvMDcvMzAvcm9ib3RpY3MtbGV2ZWxzLW9mLWF1dG9ub215LyJdfSwiZXhwIjoxNzU2NDg5NDgxLCJpYXQiOjE3NTM4OTc0ODEsImlzcyI6Imh0dHBzOi8vc2VtaWFuYWx5c2lzLnBhc3Nwb3J0Lm9ubGluZS9vYXV0aCIsInNjb3BlIjoiZmVlZDpyZWFkIGFydGljbGU6cmVhZCBhc3NldDpyZWFkIGNhdGVnb3J5OnJlYWQgZW50aXRsZW1lbnRzIiwic3ViIjoiZDlkZDE4NjMtMThlOS00MzU0LWE3Y2UtMjNmZTE2NTU2NDBlIiwidXNlIjoiYWNjZXNzIn0.Lur3da6aRLTe-qVLW5y_-3Tkptrti1BRHI0kmLtMtJcKLKSFDofieyz1bK6Q0xZXhQLN6Qi1_Py4QsCqdnaBGA) `Tech` *2025-07-31*
 - [What is Federated Learning? - Flower Framework](https://flower.ai/docs/framework/tutorial-series-what-is-federated-learning.html) `Tech` *2025-07-31*
+- [Robotics Levels of Autonomy – SemiAnalysis](https://semianalysis.com/2025/07/30/robotics-levels-of-autonomy/?access_token=eyJhbGciOiJFUzI1NiIsImtpZCI6InNlbWlhbmFseXNpcy5wYXNzcG9ydC5vbmxpbmUiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOiJzZW1pYW5hbHlzaXMucGFzc3BvcnQub25saW5lIiwiYXpwIjoiS1NncVhBaGFmZmtwVjQzbmt0UU1INSIsImVudCI6eyJ1cmkiOlsiaHR0cHM6Ly9zZW1pYW5hbHlzaXMuY29tLzIwMjUvMDcvMzAvcm9ib3RpY3MtbGV2ZWxzLW9mLWF1dG9ub215LyJdfSwiZXhwIjoxNzU2NDg5NDgxLCJpYXQiOjE3NTM4OTc0ODEsImlzcyI6Imh0dHBzOi8vc2VtaWFuYWx5c2lzLnBhc3Nwb3J0Lm9ubGluZS9vYXV0aCIsInNjb3BlIjoiZmVlZDpyZWFkIGFydGljbGU6cmVhZCBhc3NldDpyZWFkIGNhdGVnb3J5OnJlYWQgZW50aXRsZW1lbnRzIiwic3ViIjoiZDlkZDE4NjMtMThlOS00MzU0LWE3Y2UtMjNmZTE2NTU2NDBlIiwidXNlIjoiYWNjZXNzIn0.Lur3da6aRLTe-qVLW5y_-3Tkptrti1BRHI0kmLtMtJcKLKSFDofieyz1bK6Q0xZXhQLN6Qi1_Py4QsCqdnaBGA) `Tech` *2025-07-31*
+- [Personal Superintelligence](https://www.meta.com/superintelligence) `Tech` *2025-07-31*
 - [Vibe code is legacy code | Val Town Blog](https://blog.val.town/vibe-code) `Tech` *2025-07-31*
 - [The Math Is Haunted — overreacted](https://overreacted.io/the-math-is-haunted) `Tech` *2025-07-31*
 - [benkuhn.net](https://www.benkuhn.net) `Tech` *2025-07-31*
 - [The Physical AI Revolution Part II: Dawn of the True Robotics Industry](https://www.edgeofautomation.com/p/the-physical-ai-revolution-part-ii?open=false#%C2%A7ii-five-levels-of-autonomy) `Tech` *2025-07-31*
-- [The Making Of Dario Amodei - by Alex Kantrowitz](https://www.bigtechnology.com/p/the-making-of-dario-amodei) `Reads` *2025-07-31*
-- [Intrinsic Motivation: a deep dive - Seeds of Science](https://www.theseedsofscience.pub/p/intrinsic-motivation-a-deep-dive?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-07-31*
-- [The science of belief: a deep dive - by Frazer Mawson](https://erringtowardsanswers.substack.com/p/the-science-of-belief) `Reads` *2025-07-31*
 - [Make More Grayspaces — LessWrong](https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces) `Reads` *2025-07-31*
 - [50 things I know - by Cate Hall - Useful Fictions](https://usefulfictions.substack.com/p/50-things-i-know?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-07-31*
 - [50 things I know - by Sasha Chapin - Sasha's 'Newsletter'](https://sashachapin.substack.com/p/50-things-i-know?utm_source=post-email-title&publication_id=78415&post_id=144899488&utm_campaign=email-post-title&isFreemail=false&r=hjebh&triedRedirect=true) `Reads` *2025-07-31*
 - [My Heart Of Hearts - by Scott Alexander - Astral Codex Ten](https://www.astralcodexten.com/p/my-heart-of-hearts?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Reads` *2025-07-31*
 - [Pt4: Power Hierarchies - by Aella - Knowingless](https://aella.substack.com/p/pt4-power-hierarchies?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-07-31*
 - [Fantasy & Science Fiction v004n06 (1953 06) : Free Download, Borrow, and Streaming : Internet Archive](https://archive.org/details/Fantasy_Science_Fiction_v004n06_1953-06/page/n1/mode/2up?view=theater) `Reads` *2025-07-31*
+- [The Making Of Dario Amodei - by Alex Kantrowitz](https://www.bigtechnology.com/p/the-making-of-dario-amodei) `Reads` *2025-07-31*
+- [Intrinsic Motivation: a deep dive - Seeds of Science](https://www.theseedsofscience.pub/p/intrinsic-motivation-a-deep-dive?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-07-31*
+- [The science of belief: a deep dive - by Frazer Mawson](https://erringtowardsanswers.substack.com/p/the-science-of-belief) `Reads` *2025-07-31*
 - [The only thing worse than sweatshops is no sweatshops](https://www.noahpinion.blog/p/the-only-thing-worse-than-sweatshops?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Ideas` *2025-07-31*
-- [From XML to JSON to CBOR - The CBOR, dCBOR, and Gordian Envelope Book](https://cborbook.com/introduction/from_xml_to_json_to_cbor.html#from-xml-to-json-to-cbor) `Tech` *2025-07-30*
 - [THE METIS LIST](https://www.metislist.com) `Tech` *2025-07-30*
+- [From XML to JSON to CBOR - The CBOR, dCBOR, and Gordian Envelope Book](https://cborbook.com/introduction/from_xml_to_json_to_cbor.html#from-xml-to-json-to-cbor) `Tech` *2025-07-30*
 - [Splitting a string into multiple lines in Solidity: How hard can it be? :: Roman's Random Thoughts](https://blog.opencore.ch/posts/solidity-line-split) `Tech` *2025-07-30*
 - [Whole words and Claude tokenization - by Sander Land](https://tokencontributions.substack.com/p/whole-words-and-claude-tokenization) `Tech` *2025-07-30*
 - [Prediction Markets 101](https://substack.com/inbox/post/169402112) `Reads` *2025-07-30*
 - [Truchet tiles - Wikipedia](https://en.wikipedia.org/wiki/Truchet_tiles) `Wikis` *2025-07-29*
 - [Prompt design strategies | Gemini API | Google AI for Developers](https://ai.google.dev/gemini-api/docs/prompting-strategies) `Academic Papers and Resources` *2025-07-29*
 - [Prompt engineering overview - Anthropic](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) `Academic Papers and Resources` *2025-07-29*
-- [Beyond Bytes: Why Language Models Don't Have to Think in UTF-8](https://substack.com/@sanderland/p-167281177) `Tech` *2025-07-29*
 - [Whole words and Claude tokenization - by Sander Land](https://substack.com/@sanderland/p-151315175) `Tech` *2025-07-29*
+- [Beyond Bytes: Why Language Models Don't Have to Think in UTF-8](https://substack.com/@sanderland/p-167281177) `Tech` *2025-07-29*
 - [Clock Graphics](https://ianto-cannon.github.io/clock.html) `Tools and Interactive Websites` *2025-07-29*
 - [How I hacked my washing machine - Nex's Blog](https://nexy.blog/2025/07/27/how-i-hacked-my-washing-machine/#the-plan) `Tech` *2025-07-28*
 - [Enough AI copilots! We need AI HUDs](https://www.geoffreylitt.com/2025/07/27/enough-ai-copilots-we-need-ai-huds) `Ideas` *2025-07-28*
@@ -2068,13 +2070,13 @@ Collection of places on the internet I enjoyed.
 - [Canon digital - Wikipedia, la enciclopedia libre](https://es.wikipedia.org/wiki/Canon_digital) `Wikis` *2025-07-25*
 - [You can now train a 70b language model at home – Answer.AI](https://www.answer.ai/posts/2024-03-06-fsdp-qlora.html) `Academic Papers and Resources` *2025-07-25*
 - [Blog | Pavel Chvykov](https://www.pchvykov.com/blog) `Blogs` *2025-07-25*
-- [🖧 The Promised LAN](https://tpl.house) `Tech` *2025-07-25*
-- [Paul's Notes](https://notes.pault.ag) `Tech` *2025-07-25*
 - [Answer.AI - Practical AI R&D – Answer.AI](https://www.answer.ai) `Tech` *2025-07-25*
 - [The Stripe Experience You Deserve – Answer.AI](https://www.answer.ai/posts/2025-07-23-faststripe.html) `Tech` *2025-07-25*
+- [🖧 The Promised LAN](https://tpl.house) `Tech` *2025-07-25*
+- [Paul's Notes](https://notes.pault.ag) `Tech` *2025-07-25*
+- [John David Pressman's homepage](https://jdpressman.com) `Tech` *2025-07-24*
 - [discrete blogarithm ·](https://blog.azuki.vip) `Tech` *2025-07-24*
 - [help Tor users circumvent censorship | azuki.vip](https://azuki.vip) `Tech` *2025-07-24*
-- [John David Pressman's homepage](https://jdpressman.com) `Tech` *2025-07-24*
 - [Nick Bostrom’s Home Page](https://nickbostrom.com) `Tech` *2025-07-24*
 - [Beans Codex Index](https://beanscodex.com) `Weird` *2025-07-24*
 - [Brutalist Websites](https://brutalistwebsites.com) `Museums - Indexers` *2025-07-24*
@@ -2087,12 +2089,12 @@ Collection of places on the internet I enjoyed.
 - [Francis Heylighen - Wikipedia](https://en.wikipedia.org/wiki/Francis_Heylighen) `Wikis` *2025-07-22*
 - [Sustanciero - Wikipedia, la enciclopedia libre](https://es.wikipedia.org/wiki/Sustanciero) `Wikis` *2025-07-22*
 - [Kimi-K2/tech_report.pdf at main · MoonshotAI/Kimi-K2](https://github.com/MoonshotAI/Kimi-K2/blob/main/tech_report.pdf) `Academic Papers and Resources` *2025-07-22*
-- [Memex](https://memex.garden) `Tech` *2025-07-22*
 - [On Memetics](https://on-memetics.blogspot.com) `Tech` *2025-07-22*
 - [MIND MATH & MUSIC](https://www.mindmathmusic.com) `Tech` *2025-07-22*
+- [Memex](https://memex.garden) `Tech` *2025-07-22*
 - [The Promise of Generalist Robotic Policies](https://sergeylevine.substack.com/p/the-promise-of-generalist-robotic) `Reads` *2025-07-22*
-- [THING THEORY (CKOD) — MIND MATH & MUSIC](https://www.mindmathmusic.com/philosophy/thing-theory) `Reads` *2025-07-22*
 - [The revealed poverty of the gene-meme analogy – why memetics per se has failed to produce substantive results](http://cfpm.org/jom-emit/2005/vol9/edmonds_b.html?mobile-app=true&theme=dark) `Reads` *2025-07-22*
+- [THING THEORY (CKOD) — MIND MATH & MUSIC](https://www.mindmathmusic.com/philosophy/thing-theory) `Reads` *2025-07-22*
 - [Going Critical — Melting Asphalt](https://meltingasphalt.com/interactive/going-critical) `Reads` *2025-07-22*
 - [What's going on here, with this human? - Graham Duncan Blog](https://grahamduncan.blog/whats-going-on-here) `Reads` *2025-07-22*
 - [DefenderOfBasic/destigmatize-being-dumb](https://github.com/DefenderOfBasic/destigmatize-being-dumb) `Ideas` *2025-07-22*
@@ -2105,8 +2107,8 @@ Collection of places on the internet I enjoyed.
 - [Community Archive](https://www.community-archive.org) `Collectives and Magazines` *2025-07-22*
 - [International Society for Krishna Consciousness - Wikipedia](https://en.m.wikipedia.org/wiki/International_Society_for_Krishna_Consciousness) `Wikis` *2025-07-21*
 - [The Big LLM Architecture Comparison](https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison) `Academic Papers and Resources` *2025-07-21*
-- [The Daily Life of a Medieval King - Medievalists.net](https://www.medievalists.net/2025/07/medieval-king-daily-life) `Reads` *2025-07-21*
 - [The law that can be named is not the true law](https://samkriss.substack.com/p/the-law-that-can-be-named-is-not) `Reads` *2025-07-21*
+- [The Daily Life of a Medieval King - Medievalists.net](https://www.medievalists.net/2025/07/medieval-king-daily-life) `Reads` *2025-07-21*
 - [Should We Sacrifice the Utilitarians First? | The Philosophical Quarterly | Oxford Academic](https://academic.oup.com/pq/article-abstract/70/281/850/5782388?redirectedFrom=fulltext) `Reads` *2025-07-21*
 - [⛶ | Are.na](https://www.are.na/patricia-klein/kt8qr62mvfs) `Museums - Indexers` *2025-07-21*
 - [About | Friends of Attention](https://www.friendsofattention.net/about) `Collectives and Magazines` *2025-07-21*
@@ -2115,14 +2117,14 @@ Collection of places on the internet I enjoyed.
 - [Summary of "The Straw Vulcan" — LessWrong](https://www.lesswrong.com/posts/z9hfbWhRrY2Pwwrgi/summary-of-the-straw-vulcan) `Ideas` *2025-07-20*
 - [Neuronpedia](https://www.neuronpedia.org) `Tools and Interactive Websites` *2025-07-20*
 - [Flehmen response - Wikipedia](https://en.wikipedia.org/wiki/Flehmen_response) `Wikis` *2025-07-18*
+- [Improving RAG with ELO Scores](https://www.zeroentropy.dev/blog/improving-rag-with-elo-scores) `Academic Papers and Resources` *2025-07-18*
 - [Decart](https://about.decart.ai/publications/mirage) `Academic Papers and Resources` *2025-07-18*
 - [Flow Matching in 5 Minutes | wh](https://nrehiew.github.io/blog/flow_matching) `Academic Papers and Resources` *2025-07-18*
 - [Asymmetry of verification and verifier’s law — Jason Wei](https://www.jasonwei.net/blog/asymmetry-of-verification-and-verifiers-law) `Academic Papers and Resources` *2025-07-18*
-- [Improving RAG with ELO Scores](https://www.zeroentropy.dev/blog/improving-rag-with-elo-scores) `Academic Papers and Resources` *2025-07-18*
-- [truth, love, and temples made of brick - metanomicon](https://metanomicon.ink/citadel/metanomicon/metametanomicon/truth%2C+love%2C+and+temples+made+of+brick) `Tech` *2025-07-18*
-- [bunnie.org/](https://bunnie.org) `Tech` *2025-07-18*
 - [HackingTheXbox_Free.pdf](https://bunniefoo.com/nostarch/HackingTheXbox_Free.pdf) `Tech` *2025-07-18*
 - [Jason Wei](https://www.jasonwei.net) `Tech` *2025-07-18*
+- [truth, love, and temples made of brick - metanomicon](https://metanomicon.ink/citadel/metanomicon/metametanomicon/truth%2C+love%2C+and+temples+made+of+brick) `Tech` *2025-07-18*
+- [bunnie.org/](https://bunnie.org) `Tech` *2025-07-18*
 - [Welcome to the Wild World of Drug Reddit](https://www.piratewires.com/p/welcome-to-the-wild-world-of-drug-reddit?utm_campaign=%5BGENERAL%5D+Welcome+to+the+Wild+World+of+Drug+Reddit+%5BAds%5D&utm_content=Longform+Newsletter+Design&utm_medium=email_action&utm_source=customer.io) `Reads` *2025-07-18*
 - [Perfume reviews, by Gwern · Gwern.net](https://gwern.net/blog/2025/perfume) `Reads` *2025-07-18*
 - [AI research is a max-performance domain — Jason Wei](https://www.jasonwei.net/blog/ai-research-is-a-max-performance-domain) `Ideas` *2025-07-18*
@@ -2134,14 +2136,14 @@ Collection of places on the internet I enjoyed.
 - [Differential geometry of ML](https://research.fal.ai/blog/differential-geometry-of-ml) `Academic Papers and Resources` *2025-07-15*
 - [H-Nets - the Future | Goomba Lab](https://goombalab.github.io/blog/2025/hnet-future) `Academic Papers and Resources` *2025-07-15*
 - [ssrn_id3282845_code2497515.pdf](https://download.ssrn.com/18/11/12/ssrn_id3282845_code2497515.pdf?response-content-disposition=inline&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEC4aCXVzLWVhc3QtMSJHMEUCIQCkcmIDC%2FBX8Yls3Lg%2BsVMFraFvfwFBQBODGhMRLyyK7AIgfso6wzxQhqO8aGatI32%2BukgzvPhKVdMMme4rG%2FrupqUqvQUIRxAEGgwzMDg0NzUzMDEyNTciDPaocuLA9eIOTkt0gCqaBXc5lgSqYqFg7MkHUmpnGQYw4Z39dsnFnRngZwvwHJ5AnTDP2gz6suoHOACOIEQFWZhlPletE%2BIoCUwej%2BR4Op2AEkumZVWYJUT4hDAOkOpItN9iRrGhKjCXPbiGzBRDEiO65XvIQ72M8tO9FeOoNWHVeKETHyLqk3sjEW7kXUwJroQB2btuWG62CvNOZQQnj7tDz3sN49USFMnFHgSxvNPz1miae7kMJsKCheyYv9c2bz62vi8lT8lAUeAGlzyY1JWhIUTtdWOS%2FrtpMvILZB%2FPL6R1LC4cfRVhIlZDu6s4uYkuRe%2FphwEAOjJqpD9WnDtn%2FW1ULr4aseGSPm8kSR6ADnhcBVHRNHpsPqFxkucFJBk8F4lnEQIhmf36tueaPiVNK0IRUjEI3jg6rCFwdtZhbrbrsJryNAlAYg2TWAp2VUkYFJ8wnLa5vjyUQCWdg9iT9ha7oI4%2Fvu%2BzL%2FNOVXDqU2%2BD1lhIOK7FJUKe43Fic5FC3mVKI2iitn06kTnoZERww5GXBaCzIBusxpGRnBjngbbjF%2B%2B3s6N0%2By6obYwTtYL0MnyP%2B0VY26FPtEFuqG3GgNmWIcz41uGAF815yxBpLKuBIejDp1pKfKb1P%2FKWXlLXzHA3%2Fmk0suTPKg1P3TQd8UJRDVagsvTCAbF10PPN7BEqbArJqryLDkpeDxQbLS%2Fq4pPtBFnK16o8hBBR5sXiG196fBb8%2BXlbrDeGDN7JHgtU7YmJBUVfOZtL4fUtag78XysNl7%2FFpYXVbjkM1YxvBl%2BLd%2B6idHKH0OQUwgIoGcX4qxhjrNeqqVRJsOZU1jotn%2BGscTFU2exKgD%2BNRaYULPA7GR1t%2FSS2hj0NiNua%2F2rGdMUK6vL5TNJp%2F25u2GpcNWQ9YLycVjCZstnDBjqxAXtJHb9%2BuisIEEFdRrYDzM5YDmIpNybg9H%2B8bzaozHjTjBU2qAFPO4KNrCs1VVNfHKXT%2Fdl9Bj2nWaQc56SskEI7eYYuEpba0OOSl7qL8TAReUgQtH9j5%2BV%2F%2BFFOEai1WwTWSR%2BO8y6iH5b69LBbkKNLfSfqXBAXhZUthvTAZhv8pv1dh%2FGLqJv2Brkbbe%2BaseKBy76lpXmoW7uLfyxDJcGUV3HGSgYNwoc1mMOM9AsIAA%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250715T142446Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAUPUUPRWEYR5GEVHL%2F20250715%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=cb2a2372cef7acd0a1973f53d63aa7720a83f57fbfb2c146733e77674504efcb&abstractId=3282845) `Academic Papers and Resources` *2025-07-15*
-- [Is BGP safe yet? · Cloudflare](https://isbgpsafeyet.com) `Tech` *2025-07-15*
-- [The Saga of the Jane Street Trading Scandal - Capitalmind](https://www.capitalmind.in/insights/the-saga-of-the-jane-street-trading-scandal) `Tech` *2025-07-15*
-- [A minor point about precision · main](https://main-horse.github.io/posts/minor-points-on-precision) `Tech` *2025-07-15*
 - [H-Net - Inference · main](https://main-horse.github.io/posts/hnet-inf) `Tech` *2025-07-15*
+- [A minor point about precision · main](https://main-horse.github.io/posts/minor-points-on-precision) `Tech` *2025-07-15*
 - [Anonymized Repository - Anonymous GitHub](https://anonymous.4open.science/r/neural-os/README.md) `Tech` *2025-07-15*
 - [How I found a bypass in Google's big anti-adblock update](https://0x44.xyz/blog/web-request-blocking) `Tech` *2025-07-15*
-- [Riddles in the Sky – A blog dedicated to observing, mostly classified, satellites.](https://skyriddles.wordpress.com) `Reads` *2025-07-15*
+- [Is BGP safe yet? · Cloudflare](https://isbgpsafeyet.com) `Tech` *2025-07-15*
+- [The Saga of the Jane Street Trading Scandal - Capitalmind](https://www.capitalmind.in/insights/the-saga-of-the-jane-street-trading-scandal) `Tech` *2025-07-15*
 - [The Uncertain Origins of Aspirin - Asimov Press](https://substack.com/inbox/post/167201384) `Reads` *2025-07-15*
+- [Riddles in the Sky – A blog dedicated to observing, mostly classified, satellites.](https://skyriddles.wordpress.com) `Reads` *2025-07-15*
 - [Kimi K2: Open Agentic Intelligence](https://moonshotai.github.io/Kimi-K2) `Tech` *2025-07-14*
 - [Interviews with Moonshot AI's CEO, Yang Zhilin — LessWrong](https://www.lesswrong.com/posts/tXJjRjErYodnCsDQf/interviews-with-moonshot-ai-s-ceo-yang-zhilin) `Tech` *2025-07-14*
 - [There is No Meritocracy Without Lottocracy - by Paul Melman](https://assemblingamerica.substack.com/p/there-is-no-meritocracy-without-lottocracy) `Reads` *2025-07-14*
@@ -2154,8 +2156,8 @@ Collection of places on the internet I enjoyed.
 - [Microdosing Willpower - saraht0n1n](https://substack.com/inbox/post/167852405?utm_campaign=post&utm_medium=web&triedRedirect=true) `Ideas` *2025-07-10*
 - [Pt2: The Building Blocks of Status - by Aella - Knowingless](https://substack.com/inbox/post/167846661) `Ideas` *2025-07-10*
 - [Motion camouflage - Wikipedia](https://en.wikipedia.org/wiki/Motion_camouflage) `Wikis` *2025-07-08*
-- [LoRA-Edit: Controllable First-Frame-Guided Video Editing via Mask-Aware LoRA Fine-Tuning](https://cjeen.github.io/LoraEditPaper) `Academic Papers and Resources` *2025-07-08*
 - [Dark_Shipping.pdf](https://www.sas.upenn.edu/~jesusfv/Dark_Shipping.pdf) `Academic Papers and Resources` *2025-07-08*
+- [LoRA-Edit: Controllable First-Frame-Guided Video Editing via Mask-Aware LoRA Fine-Tuning](https://cjeen.github.io/LoraEditPaper) `Academic Papers and Resources` *2025-07-08*
 - [Xu Bing leads the way: The first satellite of the "Star Chain of Arts Project," "SCA-1," successfully launched into orbit_CAFA Global](http://global.cafa.edu.cn/infoDetail/1/324) `Arts` *2025-07-08*
 - [Superbabies: Putting The Pieces Together — LessWrong](https://www.lesswrong.com/posts/2uJsiQqHTjePTRqi4/superbabies-putting-the-pieces-together) `Reads` *2025-07-08*
 - [Eau de Vagina](https://www.cosimoresearch.com/posts/human-pheromones-part-1-vabbing) `Reads` *2025-07-08*
@@ -2164,13 +2166,13 @@ Collection of places on the internet I enjoyed.
 - [Red Queen's race - Wikipedia](https://en.wikipedia.org/wiki/Red_Queen%27s_race) `Wikis` *2025-07-06*
 - [Frank Zappa "Seal Call Fusion Music" w/ Vinnie Colaiuta & Tommy Mars @ Circus Krone 1978 - YouTube](https://www.youtube.com/watch?v=ZKpERTw8DsE) `Arts` *2025-07-06*
 - [Background Noises • Ambient Sounds • Relaxing Music | myNoise ®](https://mynoise.net) `Arts` *2025-07-06*
-- [Ludwig - Home](https://ludwigabap.com) `Tech` *2025-07-06*
 - [Bruce Sterling](http://bactra.org/Sterling) `Tech` *2025-07-06*
+- [Ludwig - Home](https://ludwigabap.com) `Tech` *2025-07-06*
 - [Orthogonality Thesis - LessWrong](https://www.lesswrong.com/w/orthogonality-thesis) `Reads` *2025-07-06*
 - [Are we the baddies? | the singularity is nearer](https://geohot.github.io//blog/jekyll/update/2025/07/05/are-we-the-baddies.html) `Reads` *2025-07-06*
 - [Howl | The Poetry Foundation](https://www.poetryfoundation.org/poems/49303/howl) `Reads` *2025-07-06*
-- [Ludwig - On getting started with Category Theory](https://ludwigabap.com/posts/On%20getting%20started%20with%20Category%20Theory) `Reads` *2025-07-06*
 - [Arc Virtual Cell Challenge: A Primer](https://fleetwood.dev/posts/virtual-cell-challenge) `Reads` *2025-07-06*
+- [Ludwig - On getting started with Category Theory](https://ludwigabap.com/posts/On%20getting%20started%20with%20Category%20Theory) `Reads` *2025-07-06*
 - [Learn to love the Moat of Low Status - by Cate Hall](https://usefulfictions.substack.com/p/learn-to-love-the-moat-of-low-status) `Ideas` *2025-07-06*
 - [Ludwig - Bookmarks](https://ludwigabap.com/bookmarks) `Museums - Indexers` *2025-07-06*
 - [Making Language Models Play Baba is You - fi-le.net](https://fi-le.net/baba) `Tech` *2025-07-05*
@@ -2178,21 +2180,21 @@ Collection of places on the internet I enjoyed.
 - [Las elecciones generales de 2030](https://blogs.elconfidencial.com/economia/la-mano-visible/2025-07-05/debate-elecciones-espana-2030-1hms_4165431/?utm_source=twitter&utm_medium=social&utm_campaign=BotoneraWeb) `Ideas` *2025-07-05*
 - [Black-body radiation - Wikipedia](https://en.wikipedia.org/wiki/Black-body_radiation) `Wikis` *2025-07-04*
 - [People's Mojahedin Organization of Iran - Wikipedia](https://en.wikipedia.org/wiki/People%27s_Mojahedin_Organization_of_Iran) `Wikis` *2025-07-04*
-- [Will Iran’s Regime Change? - by Tomas Pueyo](https://unchartedterritories.tomaspueyo.com/p/will-irans-regime-change?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-07-04*
 - [Do blue-blocking glasses improve sleep?](https://dynomight.net/blue-light) `Reads` *2025-07-04*
+- [Will Iran’s Regime Change? - by Tomas Pueyo](https://unchartedterritories.tomaspueyo.com/p/will-irans-regime-change?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-07-04*
 - [Human Cannibalism Alignment Chart, by Gwern, Gemini-2.5-pro, GPT-4-o3 · Gwern.net](https://gwern.net/blog/2025/human-cannibalism) `Ideas` *2025-07-04*
 - [1851 French coup d'état - Wikipedia](https://en.wikipedia.org/wiki/1851_French_coup_d%27%C3%A9tat) `Wikis` *2025-07-03*
-- [Double-edged swords in the US-China Cold War - by Kyle Chan](https://www.high-capacity.com/p/double-edged-swords) `Reads` *2025-07-03*
-- [The Politics of Contagion - by deepfates - The Ick](https://www.emilybynight.com/p/the-politics-of-contagion) `Reads` *2025-07-03*
-- [Survival without dignity — LessWrong](https://www.lesswrong.com/posts/BarHSeciXJqzRuLzw/survival-without-dignity) `Reads` *2025-07-03*
 - [Wagner, Two Years On](https://substack.com/inbox/post/163704694) `Reads` *2025-07-03*
+- [The Politics of Contagion - by deepfates - The Ick](https://www.emilybynight.com/p/the-politics-of-contagion) `Reads` *2025-07-03*
+- [Double-edged swords in the US-China Cold War - by Kyle Chan](https://www.high-capacity.com/p/double-edged-swords) `Reads` *2025-07-03*
+- [Survival without dignity — LessWrong](https://www.lesswrong.com/posts/BarHSeciXJqzRuLzw/survival-without-dignity) `Reads` *2025-07-03*
 - [Cracking into a Just Eat / Takeaway.com terminal with an NFC card](https://blog.mgdproductions.com/justeat-takeaway-terminal) `Tech` *2025-07-02*
 - [Racial Dating Preferences and Sexual Racism](https://vishalblog.substack.com/p/racial-dating-preferences-and-sexual) `Reads` *2025-07-02*
 - [Social status hacks from The Improv Wiki — LessWrong](https://www.lesswrong.com/posts/PMZHfLuQaeFDMQwMx/social-status-hacks-from-the-improv-wiki) `Ideas` *2025-07-02*
 - [nextjs-sass-starter](https://wireframes.internet.dev) `Museums - Indexers` *2025-07-02*
 - [There Are No New Ideas in AI… Only New Datasets](https://blog.jxmo.io/p/there-are-no-new-ideas-in-ai-only) `Tech` *2025-07-01*
-- [El_Pais_1_Junio_2012.pdf](https://www.sas.upenn.edu/~jesusfv/El_Pais_1_Junio_2012.pdf) `Reads` *2025-07-01*
 - [The Georgist Roots of American Libertarianism—Asterisk](https://asteriskmag.com/issues/10/the-georgist-roots-of-american-libertarianism?utm_source=Asterisk&utm_campaign=a9f2926655-EMAIL_CAMPAIGN_5_5_2025_8_53_COPY_01&utm_medium=email&utm_term=0_e0307a4ab2-a9f2926655-585690599) `Reads` *2025-07-01*
+- [El_Pais_1_Junio_2012.pdf](https://www.sas.upenn.edu/~jesusfv/El_Pais_1_Junio_2012.pdf) `Reads` *2025-07-01*
 - [Vilfredo Pareto - Wikipedia](https://en.wikipedia.org/wiki/Vilfredo_Pareto) `Wikis` *2025-06-30*
 - [Weights & Biases](https://wandb.ai/marin-community/marin/reports/Marin-32B-Work-In-Progress--VmlldzoxMzM1Mzk1NQ) `Academic Papers and Resources` *2025-06-30*
 - [China's Wafer Fab Equipment Industry Present & Future](https://techzephyr.substack.com/p/chinas-wafer-fab-equipment-industry?utm_campaign=post) `Tech` *2025-06-30*
@@ -2214,21 +2216,21 @@ Collection of places on the internet I enjoyed.
 - [Is the world’s big idea for greener air travel a flight of fancy?](https://www.climatechangenews.com/2025/06/18/is-the-worlds-big-idea-for-greener-air-travel-a-flight-of-fancy) `Reads` *2025-06-25*
 - [Thnickels - Thick Coins by Theodore Nichols](https://thick-coins.net) `Weird` *2025-06-25*
 - [Collection: Jeff Bezos Shareholder Letters - Quartr Insights](https://quartr.com/insights/business-philosophy/collection-jeff-bezos-shareholder-letters#2000-taking-the-long-view) `Reads` *2025-06-24*
-- [neilchen.co/](https://www.neilchen.co) `Tech` *2025-06-23*
 - [DefenderOfBasic (Defender)](https://github.com/DefenderOfBasic) `Tech` *2025-06-23*
+- [neilchen.co/](https://www.neilchen.co) `Tech` *2025-06-23*
 - [Hovercraft Invasion, Labubu, Tea - by Lily Ottinger](https://substack.com/inbox/post/163556575) `Reads` *2025-06-23*
-- [10x happiness increases are possible, and this is an underrated fact](https://sashachapin.substack.com/p/10x-happiness-increases-are-possible) `Ideas` *2025-06-23*
-- [How to build the perfect city](https://substack.com/inbox/post/166261949) `Ideas` *2025-06-23*
 - [Arguments are Soldiers - by Jeremiah Johnson](https://www.infinitescroll.us/p/arguments-are-soldiers) `Ideas` *2025-06-23*
 - [(5) I Can Only Think When I Run - by Jozef White - Inscripta](https://tabularasarecords.substack.com/p/i-can-only-think-when-i-run?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2025-06-23*
+- [10x happiness increases are possible, and this is an underrated fact](https://sashachapin.substack.com/p/10x-happiness-increases-are-possible) `Ideas` *2025-06-23*
+- [How to build the perfect city](https://substack.com/inbox/post/166261949) `Ideas` *2025-06-23*
 - [(5) The Effective Altruist View of Politics - by Ozy Brennan](https://substack.com/inbox/post/154865476) `Reads` *2025-06-22*
-- [AMD's Freshly-baked MI350: An Interview with the Chief Architect](https://chipsandcheese.com/p/amds-freshly-baked-mi350-an-interview) `Tech` *2025-06-21*
 - [Chinese industrial maximalism: Lu Feng](https://www.high-capacity.com/p/chinese-industrial-maximalism) `Tech` *2025-06-21*
+- [AMD's Freshly-baked MI350: An Interview with the Chief Architect](https://chipsandcheese.com/p/amds-freshly-baked-mi350-an-interview) `Tech` *2025-06-21*
 - [Scaling our Observability platform beyond 100 Petabytes by embracing wide events and replacing OTel](https://clickhouse.com/blog/scaling-observability-beyond-100pb-wide-events-replacing-otel) `Tech` *2025-06-21*
 - [Conoce acerca de nuestra Revista Galio, Chile](https://galio.cl/about) `Collectives and Magazines` *2025-06-21*
 - [Ali Khamenei's fatwa against nuclear weapons - Wikipedia](https://en.wikipedia.org/wiki/Ali_Khamenei%27s_fatwa_against_nuclear_weapons) `Wikis` *2025-06-20*
-- [Compiling LLMs into a MegaKernel: A Path to Low-Latency Inference | by Zhihao Jia | Jun, 2025 | Medium](https://zhihaojia.medium.com/compiling-llms-into-a-megakernel-a-path-to-low-latency-inference-cf7840913c17) `Academic Papers and Resources` *2025-06-20*
 - [c:\t\giqtm3.dvi - giqtm3.pdf](https://www.scottaaronson.com/papers/giqtm3.pdf) `Academic Papers and Resources` *2025-06-20*
+- [Compiling LLMs into a MegaKernel: A Path to Low-Latency Inference | by Zhihao Jia | Jun, 2025 | Medium](https://zhihaojia.medium.com/compiling-llms-into-a-megakernel-a-path-to-low-latency-inference-cf7840913c17) `Academic Papers and Resources` *2025-06-20*
 - [Virtual cells](https://udara.io/science/virtual-cells) `Tech` *2025-06-20*
 - [Shtetl-Optimized » Blog Archive » Guess I’m A Rationalist Now](https://scottaaronson.blog/?p=8908) `Reads` *2025-06-20*
 - [Why Did Israel Strike Iran Now? - by Tomas Pueyo](https://substack.com/inbox/post/166306890) `Reads` *2025-06-20*
@@ -2248,35 +2250,35 @@ Collection of places on the internet I enjoyed.
 - [A Primer For Conant And Ashby's Good-Regulator Theorem - a_primer_for_conant_and_ashby_s_good-regulator_theorem.pdf](http://cadia.ru.is/wiki/_media/public:t-720-atai:a_primer_for_conant_and_ashby_s_good-regulator_theorem.pdf) `Academic Papers and Resources` *2025-06-18*
 - [Center for Analysis & Design of Intelligent Agents - Reykjavik University](http://cadia.ru.is) `Academic Papers and Resources` *2025-06-18*
 - [The JPEG XL Image Coding System: History, Features, Coding Tools, Design Rationale, and Future - 2506.05987v2.pdf](https://arxiv.org/pdf/2506.05987) `Academic Papers and Resources` *2025-06-18*
+- [AMD’s CDNA 4 Architecture Announcement - by Chester Lam](https://chipsandcheese.com/p/amds-cdna-4-architecture-announcement) `Tech` *2025-06-18*
 - [trees are harlequins, words are harlequins — the void](https://nostalgebraist.tumblr.com/post/785766737747574784/the-void) `Tech` *2025-06-18*
 - [How JPEG Became the Internet’s Image Standard - IEEE Spectrum](https://spectrum.ieee.org/jpeg-image-format-history) `Tech` *2025-06-18*
 - [Breaking down the infinite workday](https://www.microsoft.com/en-us/worklab/work-trend-index/breaking-down-infinite-workday?utm_campaign=mb&utm_medium=newsletter&utm_source=morning_brew) `Tech` *2025-06-18*
-- [AMD’s CDNA 4 Architecture Announcement - by Chester Lam](https://chipsandcheese.com/p/amds-cdna-4-architecture-announcement) `Tech` *2025-06-18*
 - [Adjacent News API - Adjacent News API](https://docs.adj.news) `Tech` *2025-06-18*
 - [Tornyol - Precision Mosquito Control Without Chemicals](https://tornyol.com) `Tech` *2025-06-18*
 - [AMD and the AI Race: a User's Perspective - ZD’s Substack](https://zdtech.substack.com/p/amd-and-the-ai-race-a-users-perspective?utm_campaign=post&triedRedirect=true) `Tech` *2025-06-18*
 - [(5) Why Georgists use the 🔰 mark - by Lars Doucet](https://progressandpoverty.substack.com/p/why-georgists-use-the-mark?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-06-18*
-- [A Straightforward Explanation of the Good Regulator Theorem — LessWrong](https://www.lesswrong.com/posts/JQefBJDHG6Wgffw6T/a-straightforward-explanation-of-the-good-regulator-theorem) `Reads` *2025-06-18*
 - [Interview: Will Jarvis, CEO at ValueBase - by Jeff Fong](https://www.urbanproxima.com/p/interview-will-jarvis-ceo-at-valuebase) `Reads` *2025-06-18*
+- [A Straightforward Explanation of the Good Regulator Theorem — LessWrong](https://www.lesswrong.com/posts/JQefBJDHG6Wgffw6T/a-straightforward-explanation-of-the-good-regulator-theorem) `Reads` *2025-06-18*
 - [lesswrong.com/posts/Dx9LoqsEh3gHNJMDk/fixing-the-good-regulator-theorem](https://www.lesswrong.com/posts/Dx9LoqsEh3gHNJMDk/fixing-the-good-regulator-theorem) `Reads` *2025-06-18*
-- [Why it's bad to kill Grandma](https://dynomight.net/grandma) `Ideas` *2025-06-18*
 - [Importance Hacking - a major (yet rarely-discussed) problem in science](https://www.clearerthinking.org/post/importance-hacking-a-major-yet-rarely-discussed-problem-in-science) `Ideas` *2025-06-18*
+- [Why it's bad to kill Grandma](https://dynomight.net/grandma) `Ideas` *2025-06-18*
 - [Crocker's Rules](http://sl4.org/crocker.html) `Ideas` *2025-06-18*
-- [h3110w0r1d's Blog - Just for fun!](https://h3110w0r1d.com) `Tech` *2025-06-17*
 - [GloriousEggroll – GloriousEggroll's Blog](https://www.gloriouseggroll.tv/author/gloriouseggroll) `Tech` *2025-06-17*
+- [h3110w0r1d's Blog - Just for fun!](https://h3110w0r1d.com) `Tech` *2025-06-17*
 - [Beyond Token Limits: Why the Apple LRM Rebuttal Misses the Point :: Victor's Blog](https://victoramartinez.com/posts/why-claudes-comment-paper-is-a-poor-rebuttal) `Academic Papers and Resources` *2025-06-16*
-- [Daily Archives – RIPE 90](https://ripe90.ripe.net/archives/video/1582) `Tech` *2025-06-16*
 - [Jokes and Humour in the public Android API - ROllerozxa](https://voxelmanip.se/2025/06/14/jokes-and-humour-in-the-public-android-api) `Tech` *2025-06-16*
 - [How we built our multi-agent research system \ Anthropic](https://www.anthropic.com/engineering/built-multi-agent-research-system) `Tech` *2025-06-16*
+- [Daily Archives – RIPE 90](https://ripe90.ripe.net/archives/video/1582) `Tech` *2025-06-16*
 - [Marvell Managment is Bluffing Bank of America Securities](https://irrationalanalysis.substack.com/p/marvell-managment-is-bluffing-bank?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-06-16*
 - [Start your own Internet Resiliency Club – Bow Shock Systems Consulting](https://bowshock.nl/irc) `Reads` *2025-06-16*
 - [smoothbrains.net — How to talk about UFOs without alienating your friends](https://smoothbrains.net/posts/2025-06-14-how-to-talk-about-ufos-without-alienating-your-friends.html) `Ideas` *2025-06-16*
 - [(5) No eres lo que haces. Eres lo que el otro percibe que haces.](https://girlpope.substack.com/p/no-eres-lo-que-haces-eres-lo-que?utm_source=%2Finbox&utm_medium=reader2) `Ideas` *2025-06-16*
 - [Introducing the V-JEPA 2 world model and new benchmarks for physical reasoning](https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks) `Academic Papers and Resources` *2025-06-13*
-- [Inside a Dark Adtech Empire Fed by Fake CAPTCHAs – Krebs on Security](https://krebsonsecurity.com/2025/06/inside-a-dark-adtech-empire-fed-by-fake-captchas) `Tech` *2025-06-13*
 - [No Rivals: The Founders Fund Story - by Mario Gabriele](https://www.generalist.com/p/founders-fund-1) `Tech` *2025-06-13*
-- [(5) Nick Cammarata On Jhana - by Scott Alexander](https://www.astralcodexten.com/p/nick-cammarata-on-jhana) `Reads` *2025-06-13*
+- [Inside a Dark Adtech Empire Fed by Fake CAPTCHAs – Krebs on Security](https://krebsonsecurity.com/2025/06/inside-a-dark-adtech-empire-fed-by-fake-captchas) `Tech` *2025-06-13*
 - [Sentinel on X: "Making sense of Israel’s strikes on Iran" / X](https://x.com/sentinelteamhq/status/1933379330362523842) `Reads` *2025-06-13*
+- [(5) Nick Cammarata On Jhana - by Scott Alexander](https://www.astralcodexten.com/p/nick-cammarata-on-jhana) `Reads` *2025-06-13*
 - [Floods.pdf](https://dev-patel.com/content/Floods.pdf) `Academic Papers and Resources` *2025-06-12*
 - [From Tokens to Thoughts: How LLMs and Humans Trade Compression for Meaning](https://arxiv.org/html/2505.17117v2) `Academic Papers and Resources` *2025-06-12*
 - [How much EU is in DNS4EU? :: Techlog](https://techlog.jenslink.net/posts/dns4eu) `Tech` *2025-06-12*
@@ -2287,16 +2289,16 @@ Collection of places on the internet I enjoyed.
 - [Denuvo Analysis | Connor-Jay's Blog](https://connorjaydunn.github.io/blog/posts/denuvo-analysis) `Tech` *2025-06-10*
 - [P-Zombies Would Report Qualia - by Scott Alexander](https://substack.com/inbox/post/165172144) `Ideas` *2025-06-10*
 - [Scaling Reinforcement Learning: Environments, Reward Hacking, Agents, Scaling Data – SemiAnalysis](https://semianalysis.com/2025/06/08/scaling-reinforcement-learning-environments-reward-hacking-agents-scaling-data/?access_token=eyJhbGciOiJFUzI1NiIsImtpZCI6InNlbWlhbmFseXNpcy5wYXNzcG9ydC5vbmxpbmUiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOiJzZW1pYW5hbHlzaXMucGFzc3BvcnQub25saW5lIiwiYXpwIjoiS1NncVhBaGFmZmtwVjQzbmt0UU1INSIsImVudCI6eyJhdWQiOlsiNThZNVhua2U4U1ZnTkFRRm5GZUVIQiJdLCJ1cmkiOlsiaHR0cHM6Ly9zZW1pYW5hbHlzaXMuY29tLzIwMjUvMDYvMDgvc2NhbGluZy1yZWluZm9yY2VtZW50LWxlYXJuaW5nLWVudmlyb25tZW50cy1yZXdhcmQtaGFja2luZy1hZ2VudHMtc2NhbGluZy1kYXRhLyJdfSwiZXhwIjoxNzUyMDE4MTA3LCJpYXQiOjE3NDk0MjYxMDcsImlzcyI6Imh0dHBzOi8vc2VtaWFuYWx5c2lzLnBhc3Nwb3J0Lm9ubGluZS9vYXV0aCIsInNjb3BlIjoiZmVlZDpyZWFkIGFydGljbGU6cmVhZCBhc3NldDpyZWFkIGNhdGVnb3J5OnJlYWQgZW50aXRsZW1lbnRzIiwic3ViIjoiZDlkZDE4NjMtMThlOS00MzU0LWE3Y2UtMjNmZTE2NTU2NDBlIiwidXNlIjoiYWNjZXNzIn0.K6HNnjMG2vWHVRiIYA5-Y-DRSr6shFB2JEUlCXo1I8PzAHeNFgOmjPmiqXzOvutVWTOox8AoJa0_9bMvQvcuIQ) `Academic Papers and Resources` *2025-06-09*
-- [Why Go is a good fit for agents - Hatchet Documentation](https://docs.hatchet.run/blog/go-agents) `Tech` *2025-06-09*
 - [Bruteforcing the phone number of any Google user](https://brutecat.com/articles/leaking-google-phones) `Tech` *2025-06-09*
+- [Why Go is a good fit for agents - Hatchet Documentation](https://docs.hatchet.run/blog/go-agents) `Tech` *2025-06-09*
+- [2025-06-08 Omnimax](https://computer.rip/2025-06-08-Omnimax.html) `Reads` *2025-06-09*
 - [Finding Shawn Mendes – Unexpected Values](https://ericneyman.wordpress.com/2019/11/26/finding-shawn-mendes) `Reads` *2025-06-09*
 - [My 14-Hour Search for the End of TGI Friday's Endless Appetizers](https://www.gawkerarchives.com/my-14-hour-search-for-the-end-of-tgi-fridays-endless-ap-1606122925) `Reads` *2025-06-09*
-- [2025-06-08 Omnimax](https://computer.rip/2025-06-08-Omnimax.html) `Reads` *2025-06-09*
 - [Sine Machine, a new additive synth · Melatonin](https://melatonin.dev) `Tools and Interactive Websites` *2025-06-09*
 - [Lamia - Wikipedia](https://en.wikipedia.org/wiki/Lamia) `Wikis` *2025-06-08*
 - [Philosophical Investigations - Wikipedia](https://en.wikipedia.org/wiki/Philosophical_Investigations#Meaning_as_use) `Wikis` *2025-06-08*
-- [Xiaomi - by Angela Shen - ChinaTalk](https://substack.com/inbox/post/165276610) `Reads` *2025-06-08*
 - [Review of I Remember Lemuria!, by Gwern · Gwern.net](https://gwern.net/review/lemuria#fnref1) `Reads` *2025-06-08*
+- [Xiaomi - by Angela Shen - ChinaTalk](https://substack.com/inbox/post/165276610) `Reads` *2025-06-08*
 - [How the world's first electric grid was built](https://www.worksinprogress.news/p/how-the-worlds-first-electric-grid?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-06-08*
 - [A Visual Guide to Genome Editors - by Evan DeTurk](https://www.asimov.press/p/a-visual-guide-to-genome-editors?utm_source=%2Finbox&utm_medium=reader2&hide_intro_popup=true) `Reads` *2025-06-08*
 - [Graces Guide](https://www.gracesguide.co.uk/Main_Page) `Museums - Indexers` *2025-06-08*
@@ -2306,13 +2308,13 @@ Collection of places on the internet I enjoyed.
 - [Gap Map](https://www.gap-map.org/?sort=rank) `Academic Papers and Resources` *2025-06-07*
 - [The art of approximation in science and engineering - book-draft.pdf](https://web.mit.edu/6.055/book/book-draft.pdf) `Academic Papers and Resources` *2025-06-07*
 - [Landmark Numbers](https://www.mkodama.org/content/landmark-numbers) `Reads` *2025-06-07*
+- [Skittle Factory Dementia Monkey Titty Monetization](https://parakeet.substack.com/p/skittle-factory-dementia-monkey-titty) `Ideas` *2025-06-07*
 - [Micromorts](https://micromorts.rip) `Ideas` *2025-06-07*
 - [Speedrunning Is Not Such A Waste Of Talent · Gwern.net](https://gwern.net/speedrunning) `Ideas` *2025-06-07*
-- [Skittle Factory Dementia Monkey Titty Monetization](https://parakeet.substack.com/p/skittle-factory-dementia-monkey-titty) `Ideas` *2025-06-07*
 - [History of Philosophy - Summarized & Visualized](https://www.denizcemonduygu.com/philo/browse) `Tools and Interactive Websites` *2025-06-07*
 - [Hate radio prepared the Rwandan people for genocide by demonising the Tutsi](https://rwandanstories.org/genocide/hate_radio.html) `Weird` *2025-06-07*
-- [The Best Textbooks on Every Subject — LessWrong](https://www.lesswrong.com/posts/xg3hXCYQPJkwHyik2/the-best-textbooks-on-every-subject) `Museums - Indexers` *2025-06-07*
 - [List of Lists of Concepts | Conceptspace Wikia | Fandom](https://conceptspace.fandom.com/wiki/List_of_Lists_of_Concepts) `Museums - Indexers` *2025-06-07*
+- [The Best Textbooks on Every Subject — LessWrong](https://www.lesswrong.com/posts/xg3hXCYQPJkwHyik2/the-best-textbooks-on-every-subject) `Museums - Indexers` *2025-06-07*
 - [The Best Reference Works for Every Subject](https://parconley.com/reference-works) `Museums - Indexers` *2025-06-07*
 - [Johnston's Archive](https://www.johnstonsarchive.net) `Museums - Indexers` *2025-06-07*
 - [Winograd - Thinking machines](https://hci.stanford.edu/winograd/papers/thinking-machines.html) `Academic Papers and Resources` *2025-06-05*
@@ -2324,23 +2326,23 @@ Collection of places on the internet I enjoyed.
 - [about me – isaac sparks](https://www.isaacsparks.com/about_me) `Arts` *2025-06-03*
 - [Tony Cokes, Testament A: MF FKA K-P X KE RIP (KODE9 RESCORE), 2019/2025 on Vimeo](https://vimeo.com/1087960390?share=copy) `Arts` *2025-06-03*
 - [Yuxi on the Wired](https://yuxi-liu-wired.github.io) `Tech` *2025-06-03*
-- [Darkstar Coalition](https://darkstar.ee/#6) `Tech` *2025-06-03*
-- [The Physical Turing Test: Jim Fan on Nvidia's Roadmap for Embodied AI - YouTube](https://www.youtube.com/watch?v=_2NijXqBESI) `Tech` *2025-06-03*
 - [The Saga of Highleyman's Data. – arg min blog](https://archives.argmin.net/2021/10/20/highleyman) `Tech` *2025-06-03*
 - [The Security Mindset - Schneier on Security](https://www.schneier.com/blog/archives/2008/03/the_security_mi_1.html) `Tech` *2025-06-03*
+- [Darkstar Coalition](https://darkstar.ee/#6) `Tech` *2025-06-03*
+- [The Physical Turing Test: Jim Fan on Nvidia's Roadmap for Embodied AI - YouTube](https://www.youtube.com/watch?v=_2NijXqBESI) `Tech` *2025-06-03*
 - [Opinion | The Trump World Idea That’s Pushed Me Over the Edge - The New York Times](https://archive.ph/f2K51) `Reads` *2025-06-03*
 - [The Eternal Life and Art of Maxwell Ardeen](https://substack.com/inbox/post/164567680) `Reads` *2025-06-03*
 - [Cybernetic Artificial Intelligence – Yuxi on the Wired](https://yuxi-liu-wired.github.io/essays/posts/cybernetic-artificial-intelligence) `Reads` *2025-06-03*
+- [Hacking Pinball High Scores, by Gwern · Gwern.net](https://gwern.net/blog/2025/pinball-hacking) `Reads` *2025-06-03*
 - [Needing Dollars, Iran-Backed Militias Turn to Visa and Mastercard - WSJ](https://archive.ph/Kgslg) `Reads` *2025-06-03*
 - [How to Beat Roulette: One Gambler Figured It Out and Won Big](https://archive.ph/Xtlwn) `Reads` *2025-06-03*
-- [Hacking Pinball High Scores, by Gwern · Gwern.net](https://gwern.net/blog/2025/pinball-hacking) `Reads` *2025-06-03*
 - [That Survivorship Bias Plane – Yuxi on the Wired](https://yuxi-liu-wired.github.io/logs/posts/2025-survivorship-bias) `Ideas` *2025-06-03*
 - [worldoptimization-lifeadvice](https://caroline.milkyeggs.com/worldoptimization-lifeadvice) `Weird` *2025-06-03*
 - [Alameda & FTX Archive](https://caroline.milkyeggs.com) `Museums - Indexers` *2025-06-03*
 - [paradite/model-quirks: Quirks and interesting bits of various models](https://github.com/paradite/model-quirks) `Academic Papers and Resources` *2025-06-02*
-- [Reverse engineering Dell iDRAC to get rid of GPU throttling](https://l4rz.net/reverse-engineering-dell-idrac-to-get-rid-of-gpu-throttling) `Tech` *2025-06-02*
-- [Automotive GPU maxxxing | Léo's Blog](https://leikoe.github.io/posts/automotive-gpu-maxxxing) `Tech` *2025-06-02*
 - [MinishLab/semhash: Fast Semantic Text Deduplication & Filtering](https://github.com/MinishLab/semhash) `Tech` *2025-06-02*
+- [Automotive GPU maxxxing | Léo's Blog](https://leikoe.github.io/posts/automotive-gpu-maxxxing) `Tech` *2025-06-02*
+- [Reverse engineering Dell iDRAC to get rid of GPU throttling](https://l4rz.net/reverse-engineering-dell-idrac-to-get-rid-of-gpu-throttling) `Tech` *2025-06-02*
 - [The Universal Tech Tree—Asterisk](https://asteriskmag.com/issues/10/the-universal-tech-tree?utm_source=Asterisk&utm_campaign=fa8cdd29ee-EMAIL_CAMPAIGN_5_5_2025_8_53_COPY_01&utm_medium=email&utm_term=0_e0307a4ab2-fa8cdd29ee-585690599) `Reads` *2025-06-02*
 - [Historical Tech Tree](https://www.historicaltechtree.com) `Tools and Interactive Websites` *2025-06-02*
 - [Kowloon Walled City - Wikipedia](https://en.m.wikipedia.org/wiki/Kowloon_Walled_City) `Wikis` *2025-06-01*
@@ -2416,11 +2418,11 @@ Collection of places on the internet I enjoyed.
 - [INTELLECT-2 Release: The First Globally Trained 32B Parameter Model Reinforcement Learning Training Run](https://www.primeintellect.ai/blog/intellect-2-release) `Academic Papers and Resources` *2025-05-12*
 - [Milky Eggs](https://milkyeggs.com) `Tech` *2025-05-12*
 - [Opinion | Why Are Housing Costs So High? The Elevator Can Explain Why. - The New York Times](https://archive.ph/pEDpn) `Reads` *2025-05-12*
-- [mcp.garden](https://mcp.garden) `Tech` *2025-05-11*
 - [The Epochalypse Project | Epochalypse Project](https://epochalypse-project.org) `Tech` *2025-05-11*
+- [mcp.garden](https://mcp.garden) `Tech` *2025-05-11*
 - [India v. Pakistan: Who Would Win? - Anatoly Karlin's Blog](https://substack.com/inbox/post/163263016) `Reads` *2025-05-11*
-- [How Much Information is in DNA? - by dynomight](https://www.asimov.press/p/dna-information) `Reads` *2025-05-11*
 - [CRAZY FROG – “Axel F” – Popular](https://popular-number1s.com/2025/04/25/crazy-frog-axel-f) `Reads` *2025-05-11*
+- [How Much Information is in DNA? - by dynomight](https://www.asimov.press/p/dna-information) `Reads` *2025-05-11*
 - [Block Diffusion](https://m-arriola.com/bd3lms) `Academic Papers and Resources` *2025-05-10*
 - [GRPO Trainer](https://huggingface.co/docs/trl/main/en/grpo_trainer) `Academic Papers and Resources` *2025-05-10*
 - [Training a Rust 1.5B Coder LM with Reinforcement Learning (GRPO) | Oxen.ai](https://www.oxen.ai/blog/training-a-rust-1-5b-coder-lm-with-reinforcement-learning-grpo) `Tech` *2025-05-10*
@@ -2438,18 +2440,18 @@ Collection of places on the internet I enjoyed.
 - [How the US Built 5,000 Ships in WWII - by Brian Potter](https://substack.com/inbox/post/162982470) `Reads` *2025-05-07*
 - [So much blood](https://dynomight.net/blood) `Ideas` *2025-05-07*
 - [What is this? A private cultural benchmark suite.](https://rentry.co/llm-cultural-eval) `Academic Papers and Resources` *2025-05-06*
-- [The Unified Knowledge Graph: The Key To Making Text-to-SQL Work - Numbers Station](https://www.numbersstation.ai/text-to-sql-that-isnt) `Tech` *2025-05-06*
 - [The Curse of Knowing How, or; Fixing Everything | Blog](https://notashelf.dev/posts/curse-of-knowing#user-content-fnref-2) `Tech` *2025-05-06*
+- [The Unified Knowledge Graph: The Key To Making Text-to-SQL Work - Numbers Station](https://www.numbersstation.ai/text-to-sql-that-isnt) `Tech` *2025-05-06*
 - [Casting blame for the blackout in Spain, Portugal, and parts of France - Climate Etc.](https://judithcurry.com/2025/05/05/casting-blame-for-the-blackout-in-spain-portugal-and-parts-of-france) `Reads` *2025-05-06*
 - [BEASTIE: The MIDI Misfit Who’s Doing It for the Nerds — PILOT](https://www.pilotmagazine.uk/home/beastie-the-midi-misfit-whos-doing-it-for-the-nerds) `Collectives and Magazines` *2025-05-06*
 - [Dummy's Guide to Modern Samplers](https://rentry.co/samplers) `Academic Papers and Resources` *2025-05-05*
 - [The vocal effects of Daft Punk](https://bjango.com/articles/daftpunkvocaleffects) `Arts` *2025-05-05*
-- [Is Anthony Weiner Ready to Go Another Round? - The Atlantic](https://www.theatlantic.com/politics/archive/2025/05/anthony-weiner-comeback-city-council/682656) `Reads` *2025-05-05*
 - [Two Americas, one bank branch, and $50,000 cash](https://www.bitsaboutmoney.com/archive/two-americas-one-bank-branch) `Reads` *2025-05-05*
+- [Is Anthony Weiner Ready to Go Another Round? - The Atlantic](https://www.theatlantic.com/politics/archive/2025/05/anthony-weiner-comeback-city-council/682656) `Reads` *2025-05-05*
 - [What Can You Do Sometimes? - by Hirço - Nihilist Pizza](https://nihilistpizza.substack.com/p/what-can-you-do-sometimes?r=58ao86&utm_medium=ios&triedRedirect=true) `Weird` *2025-05-05*
 - [Anukari 3D Physics Synthesizer](https://anukari.com) `Arts` *2025-05-03*
-- [The Totalitarian Buddhist Who Beat Sim City](https://web.archive.org/web/20211117094441/https://www.vice.com/en/article/4w4kg3/the-totalitarian-buddhist-who-beat-sim-city) `Reads` *2025-05-03*
 - [How to live an intellectually rich life - by Utsav Mamoria](https://utsavmamoria.substack.com/p/how-to-live-an-intellectually-rich) `Reads` *2025-05-03*
+- [The Totalitarian Buddhist Who Beat Sim City](https://web.archive.org/web/20211117094441/https://www.vice.com/en/article/4w4kg3/the-totalitarian-buddhist-who-beat-sim-city) `Reads` *2025-05-03*
 - [Accountability Sinks — LessWrong](https://www.lesswrong.com/posts/nYJaDnGNQGiaCBSB5/accountability-sinks) `Ideas` *2025-05-03*
 - [license-memes/licenses/dickbird-public-license at master · ioistired/license-memes](https://github.com/ioistired/license-memes/blob/master/licenses/dickbird-public-license) `Weird` *2025-05-03*
 - [When ChatGPT Broke an Entire Field: An Oral History | Quanta Magazine](https://www.quantamagazine.org/when-chatgpt-broke-an-entire-field-an-oral-history-20250430) `Reads` *2025-05-02*
@@ -2457,8 +2459,8 @@ Collection of places on the internet I enjoyed.
 - [Eau de Vagina & Eau de Homme - Seeds of Science](https://substack.com/inbox/post/162540185) `Academic Papers and Resources` *2025-05-01*
 - [Stockhausen: Sounds in Space](https://stockhausenspace.blogspot.com) `Arts` *2025-05-01*
 - [The Unsustainability of Moore’s Law - by Charles Rosenbauer](https://bzolang.blog/p/the-unsustainability-of-moores-law) `Reads` *2025-05-01*
-- [How Technology Shapes Content and Business Models (Or Audio’s Opportunity) — MatthewBall.co](https://www.matthewball.co/all/audiotech) `Reads` *2025-05-01*
 - [[untitled] - Not Boring by Packy McCormick](https://www.notboring.co/p/untitled) `Reads` *2025-05-01*
+- [How Technology Shapes Content and Business Models (Or Audio’s Opportunity) — MatthewBall.co](https://www.matthewball.co/all/audiotech) `Reads` *2025-05-01*
 - [Trading stuff for money](https://dynomight.net/money) `Ideas` *2025-05-01*
 - [Gap Map](https://www.gap-map.org/?sort=rank&fields=geophysics-and-climate) `Museums - Indexers` *2025-05-01*
 - [Elon Musk Just Doesn’t Understand the Sci-Fi Visions of Iain M. Banks ‹ Literary Hub](https://lithub.com/elon-musk-just-doesnt-understand-the-sci-fi-visions-of-iain-m-banks) `Reads` *2025-04-30*
@@ -2491,10 +2493,10 @@ Collection of places on the internet I enjoyed.
 - [The Demise of the Flynn Effect - Cremieux Recueil](https://www.cremieux.xyz/p/the-demise-of-the-flynn-effect?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-04-15*
 - [vitalik.eth.limo/general/2025/04/14/privacy.html](https://vitalik.eth.limo/general/2025/04/14/privacy.html) `Reads` *2025-04-15*
 - [Pirate Wires | Technology, Politics, Culture](https://www.piratewires.com) `Collectives and Magazines` *2025-04-15*
+- [MAKING SOFTWARE](https://www.makingsoftware.com) `Reads` *2025-04-13*
 - [The Intelligence Consolidation](https://tmychow.substack.com/p/the-intelligence-consolidation) `Reads` *2025-04-13*
 - [A Background-Proof Guide on Co-Packaged Optics](https://irrationalanalysis.substack.com/p/a-background-proof-guide-on-co-packaged?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-04-13*
 - [Tariff Armageddon? | GPU Loopholes, Mexico Supply Chain Shift, Wafer Fab Equipment Vulnerabilities, Optical Module Pricing Surge, Datacenter Equipment – SemiAnalysis](https://semianalysis.com/2025/04/10/tariff-armageddon-gpu-loopholes) `Reads` *2025-04-13*
-- [MAKING SOFTWARE](https://www.makingsoftware.com) `Reads` *2025-04-13*
 - [How to start a conversation](https://talk.bradwoods.io/blog/how-to-start-a-conversation) `Ideas` *2025-04-13*
 - [VERT.sh](https://vert.sh) `Tools and Interactive Websites` *2025-04-13*
 - [Scribe](https://scribe.rip) `Tools and Interactive Websites` *2025-04-13*
@@ -2502,8 +2504,8 @@ Collection of places on the internet I enjoyed.
 - [Arrow's impossibility theorem - Wikipedia](https://en.wikipedia.org/wiki/Arrow%27s_impossibility_theorem) `Wikis` *2025-04-08*
 - [Paging Inspector Sands: The Costs of Public Information - 2014-kapoor.pdf](https://gwern.net/doc/technology/2014-kapoor.pdf) `Academic Papers and Resources` *2025-04-08*
 - [t11s](https://xn--2-kmb.com) `Tech` *2025-04-08*
-- [Running Traffic Lights as Complex Disasters · Gwern.net](https://gwern.net/traffic-lights) `Ideas` *2025-04-08*
 - [Everything that turned out well in my life followed the same design process](https://www.henrikkarlsson.xyz/p/unfolding) `Ideas` *2025-04-08*
+- [Running Traffic Lights as Complex Disasters · Gwern.net](https://gwern.net/traffic-lights) `Ideas` *2025-04-08*
 - [Dub Siren Synth - 555 Timers : 14 Steps (with Pictures) - Instructables](https://www.instructables.com/Dub-Siren-555-Timer/#) `Arts` *2025-04-07*
 - [The Colors Of Her Coat - by Scott Alexander](https://www.astralcodexten.com/p/the-colors-of-her-coat) `Reads` *2025-04-06*
 - [The Ugly Fight Over Ayn Rand’s Estate - The Atlantic](https://www.theatlantic.com/ideas/archive/2025/03/ayn-rand-peikoff-inheritance-battle/682219) `Reads` *2025-04-05*
@@ -2514,8 +2516,8 @@ Collection of places on the internet I enjoyed.
 - [The Egg](https://www.galactanet.com/oneoff/theegg.html) `Reads` *2025-04-03*
 - [Why I don't discuss politics with friends](https://shwin.co/blog/why-i-dont-discuss-politics-with-friends) `Ideas` *2025-04-03*
 - [The Two Kinds of Moderate](https://www.paulgraham.com/mod.html) `Ideas` *2025-04-03*
-- [Watch Global & Local Live TV Online for Free - tv.garden](https://tv.garden/mr) `Tools and Interactive Websites` *2025-04-03*
 - [AI 2027](https://ai-2027.com) `Tools and Interactive Websites` *2025-04-03*
+- [Watch Global & Local Live TV Online for Free - tv.garden](https://tv.garden/mr) `Tools and Interactive Websites` *2025-04-03*
 - [monkeys.zip](https://monkeys.zip) `Tools and Interactive Websites` *2025-04-03*
 - [DIY synths database](https://diy-synths.snnkv.com) `Museums - Indexers` *2025-04-03*
 - [The Bluetooth Test and other keyholes to the soul](https://substack.com/inbox/post/160255370) `Ideas` *2025-04-02*
@@ -2537,9 +2539,9 @@ Collection of places on the internet I enjoyed.
 - [Transformer Circuits Thread](https://transformer-circuits.pub) `Academic Papers and Resources` *2025-03-30*
 - [調虎離山 :: DIFFRACTIONS :: 0xAA55 ::](https://diffractionscollective.com) `Collectives and Magazines` *2025-03-30*
 - [The Jailbreak Cookbook - General Analysis](https://generalanalysis.com/blog/jailbreak_cookbook) `Academic Papers and Resources` *2025-03-28*
-- [Continuations](https://continuations.com) `Tech` *2025-03-28*
-- [Usually Visual](https://www.gracekasten.xyz/archive) `Tech` *2025-03-28*
 - [John Salvatier](http://johnsalvatier.org/blog) `Tech` *2025-03-28*
+- [Usually Visual](https://www.gracekasten.xyz/archive) `Tech` *2025-03-28*
+- [Continuations](https://continuations.com) `Tech` *2025-03-28*
 - [argmin gravitas](https://www.gleech.org) `Tech` *2025-03-28*
 - [Andalusia 2025 - Anatoly Karlin's Blog](https://karlin.blog/p/andalusia-2025) `Reads` *2025-03-28*
 - [Liking What You See: A Documentary -- Stories of Your Life and Others by Ted Chiang -- Free eBooks online Reading](https://web.archive.org/web/20121102213307/http://www.ibooksonline.com/88/Text/liking.html) `Reads` *2025-03-28*
@@ -2567,15 +2569,15 @@ Collection of places on the internet I enjoyed.
 - [kipply's blog](https://kipp.ly) `Tech` *2025-03-16*
 - [‘They’re Really Close To My Body’: A Hagiography of Nine Inch Nails and their resident mystic Robin Finck - The White Review](https://www.thewhitereview.org/feature/theyre-really-close-to-my-body) `Reads` *2025-03-15*
 - [Eggnog](https://www.eggnog.ai/entertimeportal) `Tools and Interactive Websites` *2025-03-14*
-- [Notes of many things 5 - Philosophy bear](https://philosophybear.substack.com/p/notes-of-many-things-5) `Reads` *2025-03-13*
-- [(1) for future reference - by visakan veerasamy](https://substack.com/inbox/post/158927939) `Reads` *2025-03-13*
-- [(1) Unitree CEO on China's Robot Revolution](https://www.chinatalk.media/p/unitree-ceo-on-chinas-robot-revolution?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-03-13*
-- [Robotaxis Are Here - by Tomas Pueyo - Uncharted Territories](https://unchartedterritories.tomaspueyo.com/p/robotaxis-are-here) `Reads` *2025-03-13*
-- [(1) OpenAI Nonprofit Buyout: Much More Than You Wanted To Know](https://substack.com/inbox/post/158405653) `Reads` *2025-03-13*
-- [What Convinced Me: Stories from my path out of Mormonism](https://www.tracingwoodgrains.com/p/what-convinced-me-stories-from-my) `Reads` *2025-03-13*
-- [Response to Scott Alexander on Imprisonment](https://thezvi.substack.com/p/response-to-scott-alexander-on-imprisonment) `Reads` *2025-03-13*
-- [Trojan Sky — LessWrong](https://www.lesswrong.com/posts/fheyeawsjifx4MafG/trojan-sky) `Reads` *2025-03-13*
 - [But good sir, what is electricity? - lcamtuf’s thing](https://lcamtuf.substack.com/p/but-good-sir-what-is-electricity) `Reads` *2025-03-13*
+- [Trojan Sky — LessWrong](https://www.lesswrong.com/posts/fheyeawsjifx4MafG/trojan-sky) `Reads` *2025-03-13*
+- [(1) Unitree CEO on China's Robot Revolution](https://www.chinatalk.media/p/unitree-ceo-on-chinas-robot-revolution?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-03-13*
+- [(1) OpenAI Nonprofit Buyout: Much More Than You Wanted To Know](https://substack.com/inbox/post/158405653) `Reads` *2025-03-13*
+- [(1) for future reference - by visakan veerasamy](https://substack.com/inbox/post/158927939) `Reads` *2025-03-13*
+- [Response to Scott Alexander on Imprisonment](https://thezvi.substack.com/p/response-to-scott-alexander-on-imprisonment) `Reads` *2025-03-13*
+- [What Convinced Me: Stories from my path out of Mormonism](https://www.tracingwoodgrains.com/p/what-convinced-me-stories-from-my) `Reads` *2025-03-13*
+- [Notes of many things 5 - Philosophy bear](https://philosophybear.substack.com/p/notes-of-many-things-5) `Reads` *2025-03-13*
+- [Robotaxis Are Here - by Tomas Pueyo - Uncharted Territories](https://unchartedterritories.tomaspueyo.com/p/robotaxis-are-here) `Reads` *2025-03-13*
 - [Music in Human Evolution - Seeds of Science](https://substack.com/inbox/post/158919638) `Ideas` *2025-03-13*
 - [Computer Optimization: Your Computer Is Faster Than You Think · Gwern.net](https://gwern.net/note/faster) `Museums - Indexers` *2025-03-13*
 - [Lumon Industries WoeMeter | make3](https://make3.co/work/woemeter) `Arts` *2025-03-12*
@@ -2590,10 +2592,10 @@ Collection of places on the internet I enjoyed.
 - [Rock paper scissors - Wikipedia](https://en.wikipedia.org/wiki/Rock_paper_scissors#Additional_weapons) `Wikis` *2025-03-09*
 - [851 854..856 - salganik_dodds_watts06_full.pdf](https://www.princeton.edu/~mjs3/salganik_dodds_watts06_full.pdf?utm_source=lindynewsletter.beehiiv.com&utm_medium=newsletter&utm_campaign=mimetic-mindfulness&_bhlid=ffd672752b7d54e911085326a6cf352f2be91fc9) `Academic Papers and Resources` *2025-03-09*
 - [Domenico Stefani - Research and coding](https://domenicostefani.com/index.html) `Tech` *2025-03-09*
-- [Roald Dahl on the death of his daughter](https://www.telegraph.co.uk/books/authors/roald-dahls-darkest-hour) `Reads` *2025-03-09*
-- [The Value of Nothing: Capital versus Growth - American Affairs Journal](https://americanaffairsjournal.org/2021/08/the-value-of-nothing-capital-versus-growth) `Reads` *2025-03-09*
 - [Discworld Rules - by Venkatesh Rao - Contraptions](https://contraptions.venkateshrao.com/p/discworld-rules) `Reads` *2025-03-09*
 - [7) Spies of the Mind — Sirlin.Net — Game Design](https://www.sirlin.net/ptw-book/7-spies-of-the-mind) `Reads` *2025-03-09*
+- [Roald Dahl on the death of his daughter](https://www.telegraph.co.uk/books/authors/roald-dahls-darkest-hour) `Reads` *2025-03-09*
+- [The Value of Nothing: Capital versus Growth - American Affairs Journal](https://americanaffairsjournal.org/2021/08/the-value-of-nothing-capital-versus-growth) `Reads` *2025-03-09*
 - [Rock-Paper-Scissors Optimality · Gwern.net](https://gwern.net/rock-paper-scissors) `Ideas` *2025-03-09*
 - [Differentiable Logic CA: from Game of Life to Pattern Generation](https://google-research.github.io/self-organising-systems/difflogic-ca) `Academic Papers and Resources` *2025-03-08*
 - [DeepSeek's open-source week and why it's a big deal | PySpur - AI Agent Builder](https://www.pyspur.dev/blog/deepseek_open_source_week) `Academic Papers and Resources` *2025-03-08*
@@ -2616,12 +2618,12 @@ Collection of places on the internet I enjoyed.
 - [Sort By Controversial | Slate Star Codex](https://slatestarcodex.com/2018/10/30/sort-by-controversial) `Reads` *2025-03-02*
 - [IM — All Posts](https://im1776.com/all-posts) `Collectives and Magazines` *2025-02-28*
 - [Los hoppeanos no saben de lógica - by Alekandor](https://alekandor.substack.com/p/los-hoppeanos-no-saben-de-logica?r=bdhc9&utm_medium=ios&triedRedirect=true) `Ideas` *2025-02-26*
-- [agherzan/yubikey-full-disk-encryption: Use YubiKey to unlock a LUKS partition](https://github.com/agherzan/yubikey-full-disk-encryption) `Tools and Interactive Websites` *2025-02-26*
 - [Magic ToDo - GoblinTools](https://goblin.tools) `Tools and Interactive Websites` *2025-02-26*
 - [tsutaja's lil mail server](https://uq.ci) `Tools and Interactive Websites` *2025-02-26*
+- [agherzan/yubikey-full-disk-encryption: Use YubiKey to unlock a LUKS partition](https://github.com/agherzan/yubikey-full-disk-encryption) `Tools and Interactive Websites` *2025-02-26*
 - [Shufflecake](https://shufflecake.net) `Tools and Interactive Websites` *2025-02-26*
-- [Complexification | Gallery of Computation](http://www.complexification.net/gallery) `Museums - Indexers` *2025-02-26*
 - [home | Database of Digital Art](http://dada.compart-bremen.de) `Museums - Indexers` *2025-02-26*
+- [Complexification | Gallery of Computation](http://www.complexification.net/gallery) `Museums - Indexers` *2025-02-26*
 - [The Slop Must Flow - by Harry Law - Learning From Examples](https://www.learningfromexamples.com/p/the-slop-must-flow?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2025-02-25*
 - [(2) How Keinemusik Perfected Lifestyle Music - by Jozef White](https://tabularasarecords.substack.com/p/how-keinemusik-perfected-lifestyle?triedRedirect=true) `Reads` *2025-02-25*
 - ["The closer to the train station, the worse the kebab" - A "Study" - James Pae](https://www.jmspae.se/write-ups/kebabs-train-stations) `Ideas` *2025-02-25*
@@ -2635,9 +2637,9 @@ Collection of places on the internet I enjoyed.
 - [Saurabh's Blog 🐳](https://saurabhalone.com/blogs/llama3/web) `Tech` *2025-02-19*
 - [Blog - Being a High-Leverage Generalist - char.blog](https://char.blog/generalist) `Tech` *2025-02-19*
 - [asimov.press/p/gene-circuit](https://www.asimov.press/p/gene-circuit) `Reads` *2025-02-19*
+- [FunkyMathPhysics.pdf](https://elmichelsen.physics.ucsd.edu/FunkyMathPhysics.pdf) `Academic Papers and Resources` *2025-02-18*
 - [Memetics Compendium 5 February 09.pdf](https://www.robotictechnologyinc.com/images/upload/file/Memetics%20Compendium%205%20February%2009.pdf) `Academic Papers and Resources` *2025-02-18*
 - [Boy Scout Handbook 1911](https://www.gutenberg.org/files/29558/29558-h/29558-h.htm) `Academic Papers and Resources` *2025-02-18*
-- [FunkyMathPhysics.pdf](https://elmichelsen.physics.ucsd.edu/FunkyMathPhysics.pdf) `Academic Papers and Resources` *2025-02-18*
 - [bridges2016-359.pdf](https://archive.bridgesmathart.org/2016/bridges2016-359.pdf) `Academic Papers and Resources` *2025-02-18*
 - [Homemade polarimetric synthetic aperture radar drone - Henrik's Blog](https://hforsten.com/homemade-polarimetric-synthetic-aperture-radar-drone.html) `Tech` *2025-02-18*
 - [how to think about the meaning of life - by Rebecca Lowe](https://theendsdontjustifythemeans.substack.com/p/how-to-think-about-the-meaning-of?utm_source=post-email-title&publication_id=3063360&post_id=157209939&utm_campaign=email-post-title&isFreemail=true&r=3o9&triedRedirect=true&utm_medium=email) `Reads` *2025-02-18*
@@ -2677,22 +2679,22 @@ Collection of places on the internet I enjoyed.
 - [Jay Springett | Writer, Podcaster, Strategist - thejaymo](https://thejaymo.net) `Tech` *2025-02-06*
 - [Ideas aren’t getting harder to find and anyone who tells you otherwise is a coward and I will fight them](https://www.experimental-history.com/p/ideas-arent-getting-harder-to-find) `Reads` *2025-02-06*
 - [The Full Story of the FAA's Hiring Scandal](https://www.tracingwoodgrains.com/p/the-full-story-of-the-faas-hiring) `Reads` *2025-02-06*
-- [Pop Culture Has Become an Oligopoly - by Adam Mastroianni](https://www.experimental-history.com/p/pop-culture-has-become-an-oligopoly) `Ideas` *2025-02-06*
-- [REPOST: Science is a strong-link problem](https://www.experimental-history.com/p/repost-science-is-a-strong-link-problem) `Ideas` *2025-02-06*
 - [World Running by @thejaymo - Google Docs](https://docs.google.com/document/d/1XRm39aH8APXVqjzKYptz7-NQ-3AAXNVrgcjm9oBMOec/edit?tab=t.0#heading=h.smzza76rbxii) `Ideas` *2025-02-06*
+- [REPOST: Science is a strong-link problem](https://www.experimental-history.com/p/repost-science-is-a-strong-link-problem) `Ideas` *2025-02-06*
+- [Pop Culture Has Become an Oligopoly - by Adam Mastroianni](https://www.experimental-history.com/p/pop-culture-has-become-an-oligopoly) `Ideas` *2025-02-06*
 - [Remilia Corporation](https://www.remilia.org) `Weird` *2025-02-06*
 - [SOLARPUNKS](https://solarpunks.net) `Museums - Indexers` *2025-02-06*
 - [Remilia House](https://house.remilia.org) `Collectives and Magazines` *2025-02-06*
 - [The Liminist](https://www.alexsingh.com) `Tech` *2025-02-04*
 - [The Case for Insect Consciousness—Asterisk](https://asteriskmag.com/issues/09/the-case-for-insect-consciousness?utm_source=Asterisk&utm_campaign=a567107855-EMAIL_CAMPAIGN_Bob&utm_medium=email&utm_term=0_e0307a4ab2-a567107855-585690599#dont-move-the-goalposts) `Reads` *2025-02-04*
 - [Shanzhai Lyric](https://shanzhailyric.info) `Weird` *2025-02-04*
-- [Moonjump](https://moonjump.app) `Museums - Indexers` *2025-02-04*
-- [Thirsty for Knowledge | Are.na](https://www.are.na/fletcher-bach/thirsty-for-knowledge) `Museums - Indexers` *2025-02-04*
-- [internet surfing clubs | Are.na](https://www.are.na/tyler-deitz/internet-surfing-clubs) `Museums - Indexers` *2025-02-04*
-- [esoteric.codes](https://esoteric.codes) `Museums - Indexers` *2025-02-04*
-- [Site, Cite, Sight | Are.na](https://www.are.na/garry-ing/site-cite-sight) `Museums - Indexers` *2025-02-04*
 - [we should talk about this website | Are.na](https://www.are.na/ian-mcdonald/we-should-talk-about-this-website) `Museums - Indexers` *2025-02-04*
 - [www. | Are.na](https://www.are.na/3000000000-am/www-62v_kltr0d8) `Museums - Indexers` *2025-02-04*
+- [esoteric.codes](https://esoteric.codes) `Museums - Indexers` *2025-02-04*
+- [Moonjump](https://moonjump.app) `Museums - Indexers` *2025-02-04*
+- [Thirsty for Knowledge | Are.na](https://www.are.na/fletcher-bach/thirsty-for-knowledge) `Museums - Indexers` *2025-02-04*
+- [Site, Cite, Sight | Are.na](https://www.are.na/garry-ing/site-cite-sight) `Museums - Indexers` *2025-02-04*
+- [internet surfing clubs | Are.na](https://www.are.na/tyler-deitz/internet-surfing-clubs) `Museums - Indexers` *2025-02-04*
 - [Language-Driven Play: Large Language Models as Game-Playing Agents in Slay the Spire](https://dl.acm.org/doi/fullHtml/10.1145/3649921.3650013) `Academic Papers and Resources` *2025-02-03*
 - [Everyone knows your location](https://timsh.org/tracking-myself-down-through-in-app-ads) `Reads` *2025-02-03*
 - [What fully automated firms will look like](https://www.dwarkeshpatel.com/p/ai-firm) `Ideas` *2025-01-31*
@@ -2709,16 +2711,16 @@ Collection of places on the internet I enjoyed.
 - [The Recommender’s Paradox – Hapgood](https://hapgood.us/2016/01/12/the-recommenders-paradox) `Ideas` *2025-01-28*
 - [AI Timeline - The Road to AGI](http://ai-timeline.org) `Museums - Indexers` *2025-01-28*
 - [Binaural Externalization | Chris Landschoot](https://www.chrislandschoot.com/binaural-externalization) `Tech` *2025-01-27*
-- [Medium](https://medium.com/incerto/iq-is-largely-a-pseudoscientific-swindle-f131c101ba39) `Reads` *2025-01-27*
 - [Why North England is poor.](https://tomforth.co.uk/whynorthenglandispoor) `Reads` *2025-01-27*
+- [Medium](https://medium.com/incerto/iq-is-largely-a-pseudoscientific-swindle-f131c101ba39) `Reads` *2025-01-27*
 - [Sewer Murders - Wikipedia](https://en.wikipedia.org/wiki/Sewer_Murders) `Wikis` *2025-01-26*
-- [Alan Rodriguez: Designer / Developer](https://alanrodriguez.me/play) `Tech` *2025-01-26*
-- [Taking a Look at Compression Algorithms | Moncef Abboud](https://cefboud.github.io/posts/compression) `Tech` *2025-01-26*
 - [The Gilbert–Johnson–Keerthi algorithm explained - by henry](https://outsidetext.substack.com/p/gjk) `Tech` *2025-01-26*
-- [Should this be a map or 500 maps? - by Elan Ullendorff](https://escapethealgorithm.substack.com/p/should-this-be-a-map-or-500-maps) `Reads` *2025-01-26*
-- [The Nine Billion Names of God - The Nine Billion Names of God.pdf](https://faculty.winthrop.edu/kosterj/writ510/readings/The%20Nine%20Billion%20Names%20of%20God.pdf) `Reads` *2025-01-26*
+- [Taking a Look at Compression Algorithms | Moncef Abboud](https://cefboud.github.io/posts/compression) `Tech` *2025-01-26*
+- [Alan Rodriguez: Designer / Developer](https://alanrodriguez.me/play) `Tech` *2025-01-26*
 - [Erfurt Latrine Disaster | Patreon](https://www.patreon.com/posts/erfurt-latrine-40599654) `Reads` *2025-01-26*
 - [Universal Love, Said The Cactus Person | Slate Star Codex](https://slatestarcodex.com/2015/04/21/universal-love-said-the-cactus-person) `Reads` *2025-01-26*
+- [Should this be a map or 500 maps? - by Elan Ullendorff](https://escapethealgorithm.substack.com/p/should-this-be-a-map-or-500-maps) `Reads` *2025-01-26*
+- [The Nine Billion Names of God - The Nine Billion Names of God.pdf](https://faculty.winthrop.edu/kosterj/writ510/readings/The%20Nine%20Billion%20Names%20of%20God.pdf) `Reads` *2025-01-26*
 - [Automating Visual Privacy Protection Using a Smart LED – Communications of the ACM](https://cacm.acm.org/research/automating-visual-privacy-protection-using-a-smart-led) `Ideas` *2025-01-26*
 - [Wikenigma - an Encyclopedia of Unknowns](https://wikenigma.org.uk/start) `Museums - Indexers` *2025-01-26*
 - [We Make Internet](https://wemakeinter.net/links) `Museums - Indexers` *2025-01-26*
@@ -2732,8 +2734,8 @@ Collection of places on the internet I enjoyed.
 - [Kernel Magazine](https://www.kernelmag.io) `Collectives and Magazines` *2025-01-25*
 - [67dbf2a3-d9fd-4c0d-8ef5-fb4f03284e6e](blob:https://web.whatsapp.com/67dbf2a3-d9fd-4c0d-8ef5-fb4f03284e6e) `Academic Papers and Resources` *2025-01-22*
 - [alana goyal | messages](https://www.alanagoyal.com/messages?id=7cd80e33-87c2-42d5-a5d8-8fb18bd9c218) `Tools and Interactive Websites` *2025-01-22*
-- [~ajxs/Introduction to Reverse-Engineering Vintage Synth Firmware](https://ajxs.me/blog/Introduction_to_Reverse-Engineering_Vintage_Synth_Firmware.html) `Tech` *2025-01-21*
 - [~ajxs/About Me](https://ajxs.me/about.html) `Tech` *2025-01-21*
+- [~ajxs/Introduction to Reverse-Engineering Vintage Synth Firmware](https://ajxs.me/blog/Introduction_to_Reverse-Engineering_Vintage_Synth_Firmware.html) `Tech` *2025-01-21*
 - [xkcd: A Bunch of Rocks](https://xkcd.com/505) `Ideas` *2025-01-21*
 - [Temple Of KAVARI Scriptures.docx - Google Drive](https://docs.google.com/file/d/1C3laBXgd6hirRWH1HdApRc6KwN9cU4hN/edit?filetype=msword) `Weird` *2025-01-21*
 - [The curious case of Henry Symeonis (or Simeonis). - Rose & Crown Public House](https://roseandcrownoxford.com/latest-news/17267) `Reads` *2025-01-20*
@@ -2760,8 +2762,8 @@ Collection of places on the internet I enjoyed.
 - [What happened to the Sonos app? A technical analysis](https://www.linkedin.com/pulse/what-happened-sonos-app-technical-analysis-andy-pennell-wigwc/?trackingId=kSfNh0CXT2OTCTbZ%2FYpQrA%3D%3D) `Reads` *2025-01-13*
 - [Infographics — Wesley Huff](https://www.wesleyhuff.com/infographics) `Academic Papers and Resources` *2025-01-12*
 - [Matt Might's blog](https://matt.might.net/articles) `Tech` *2025-01-12*
-- [HOWTO: Get tenure](https://matt.might.net/articles/tenure) `Reads` *2025-01-12*
 - [Who are we now?](https://whoarewenow.net) `Reads` *2025-01-12*
+- [HOWTO: Get tenure](https://matt.might.net/articles/tenure) `Reads` *2025-01-12*
 - [A Beginner's Guide to Culture Science - Defender’s Corner](https://defenderofthebasic.substack.com/p/a-beginners-guide-to-culture-science) `Ideas` *2025-01-12*
 - [Nockchain](https://www.nockchain.org) `Tech` *2025-01-10*
 - [Predictions Scorecard, 2025 January 01 – Rodney Brooks](https://rodneybrooks.com/predictions-scorecard-2025-january-01) `Tech` *2025-01-10*
@@ -2771,8 +2773,8 @@ Collection of places on the internet I enjoyed.
 - [The Rise of Christians: Mobs, Moms, and Martyrs](https://substack.com/home/post/p-154398716) `Reads` *2025-01-09*
 - [On Priesthoods - by Scott Alexander - Astral Codex Ten](https://www.astralcodexten.com/p/on-priesthoods) `Ideas` *2025-01-09*
 - [The Lindy PM Standard of Performance](https://docs.google.com/document/d/1jZnuTXUlpwCSg6n24qSBuCNvaHbj025EDnpGwEp98As/mobilebasic) `Ideas` *2025-01-09*
-- [Threejs Sketches](https://sketches.sarlloc.xyz/sketch/particle-sphere) `Tools and Interactive Websites` *2025-01-09*
 - [Atlas of Space](https://atlasof.space) `Tools and Interactive Websites` *2025-01-09*
+- [Threejs Sketches](https://sketches.sarlloc.xyz/sketch/particle-sphere) `Tools and Interactive Websites` *2025-01-09*
 - [The Great Crypto Crash - The Atlantic](https://archive.ph/ostTH#selection-927.377-927.378) `Reads` *2025-01-08*
 - [gay girl prays for a gun by chia](https://chi.itch.io/gay-girl-prays-for-a-gun) `Tools and Interactive Websites` *2025-01-08*
 - [Everything I Love](http://everythingi.love) `Weird` *2025-01-08*
@@ -2791,10 +2793,10 @@ Collection of places on the internet I enjoyed.
 - [Self-driving 1993 Volvo 940 (part 1: actuators) – PracticApp – Hardware / Software Engineering](https://practicapp.com/carbagepilot-part1) `Tech` *2025-01-04*
 - [Simon Murphy - Film History MA Work, 2005 | Two Turntables and a Microphone](https://goodfuzzysounds.com/ma/docs/funnyversion.htm) `Reads` *2025-01-04*
 - [The Case for Colonialism by Bruce Gilley | NAS](https://www.nas.org/academic-questions/31/2/the_case_for_colonialism) `Reads` *2025-01-04*
-- [Capitalism sucks when you haven’t just blown up the entire world’s capital stock | Eli Lee Blog](https://elilee476.github.io/2025/01/01/capitalism-sucks-when.html) `Ideas` *2025-01-04*
 - [Notes On The Success of Bihacking | Thing of Things](https://thingofthings.wordpress.com/2016/01/22/notes-on-the-success-of-bihacking) `Ideas` *2025-01-04*
-- [HOG build guide](https://www.shmoergh.com/hog-build-guide/?ref=peterzimon.com) `Tech` *2025-01-03*
+- [Capitalism sucks when you haven’t just blown up the entire world’s capital stock | Eli Lee Blog](https://elilee476.github.io/2025/01/01/capitalism-sucks-when.html) `Ideas` *2025-01-04*
 - [Shmøergh Hog](https://www.peterzimon.com/hog) `Tech` *2025-01-03*
+- [HOG build guide](https://www.shmoergh.com/hog-build-guide/?ref=peterzimon.com) `Tech` *2025-01-03*
 - [By default, capital will matter more than ever after AGI — LessWrong](https://www.lesswrong.com/posts/KFFaKu27FNugCHFmh/by-default-capital-will-matter-more-than-ever-after-agi) `Ideas` *2025-01-03*
 - [speaker grill](https://www.speaker-grill.com/?ref=peterzimon.com) `Tools and Interactive Websites` *2025-01-03*
 - [BlogScroll - Personal Blog & Site Directory](https://blogscroll.com) `Museums - Indexers` *2025-01-03*
@@ -2820,20 +2822,20 @@ Collection of places on the internet I enjoyed.
 - [Scopes trial - Wikipedia](https://en.wikipedia.org/wiki/Scopes_trial) `Wikis` *2024-12-28*
 - [Could Inducing Lucid Dreams Treat Insomnia and Nightmares? | Scientific American](https://www.scientificamerican.com/article/engineering-lucid-dreams-could-improve-sleep-and-defuse-nightmares) `Academic Papers and Resources` *2024-12-28*
 - [The 2025 AI Engineering Reading List - Latent Space](https://www.latent.space/p/2025-papers) `Academic Papers and Resources` *2024-12-28*
+- [Alexey Guzey](https://guzey.com) `Tech` *2024-12-28*
 - [Stewart Brand](https://sb.longnow.org/SB_homepage/Home.html) `Tech` *2024-12-28*
 - [Meaning Labs Wiki](https://meaninglabs.notion.site/e1eaca90a7c8452cb1f966b576e4913d?v=eaa2c813925041cf9f287f77789f3873) `Tech` *2024-12-28*
-- [Alexey Guzey](https://guzey.com) `Tech` *2024-12-28*
-- [What to Make of Rod McKuen? – The Neglected Books Page](https://neglectedbooks.com/?p=7339) `Reads` *2024-12-28*
-- [Casual Viewing | Issue 49 | n+1 | Will Tavlin](https://www.nplusonemag.com/issue-49/essays/casual-viewing) `Reads` *2024-12-28*
 - [Report — PlasticList](https://www.plasticlist.org/report) `Reads` *2024-12-28*
-- [Omens of exceptional talent - Alexey Guzey](https://guzey.com/talent) `Ideas` *2024-12-28*
+- [Casual Viewing | Issue 49 | n+1 | Will Tavlin](https://www.nplusonemag.com/issue-49/essays/casual-viewing) `Reads` *2024-12-28*
+- [What to Make of Rod McKuen? – The Neglected Books Page](https://neglectedbooks.com/?p=7339) `Reads` *2024-12-28*
 - [That's not an abstraction, that's just a layer of indirection](https://fhur.me/posts/2024/thats-not-an-abstraction) `Ideas` *2024-12-28*
+- [Omens of exceptional talent - Alexey Guzey](https://guzey.com/talent) `Ideas` *2024-12-28*
 - [Batteries](http://www.hanssummers.com/homebrew/homebrewbattery.html) `Ideas` *2024-12-28*
 - [Chronotrains - Europe Train Map](https://www.chronotrains.com/en) `Tools and Interactive Websites` *2024-12-28*
 - [vibe images](https://girl.surgery/website_vibes) `Weird` *2024-12-28*
+- [Top 25 Easter Eggs - Eeggs.com](https://eeggs.com/top25) `Museums - Indexers` *2024-12-28*
 - [Rationality: From AI to Zombies](https://www.readthesequences.com) `Museums - Indexers` *2024-12-28*
 - [Meaning Supplies](https://meaning.supplies) `Museums - Indexers` *2024-12-28*
-- [Top 25 Easter Eggs - Eeggs.com](https://eeggs.com/top25) `Museums - Indexers` *2024-12-28*
 - [n+1 | n+1 is a print and digital magazine of literature, culture, and politics.](https://www.nplusonemag.com) `Collectives and Magazines` *2024-12-28*
 - [New Science](https://newscience.org) `Collectives and Magazines` *2024-12-28*
 - [Home — Artificial Images](https://artificial-images.com) `Collectives and Magazines` *2024-12-28*
@@ -2848,8 +2850,8 @@ Collection of places on the internet I enjoyed.
 - [AGI safety from first principles.pdf - Google Drive](https://drive.google.com/file/d/1uK7NhdSKprQKZnRjU58X7NLA1auXlWHt/view) `Academic Papers and Resources` *2024-12-23*
 - [MI300X vs H100 vs H200 Benchmark Part 1: Training – CUDA Moat Still Alive – SemiAnalysis](https://semianalysis.com/2024/12/22/mi300x-vs-h100-vs-h200-benchmark-part-1-training/?access_token=eyJhbGciOiJFUzI1NiIsImtpZCI6InNlbWlhbmFseXNpcy5wYXNzcG9ydC5vbmxpbmUiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOiJzZW1pYW5hbHlzaXMucGFzc3BvcnQub25saW5lIiwiYXpwIjoiS1NncVhBaGFmZmtwVjQzbmt0UU1INSIsImVudCI6eyJhcnRpY2xlIjoiUGg3UUdNWmtwV1NTVkhEMThtV2djeCIsImF1ZCI6WyI1OFk1WG5rZThTVmdOQVFGbkZlRUhCIiwiMmtKZ3NCUTl2Q21qSDdQb3J0enJ2dyJdLCJkaXN0cm8iOiJVODk2ZG5CZWd4blR5ZTJZS0U2d0p2IiwidXJpIjpbImh0dHBzOi8vc2VtaWFuYWx5c2lzLmNvbS8yMDI0LzEyLzIyL21pMzAweC12cy1oMTAwLXZzLWgyMDAtYmVuY2htYXJrLXBhcnQtMS10cmFpbmluZy8iXX0sImV4cCI6MTczNzQ5ODAxMCwiaWF0IjoxNzM0OTA2MDEwLCJpc3MiOiJodHRwczovL3NlbWlhbmFseXNpcy5wYXNzcG9ydC5vbmxpbmUvb2F1dGgiLCJzY29wZSI6ImZlZWQ6cmVhZCBhcnRpY2xlOnJlYWQgYXNzZXQ6cmVhZCBjYXRlZ29yeTpyZWFkIGVudGl0bGVtZW50cyIsInN1YiI6IlR1TW56RGt1cHVIZ2RoTUx5SnpVM1AiLCJ1c2UiOiJhY2Nlc3MifQ.GcAapzc8uxxQ1OBm-VHyVo8AOnJ9XhcXAOGOuO57zSJO4mCmhi0LRmEJTHu-SlzyTnN9pt-vTeQAwD0Rm0_7fA) `Tech` *2024-12-23*
 - [Tracking Down the Bulgarian Marketplace Scams | syls blog](https://sy1.sh/posts/2024-19-12-investigation-on-scams) `Tech` *2024-12-23*
-- [Happy 400th birthday to the world’s oldest bond](https://www.ft.com/content/5122706e-39ca-4bbc-95cc-373188a9b1c9) `Reads` *2024-12-23*
 - [Patchwork: A Positive Vision - Patchwork.pdf](https://keithanyan.github.io/Patchwork.epub/Patchwork.pdf) `Reads` *2024-12-23*
+- [Happy 400th birthday to the world’s oldest bond](https://www.ft.com/content/5122706e-39ca-4bbc-95cc-373188a9b1c9) `Reads` *2024-12-23*
 - [Pink Floyd’s Young Lust – Explained and Demystified](https://telephoneworld.org/landline-telephone-history/pink-floyds-young-lust-explained-and-demystified) `Ideas` *2024-12-23*
 - [fogus: The best things and stuff of 2024](https://blog.fogus.me/2024/12/23/the-best-things-and-stuff-of-2024) `Museums - Indexers` *2024-12-23*
 - [Scaling Laws – O1 Pro Architecture, Reasoning Training Infrastructure, Orion and Claude 3.5 Opus “Failures” – SemiAnalysis](https://semianalysis.com/2024/12/11/scaling-laws-o1-pro-architecture-reasoning-training-infrastructure-orion-and-claude-3-5-opus-failures) `Academic Papers and Resources` *2024-12-22*
@@ -2884,9 +2886,9 @@ Collection of places on the internet I enjoyed.
 - [Friendly And Hostile Analogies For Taste](https://www.astralcodexten.com/p/friendly-and-hostile-analogies-for?utm_source=%2Finbox&utm_medium=reader2) `Arts` *2024-12-07*
 - [shilin typing...](https://shilin.ca) `Tech` *2024-12-07*
 - [Hatfield–McCoy feud - Wikipedia](https://en.wikipedia.org/wiki/Hatfield%E2%80%93McCoy_feud) `Wikis` *2024-12-06*
+- [Surya Dantuluri](https://sdan.io) `Tech` *2024-12-06*
 - [Manu – I write](https://manuelmoreale.com) `Tech` *2024-12-06*
 - [eieio.games](https://eieio.games) `Tech` *2024-12-06*
-- [Surya Dantuluri](https://sdan.io) `Tech` *2024-12-06*
 - [Bill Watterson Interview :: Honk Magazine 1987](http://timhulsizer.com/cwords/chonk.html) `Reads` *2024-12-06*
 - [Perceived Age](https://sdan.io/blog/perceived-age) `Ideas` *2024-12-06*
 - [Choose Boring Technology](https://boringtechnology.club) `Ideas` *2024-12-06*
@@ -2905,14 +2907,14 @@ Collection of places on the internet I enjoyed.
 - [Shturmovshchina - Wikipedia](https://en.wikipedia.org/wiki/Shturmovshchina) `Wikis` *2024-12-02*
 - [Skee Mask: The Special One · Feature ⟋ RA](https://ra.co/features/4400) `Arts` *2024-12-02*
 - [Sheon Han - [a-z]*](https://sheonhan.net) `Blogs` *2024-12-02*
-- [Don P. Mitchell: Soviet Space, Venus, Tesla, Computers, Graphics, Science](http://mentallandscape.com) `Tech` *2024-12-02*
 - [Home](https://caseymuratori.com) `Tech` *2024-12-02*
 - [somewhere.systems/](https://www.somewhere.systems) `Tech` *2024-12-02*
+- [Don P. Mitchell: Soviet Space, Venus, Tesla, Computers, Graphics, Science](http://mentallandscape.com) `Tech` *2024-12-02*
 - [The Color of Noise](https://caseymuratori.com/blog_0010) `Reads` *2024-12-02*
 - [Rat Traps—Asterisk](https://asteriskmag.com/issues/08/rat-traps?utm_source=Asterisk&utm_campaign=27a851d386-EMAIL_CAMPAIGN_Claude_COPY_01&utm_medium=email&utm_term=0_e0307a4ab2-27a851d386-585690599) `Reads` *2024-12-02*
 - [A Brief Introduction to Container Logistics — LessWrong](https://www.lesswrong.com/posts/PHmYhE4sKnwzYgvkh/a-brief-introduction-to-container-logistics) `Reads` *2024-12-02*
-- [A Declaration of the Independence of Cyberspace | Electronic Frontier Foundation](https://www.eff.org/cyberspace-independence) `Ideas` *2024-12-02*
 - [Boom: Bubbles and the End of Stagnation](https://www.stripe.press/boom) `Ideas` *2024-12-02*
+- [A Declaration of the Independence of Cyberspace | Electronic Frontier Foundation](https://www.eff.org/cyberspace-independence) `Ideas` *2024-12-02*
 - [mieko’s nerd rants | Mike Owens (mieko) Nerd Rand Blog](https://mieko.dev) `Tech` *2024-11-30*
 - [About FRANKA™️](https://www.zonafranka.es/franka) `Arts` *2024-11-29*
 - [MILADYCHAN MASTER PLAN : REMILIA JACKSON : Free Download, Borrow, and Streaming : Internet Archive](https://archive.org/details/miladychan-master-plan/page/n5/mode/2up) `Weird` *2024-11-29*
@@ -2927,8 +2929,8 @@ Collection of places on the internet I enjoyed.
 - [Unveiling DeepSeek: A more extreme story of Chinese technological idealism](https://mp.weixin.qq.com/s/r9zZaEgqAa_lml_fOEZmjg) `Ideas` *2024-11-25*
 - [PI.FYI | HOME](https://www.pi.fyi/home/everyone) `Museums - Indexers` *2024-11-25*
 - [Red Cell - Wikipedia](https://en.wikipedia.org/wiki/Red_Cell) `Wikis` *2024-11-23*
-- [html - RegEx match open tags except XHTML self-contained tags - Stack Overflow](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454) `Tech` *2024-11-23*
 - [Engineering Deficiency by Maikxchd](https://research.meekolab.com) `Tech` *2024-11-23*
+- [html - RegEx match open tags except XHTML self-contained tags - Stack Overflow](https://stackoverflow.com/questions/1732348/regex-match-open-tags-except-xhtml-self-contained-tags/1732454#1732454) `Tech` *2024-11-23*
 - [Lesterpaintstheworld/terminal-velocity at 3b9997e0cbf2120a5df5b2bf39591e81c51f659b](https://github.com/Lesterpaintstheworld/terminal-velocity/tree/3b9997e0cbf2120a5df5b2bf39591e81c51f659b) `Ideas` *2024-11-23*
 - [Bayesian Neural Networks](https://www.cs.toronto.edu/~duvenaud/distill_bayes_net/public) `Academic Papers and Resources` *2024-11-22*
 - [China’s Repression of Uyghurs in Xinjiang | Council on Foreign Relations](https://www.cfr.org/backgrounder/china-xinjiang-uyghurs-muslims-repression-genocide-human-rights) `Reads` *2024-11-22*
@@ -2943,12 +2945,12 @@ Collection of places on the internet I enjoyed.
 - [Reality tunnel - Wikipedia](https://en.wikipedia.org/wiki/Reality_tunnel) `Wikis` *2024-11-18*
 - [Catharism - Wikipedia](https://en.wikipedia.org/wiki/Catharism) `Wikis` *2024-11-18*
 - [LAN Party House](https://lanparty.house/#dark-mode) `Tech` *2024-11-18*
-- [principles - Nabeel S. Qureshi](https://nabeelqu.co/principles) `Ideas` *2024-11-18*
 - [Weirding Diary: 1](https://www.ribbonfarm.com/2019/01/24/weirding-diary-1) `Ideas` *2024-11-18*
-- [Logical Increments](https://www.logicalincrements.com) `Tools and Interactive Websites` *2024-11-18*
+- [principles - Nabeel S. Qureshi](https://nabeelqu.co/principles) `Ideas` *2024-11-18*
 - [Sandstorm](https://sandstorm.org) `Tools and Interactive Websites` *2024-11-18*
-- [xkcd: The Future of Orion](https://xkcd.com) `Museums - Indexers` *2024-11-18*
+- [Logical Increments](https://www.logicalincrements.com) `Tools and Interactive Websites` *2024-11-18*
 - [Comet Ice](https://what-if.xkcd.com) `Museums - Indexers` *2024-11-18*
+- [xkcd: The Future of Orion](https://xkcd.com) `Museums - Indexers` *2024-11-18*
 - [Collections – Museum Of Bad Art](https://museumofbadart.org/collections) `Museums - Indexers` *2024-11-18*
 - [Railly Hugo](https://www.railly.dev) `Tech` *2024-11-16*
 - [Carcinisation – One of nature's many attempts to evolve a crab.](https://carcinisation.com) `Ideas` *2024-11-16*
@@ -3002,8 +3004,8 @@ Collection of places on the internet I enjoyed.
 - [levers-in-the-brain - Chad Nauseam Home](https://chadnauseam.com/coding/random/levers-in-the-brain) `Ideas` *2024-10-24*
 - [Ghost of Kyiv - Wikipedia](https://en.wikipedia.org/wiki/Ghost_of_Kyiv#References) `Wikis` *2024-10-22*
 - [The Palladium Letter | Palladium Editors | Substack](https://letter.palladiummag.com) `Collectives and Magazines` *2024-10-21*
-- [Thinking Complete](https://www.thinkingcomplete.com) `Tech` *2024-10-20*
 - [Orbital Designs](https://orbides.org) `Tech` *2024-10-20*
+- [Thinking Complete](https://www.thinkingcomplete.com) `Tech` *2024-10-20*
 - [THE MIDDLE EAST WAR: A BORING RECAPITULATION](https://slavoj.substack.com/p/the-middle-east-war-a-boring-recapitulation) `Reads` *2024-10-20*
 - [Energy & Humanity](https://energyandhumanity.com) `Tools and Interactive Websites` *2024-10-20*
 - [Erowid](https://erowid.org/splash.php) `Museums - Indexers` *2024-10-20*
@@ -3013,8 +3015,8 @@ Collection of places on the internet I enjoyed.
 - [The three-page paper that shook philosophy: Gettiers in software engineering « the jsomers.net blog](https://jsomers.net/blog/gettiers) `Ideas` *2024-10-15*
 - [Glitchator Is Me](http://www.bakhshi.xyz) `Arts` *2024-10-14*
 - [lo.calho.st](https://lo.calho.st) `Tech` *2024-10-14*
-- [What I Won’t Eat—Asterisk](https://asteriskmag.com/issues/02/what-i-won-t-eat) `Reads` *2024-10-14*
 - [Generating spectrograms the hard way with numpy.](https://lo.calho.st/posts/numpy-spectrogram) `Reads` *2024-10-14*
+- [What I Won’t Eat—Asterisk](https://asteriskmag.com/issues/02/what-i-won-t-eat) `Reads` *2024-10-14*
 - [Reasoning through arguments against taking AI safety seriously - Yoshua Bengio](https://yoshuabengio.org/2024/07/09/reasoning-through-arguments-against-taking-ai-safety-seriously) `Ideas` *2024-10-14*
 - [stormrider](https://billwear.github.io) `Tech` *2024-10-13*
 - [.](https://tsvibt.blogspot.com) `Tech` *2024-10-13*
@@ -3049,15 +3051,15 @@ Collection of places on the internet I enjoyed.
 - [Time Flies - Koen van Gilst](https://time-flies.koenvangilst.nl) `Tools and Interactive Websites` *2024-09-23*
 - [Contact hypothesis - Wikipedia](https://en.wikipedia.org/wiki/Contact_hypothesis) `Wikis` *2024-09-22*
 - [Ugly-Things.com - Wild Sounds from Past Dimensions](https://ugly-things.com) `Collectives and Magazines` *2024-09-22*
-- [OH4 - home](https://oh4.co/site/home.html) `Tech` *2024-09-20*
 - [plastic-idolatry.com/erik/](http://plastic-idolatry.com/erik) `Tech` *2024-09-20*
+- [OH4 - home](https://oh4.co/site/home.html) `Tech` *2024-09-20*
 - [Crypto-Current: Bitcoin and Philosophy](https://etscrivner.github.io/cryptocurrent) `Ideas` *2024-09-20*
 - [No Silver Bullet – Essence and Accident in Software Engineering](https://worrydream.com/refs/Brooks_1986_-_No_Silver_Bullet.pdf) `Ideas` *2024-09-20*
 - [SaaSiroth: Transcendental SaaS Platform](https://saasiroth.com) `Weird` *2024-09-20*
 - [Webring](https://webring.xxiivv.com/#d6) `Museums - Indexers` *2024-09-20*
 - [Low-background steel - Wikipedia](https://en.wikipedia.org/wiki/Low-background_steel) `Wikis` *2024-09-19*
-- [2211.00895](https://arxiv.org/pdf/2211.00895) `Academic Papers and Resources` *2024-09-19*
 - [YOLOv3.pdf](https://pjreddie.com/media/files/papers/YOLOv3.pdf?ref=blog.roboflow.com) `Academic Papers and Resources` *2024-09-19*
+- [2211.00895](https://arxiv.org/pdf/2211.00895) `Academic Papers and Resources` *2024-09-19*
 - [wavefnx | main](https://wavefnx.com) `Tech` *2024-09-19*
 - [Bloody Shovel 4](https://spandrell.ch) `Tech` *2024-09-19*
 - [The Algernon Argument · Gwern.net](https://gwern.net/drug-heuristic) `Reads` *2024-09-19*
@@ -3077,13 +3079,13 @@ Collection of places on the internet I enjoyed.
 - [Bookshelf | Luigi Selmi](https://www.luigiselmi.eu/bookshelf#computer-vision-and-computer-graphics) `Museums - Indexers` *2024-09-16*
 - [The State of Competitive Machine Learning | ML Contests](https://mlcontests.com/state-of-competitive-machine-learning-2023) `Reads` *2024-09-14*
 - [Winning the M6 Competition: Financial Forecasting Decision Category – Syllepsis](https://syllepsis.live/2023/04/03/winning-the-m6-financial-forecasting-decision-category/?ref=mlcontests) `Reads` *2024-09-14*
-- [Blog Archive](https://leejo.github.io) `Tech` *2024-09-12*
-- [we have reached rabbit hole rock bottom](https://maia.crimew.gay/posts/brg) `Tech` *2024-09-12*
 - [Blogs | Arpit Bhayani](https://arpitbhayani.me/blogs) `Tech` *2024-09-12*
 - [Blog | snow's blog](https://snowclipsed.bearblog.dev/blog) `Tech` *2024-09-12*
-- [Features of your font you had no idea about · OlegWock](https://sinja.io/blog/get-maximum-out-of-your-font) `Reads` *2024-09-12*
+- [Blog Archive](https://leejo.github.io) `Tech` *2024-09-12*
+- [we have reached rabbit hole rock bottom](https://maia.crimew.gay/posts/brg) `Tech` *2024-09-12*
 - [THE FOURTH QUADRANT: A MAP OF THE LIMITS OF STATISTICS | Edge.org](https://www.edge.org/conversation/nassim_nicholas_taleb-the-fourth-quadrant-a-map-of-the-limits-of-statistics) `Reads` *2024-09-12*
 - [The Long Road to Fiber Optics - by Brian Potter](https://www.construction-physics.com/p/the-long-road-to-fiber-optics) `Reads` *2024-09-12*
+- [Features of your font you had no idea about · OlegWock](https://sinja.io/blog/get-maximum-out-of-your-font) `Reads` *2024-09-12*
 - [How to be More Agentic - by Cate Hall - Useful Fictions](https://usefulfictions.substack.com/p/how-to-be-more-agentic?utm_campaign=post&utm_medium=web&triedRedirect=true) `Ideas` *2024-09-12*
 - [rsrch space](https://www.rsrch.space) `Museums - Indexers` *2024-09-12*
 - [2403.18103](https://arxiv.org/pdf/2403.18103) `Academic Papers and Resources` *2024-09-11*
@@ -3095,8 +3097,8 @@ Collection of places on the internet I enjoyed.
 - [Blog | Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org) `Tech` *2024-09-10*
 - [DuBlog](https://dublog.net) `Tech` *2024-09-10*
 - [Horace He](https://horace.io/index.html) `Tech` *2024-09-10*
-- [Contra DeBoer On Temporal Copernicanism](https://www.astralcodexten.com/p/contra-deboer-on-temporal-copernicanism) `Reads` *2024-09-10*
 - [All the Activation Functions](https://dublog.net/blog/all-the-activations) `Reads` *2024-09-10*
+- [Contra DeBoer On Temporal Copernicanism](https://www.astralcodexten.com/p/contra-deboer-on-temporal-copernicanism) `Reads` *2024-09-10*
 - [Strangely, Matrix Multiplications on GPUs Run Faster When Given "Predictable" Data! [short]](https://www.thonking.ai/p/strangely-matrix-multiplications) `Reads` *2024-09-10*
 - [Python has too many package managers](https://dublog.net/blog/so-many-python-package-managers) `Ideas` *2024-09-10*
 - [Retail Opening Hours in Europe: Regulation That Fails - 4liberty.eu](https://4liberty.eu/retail-opening-hours-in-europe-regulation-that-fails) `Weird` *2024-09-10*
@@ -3109,9 +3111,9 @@ Collection of places on the internet I enjoyed.
 - [Antoine Caillon | Researcher at ircam (Paris), working on neural audio synthesis and other related topics, such as representation learning, realtime generation, and more.](https://caillonantoine.github.io) `Tech` *2024-09-01*
 - [Anonymous Messaging via DHTs Doesn't Work](https://www.miasma.space/anon-dhts) `Reads` *2024-08-31*
 - [Regex Crossword](https://regexcrossword.com) `Tools and Interactive Websites` *2024-08-31*
+- [a-hackers-case-for-crypto - Chad Nauseam Home](https://chadnauseam.com/coding/cryptocurrency/a-hackers-case-for-crypto) `Tech` *2024-08-30*
 - [Inigo Quilez :: computer graphics, mathematics, shaders, fractals, demoscene and more](https://iquilezles.org) `Tech` *2024-08-30*
 - [harsh-bothra/SecurityExplained: SecurityExplained is a new series after the previous learning challenge series -Learn365. The aim of -SecurityExplained series is to create informational content in multiple formats and share with the community to enable knowledge creation and learning.](https://github.com/harsh-bothra/SecurityExplained/tree/main) `Tech` *2024-08-30*
-- [a-hackers-case-for-crypto - Chad Nauseam Home](https://chadnauseam.com/coding/cryptocurrency/a-hackers-case-for-crypto) `Tech` *2024-08-30*
 - [Adblocking / Privacy • freemediaheckyeah](https://fmhy.net/adblockvpnguide) `Museums - Indexers` *2024-08-29*
 - [(PDF) "Heredero único y familia troncal en la Galicia interior, 1750-1860"](https://www.researchgate.net/publication/337113841_Heredero_unico_y_familia_troncal_en_la_Galicia_interior_1750-1860) `Academic Papers and Resources` *2024-08-26*
 - [Blog Posts | Lelouch.dev](https://lelouch.dev/blog) `Tech` *2024-08-25*
@@ -3129,8 +3131,8 @@ Collection of places on the internet I enjoyed.
 - [Browse :: Nyaa](https://nyaa.land) `Museums - Indexers` *2024-08-21*
 - [RuTracker.org](https://rutracker.net/forum/index.php) `Museums - Indexers` *2024-08-21*
 - [asia-16-Sivakorn-Im-Not-a-Human-Breaking-the-Google-reCAPTCHA-wp.pdf](https://www.blackhat.com/docs/asia-16/materials/asia-16-Sivakorn-Im-Not-a-Human-Breaking-the-Google-reCAPTCHA-wp.pdf) `Academic Papers and Resources` *2024-08-18*
-- [Chekhov's gun - Wikipedia](https://en.wikipedia.org/wiki/Chekhov%27s_gun) `Wikis` *2024-08-17*
 - [Keisaku - Wikipedia](https://en.wikipedia.org/wiki/Keisaku) `Wikis` *2024-08-17*
+- [Chekhov's gun - Wikipedia](https://en.wikipedia.org/wiki/Chekhov%27s_gun) `Wikis` *2024-08-17*
 - [The ponds we choose and those we don't - by Lionel Page](https://substack.com/inbox/post/145937945?utm_source=unread-posts-digest-email&inbox=true&utm_medium=email&triedRedirect=true) `Reads` *2024-08-17*
 - [Mysticism 101, or: In defence of Natural Language DSLs](https://www.ettf.land/p/mysticism-101-or-in-defence-of-natural) `Ideas` *2024-08-17*
 - [essays-on-ufos-2024.pdf](https://magnusvinding.com/wp-content/uploads/2024/08/essays-on-ufos-2024.pdf) `Weird` *2024-08-17*
@@ -3143,8 +3145,8 @@ Collection of places on the internet I enjoyed.
 - [Six nines in pi - Wikipedia](https://en.wikipedia.org/wiki/Six_nines_in_pi) `Wikis` *2024-08-16*
 - [Enshittification - Wikipedia](https://en.wikipedia.org/wiki/Enshittification) `Wikis` *2024-08-16*
 - [Intuitionism - Wikipedia](https://en.wikipedia.org/wiki/Intuitionism) `Wikis` *2024-08-16*
-- [The Logic of Collective Action - Wikipedia](https://en.wikipedia.org/wiki/The_Logic_of_Collective_Action) `Wikis` *2024-08-16*
 - [Effective population size - Wikipedia](https://en.wikipedia.org/wiki/Effective_population_size) `Wikis` *2024-08-16*
+- [The Logic of Collective Action - Wikipedia](https://en.wikipedia.org/wiki/The_Logic_of_Collective_Action) `Wikis` *2024-08-16*
 - [Union of Slavic Forces of Russia - Wikipedia](https://en.wikipedia.org/wiki/Union_of_Slavic_Forces_of_Russia) `Wikis` *2024-08-16*
 - [Proximal policy optimization - Wikipedia](https://en.wikipedia.org/wiki/Proximal_policy_optimization) `Wikis` *2024-08-16*
 - [Googology Wiki](https://googology.fandom.com/wiki/Googology_Wiki) `Wikis` *2024-08-16*
@@ -3158,48 +3160,49 @@ Collection of places on the internet I enjoyed.
 - [Doorway effect - Wikipedia](https://en.wikipedia.org/wiki/Doorway_effect) `Wikis` *2024-08-16*
 - [Behavioural Insights Team - Wikipedia](https://en.wikipedia.org/wiki/Behavioural_Insights_Team) `Wikis` *2024-08-16*
 - [Edward Fredkin - Wikipedia](https://en.wikipedia.org/wiki/Edward_Fredkin) `Wikis` *2024-08-16*
+- [LessWrong](https://www.lesswrong.com/) `Publications` *2024-08-16*
 - [Computers Are Bad](https://computer.rip/) `Publications` *2024-08-16*
-- [Slavoj Žižek's Substack](https://slavoj.substack.com/) `Publications` *2024-08-16*
 - [Unqualified Reservations by Mencius Moldbug (Curtis Yarvan)](https://www.unqualified-reservations.org/) `Publications` *2024-08-16*
 - [Kevin Munger's Substack](https://kevinmunger.substack.com/) `Publications` *2024-08-16*
-- [How the Hell | Sergey Alexashenko | Substack](https://sergey.substack.com/) `Publications` *2024-08-16*
-- [LessWrong](https://www.lesswrong.com/) `Publications` *2024-08-16*
-- [Knowingless | Aella | Substack](https://aella.substack.com/) `Publications` *2024-08-16*
-- [Margins by Ranjan Roy and Can Duruk | Substack](https://www.readmargins.com/) `Publications` *2024-08-16*
+- [Slavoj Žižek's Substack](https://slavoj.substack.com/) `Publications` *2024-08-16*
 - [Overcoming Bias | Robin Hanson | Substack](https://www.overcomingbias.com/) `Publications` *2024-08-16*
 - [Progress and Poverty | Joseph Addington | Substack](https://progressandpoverty.substack.com/) `Publications` *2024-08-16*
 - [Richard Hanania's Newsletter](https://www.richardhanania.com) `Publications` *2024-08-16*
 - [The Garden of Forking Paths | Brian Klaas | Substack](https://www.forkingpaths.co/) `Publications` *2024-08-16*
 - [Slate Star Codex](https://slatestarcodex.com/) `Publications` *2024-08-16*
 - [Don't Worry About the Vase](https://thezvi.wordpress.com/) `Publications` *2024-08-16*
+- [The Seeds of Science](https://www.theseedsofscience.pub) `Publications` *2024-08-16*
+- [Construction Physics | Brian Potter | Substack](https://www.construction-physics.com/) `Publications` *2024-08-16*
+- [The Great Gender Divergence | Alice Evans | Substack](https://www.ggd.world/) `Publications` *2024-08-16*
+- [Wood From Eden](https://woodfromeden.substack.com/) `Publications` *2024-08-16*
+- [Do Not Research](https://donotresearch.substack.com) `Publications` *2024-08-16*
+- [Ed Zitron's Where's Your Ed At](https://www.wheresyoured.at/) `Publications` *2024-08-16*
+- [Experimental History](https://www.experimental-history.com/) `Publications` *2024-08-16*
+- [Bet On It | Bryan Caplan | Substack](https://www.betonit.ai/) `Publications` *2024-08-16*
+- [Can't Get Much Higher | Chris Dalla Riva | Substack](https://chrisdallariva.substack.com/) `Publications` *2024-08-16*
+- [Chic Chan | Andrea xx | Substack](https://chicchan.substack.com/) `Publications` *2024-08-16*
+- [Chris Arnade Walks the World | Substack](https://walkingtheworld.substack.com/) `Publications` *2024-08-16*
+- [Chris Freiman’s Substack | Substack](https://freiman.substack.com/) `Publications` *2024-08-16*
+- [Cosmic Column | Kai Christensen | Substack](https://www.mkaic.blog/) `Publications` *2024-08-16*
+- [Elite Human Capital | Anatoly Karlin | Substack](https://ehc.zone/) `Publications` *2024-08-16*
+- [Freddie deBoer | Substack](https://freddiedeboer.substack.com/) `Publications` *2024-08-16*
+- [How the Hell | Sergey Alexashenko | Substack](https://sergey.substack.com/) `Publications` *2024-08-16*
 - [The Ideaspace | Yancey Strickler | Substack](https://ideaspace.ystrickler.com/) `Publications` *2024-08-16*
 - [The Intrinsic Perspective | Erik Hoel | Substack](https://www.theintrinsicperspective.com/) `Publications` *2024-08-16*
 - [Kat Kitay | Substack](https://blog.k--k.net/) `Publications` *2024-08-16*
-- [Optimally Irrational | Lionel Page | Substack](https://www.optimallyirrational.com/) `Publications` *2024-08-16*
+- [Knowingless | Aella | Substack](https://aella.substack.com/) `Publications` *2024-08-16*
 - [Madre de Satán | Substack](https://madredesatan.substack.com/) `Publications` *2024-08-16*
-- [Noahpinion | Noah Smith | Substack](https://www.noahpinion.blog/) `Publications` *2024-08-16*
-- [The Roots of Progress | Jason Crawford | Substack](https://newsletter.rootsofprogress.org/) `Publications` *2024-08-16*
-- [Construction Physics | Brian Potter | Substack](https://www.construction-physics.com/) `Publications` *2024-08-16*
-- [normality | Substack](https://renormalize.substack.com/) `Publications` *2024-08-16*
+- [Margins by Ranjan Roy and Can Duruk | Substack](https://www.readmargins.com/) `Publications` *2024-08-16*
 - [MICAH MUSING | Micah Erfan | Substack](https://micahe.substack.com/) `Publications` *2024-08-16*
-- [visakanv's frame studies | Substack](https://visakanv.substack.com/) `Publications` *2024-08-16*
-- [Wood From Eden](https://woodfromeden.substack.com/) `Publications` *2024-08-16*
+- [Noahpinion | Noah Smith | Substack](https://www.noahpinion.blog/) `Publications` *2024-08-16*
+- [normality | Substack](https://renormalize.substack.com/) `Publications` *2024-08-16*
+- [Optimally Irrational | Lionel Page | Substack](https://www.optimallyirrational.com/) `Publications` *2024-08-16*
 - [roon’s blog | Substack](https://roonscape.ai/) `Publications` *2024-08-16*
-- [Uncharted Territories | Tomas Pueyo | Substack](https://unchartedterritories.tomaspueyo.com/) `Publications` *2024-08-16*
-- [The Seeds of Science](https://www.theseedsofscience.pub) `Publications` *2024-08-16*
-- [The Great Gender Divergence | Alice Evans | Substack](https://www.ggd.world/) `Publications` *2024-08-16*
-- [Chic Chan | Andrea xx | Substack](https://chicchan.substack.com/) `Publications` *2024-08-16*
-- [Ed Zitron's Where's Your Ed At](https://www.wheresyoured.at/) `Publications` *2024-08-16*
-- [Do Not Research](https://donotresearch.substack.com) `Publications` *2024-08-16*
+- [The Roots of Progress | Jason Crawford | Substack](https://newsletter.rootsofprogress.org/) `Publications` *2024-08-16*
 - [Fetching Title-dhl5](https://socdoneleft.substack.com/) `Publications` *2024-08-16*
-- [Chris Arnade Walks the World | Substack](https://walkingtheworld.substack.com/) `Publications` *2024-08-16*
-- [Experimental History](https://www.experimental-history.com/) `Publications` *2024-08-16*
-- [Can't Get Much Higher | Chris Dalla Riva | Substack](https://chrisdallariva.substack.com/) `Publications` *2024-08-16*
-- [Bet On It | Bryan Caplan | Substack](https://www.betonit.ai/) `Publications` *2024-08-16*
-- [Cosmic Column | Kai Christensen | Substack](https://www.mkaic.blog/) `Publications` *2024-08-16*
-- [Chris Freiman’s Substack | Substack](https://freiman.substack.com/) `Publications` *2024-08-16*
-- [Elite Human Capital | Anatoly Karlin | Substack](https://ehc.zone/) `Publications` *2024-08-16*
-- [Freddie deBoer | Substack](https://freddiedeboer.substack.com/) `Publications` *2024-08-16*
+- [Uncharted Territories | Tomas Pueyo | Substack](https://unchartedterritories.tomaspueyo.com/) `Publications` *2024-08-16*
+- [visakanv's frame studies | Substack](https://visakanv.substack.com/) `Publications` *2024-08-16*
+- [2109.08203](https://arxiv.org/pdf/2109.08203) `Academic Papers and Resources` *2024-08-16*
 - [Git from the Bottom Up](https://jwiegley.github.io/git-from-the-bottom-up/) `Academic Papers and Resources` *2024-08-16*
 - [Valhalla DSP reverb presentation](https://valhalladsp.com/wp-content/uploads/2015/06/aes2015reverbpresentation.pdf) `Academic Papers and Resources` *2024-08-16*
 - [Grabby Aliens – a simple model by Robin Hanson](https://grabbyaliens.com/) `Academic Papers and Resources` *2024-08-16*
@@ -3208,11 +3211,11 @@ Collection of places on the internet I enjoyed.
 - [Algorithms as Scores](https://cris.brighton.ac.uk/ws/portalfiles/portal/268697/Magnusson.pdf) `Academic Papers and Resources` *2024-08-16*
 - [Many-Worlds Interpretation of Quantum Mechanics](https://plato.stanford.edu/entries/qm-manyworlds/) `Academic Papers and Resources` *2024-08-16*
 - [2020 PHILPAPERS SURVEY](https://philarchive.org/archive/BOUPOP-3) `Academic Papers and Resources` *2024-08-16*
-- [Widespread misperceptions of long-termattitude change](https://www.pnas.org/doi/epdf/10.1073/pnas.2107260119) `Academic Papers and Resources` *2024-08-16*
-- [Anime at MIT](https://anime.mit.edu/resources/mit_in_anime) `Academic Papers and Resources` *2024-08-16*
+- [Analysis of Spanish Anarchism](https://econfaculty.gmu.edu/bcaplan/spain.htm) `Academic Papers and Resources` *2024-08-16*
 - [The Ultimate Display (1965)](https://worrydream.com/refs/Sutherland_1965_-_The_Ultimate_Display.pdf) `Academic Papers and Resources` *2024-08-16*
 - [Will we have a negative leap second?](https://www.gps.gov/cgsic/meetings/2022/matsakis.pdf) `Academic Papers and Resources` *2024-08-16*
-- [Analysis of Spanish Anarchism](https://econfaculty.gmu.edu/bcaplan/spain.htm) `Academic Papers and Resources` *2024-08-16*
+- [Widespread misperceptions of long-termattitude change](https://www.pnas.org/doi/epdf/10.1073/pnas.2107260119) `Academic Papers and Resources` *2024-08-16*
+- [Anime at MIT](https://anime.mit.edu/resources/mit_in_anime) `Academic Papers and Resources` *2024-08-16*
 - [The real estate and credit bubble: evidence from Spain](https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=j_1BB6QAAAAJ&amp;citation_for_view=j_1BB6QAAAAJ:bFI3QPDXJZMC) `Academic Papers and Resources` *2024-08-16*
 - [GitHub - maHidaka/ros\_face](https://github.com/maHidaka/ros_face) `Academic Papers and Resources` *2024-08-16*
 - [Entertaining Beliefs in Economic Mobility](https://static1.squarespace.com/static/594859be72af6521f2aef7a5/t/6011b6a930941d1e62e524d1/1611773613576/Kim_2020.pdf) `Academic Papers and Resources` *2024-08-16*
@@ -3220,12 +3223,11 @@ Collection of places on the internet I enjoyed.
 - [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html) `Academic Papers and Resources` *2024-08-16*
 - [Sex differences in interests](https://pubmed.ncbi.nlm.nih.gov/19883140/) `Academic Papers and Resources` *2024-08-16*
 - [Science++](https://scienceplusplus.org/metascience/index.html) `Academic Papers and Resources` *2024-08-16*
-- [2109.08203](https://arxiv.org/pdf/2109.08203) `Academic Papers and Resources` *2024-08-16*
-- [WORKS | ELECTRONICOS FANTASTICOS! | ELECTRONICOS FANTASTICOS!](https://www.electronicosfantasticos.com/works/) `Arts` *2024-08-16*
+- [ENAO: Some Automatic Lists](https://everynoise.com/automatic_lists.html) `Arts` *2024-08-16*
 - [Bleuje](https://bleuje.com/) `Arts` *2024-08-16*
 - [Joel Simon](https://www.joelsimon.net/) `Arts` *2024-08-16*
+- [WORKS | ELECTRONICOS FANTASTICOS! | ELECTRONICOS FANTASTICOS!](https://www.electronicosfantasticos.com/works/) `Arts` *2024-08-16*
 - [wares | schollz](https://infinitedigits.co/) `Arts` *2024-08-16*
-- [ENAO: Some Automatic Lists](https://everynoise.com/automatic_lists.html) `Arts` *2024-08-16*
 - [Emilio Jose - Nativos Digitais Mixtape](https://emiliojose.bandcamp.com/album/nativos-digitais-mixtape) `Arts` *2024-08-16*
 - [Sophia Haid](https://sophiahaid.com/info) `Arts` *2024-08-16*
 - [GOTO8O | better living through computer acid](https://www.goto80.com/) `Arts` *2024-08-16*
@@ -3239,180 +3241,180 @@ Collection of places on the internet I enjoyed.
 - [xxxorcise.tumblr](https://xxxorcise.tumblr.com/) `Arts` *2024-08-16*
 - [FILIP KOSTIC](https://filipkostic.computer/) `Arts` *2024-08-16*
 - [Justin's Links from the Underground](https://links.net/vita/web/start/) `Blogs` *2024-08-16*
-- [Fortress of Doors (Lars Doucet)](https://www.fortressofdoors.com/) `Blogs` *2024-08-16*
 - [k-punk (mark fisher)](http://k-punk.abstractdynamics.org/) `Blogs` *2024-08-16*
 - [Book and Weblog – Authored by Garth Turner — Greater Fool – Authored by Garth Turner – The Troubled Future of Real Estate](https://www.greaterfool.ca/) `Blogs` *2024-08-16*
+- [Fortress of Doors (Lars Doucet)](https://www.fortressofdoors.com/) `Blogs` *2024-08-16*
 - [Home - Hermitix Podcast](https://hermitix.net/Home) `Blogs` *2024-08-16*
 - [@visakanv](https://www.visakanv.com/) `Tech` *2024-08-16*
+- [YouSim: Explore the Multiverse of Identity](https://blog.plasticlabs.ai/blog/YouSim;-Explore-The-Multiverse-of-Identity) `Tech` *2024-08-16*
+- [Rich Sutton's page](http://www.incompleteideas.net/) `Tech` *2024-08-16*
+- [Vitalik Buterin's website](https://vitalik.eth.limo/) `Tech` *2024-08-16*
+- [near.blog](https://near.blog/) `Tech` *2024-08-16*
+- [danluu blog](https://danluu.com/) `Tech` *2024-08-16*
+- [What's new | Updates on my research and expository papers, discussion of open problems, and other maths-related topics. By Terence Tao](https://terrytao.wordpress.com/) `Tech` *2024-08-16*
 - [scottaaronson.blog](https://scottaaronson.blog/) `Tech` *2024-08-16*
 - [Gwern.net](https://gwern.net/) `Tech` *2024-08-16*
-- [Xe Iaso](https://xeiaso.net/) `Tech` *2024-08-16*
-- [near.blog](https://near.blog/) `Tech` *2024-08-16*
-- [Vitalik Buterin's website](https://vitalik.eth.limo/) `Tech` *2024-08-16*
-- [Rich Sutton's page](http://www.incompleteideas.net/) `Tech` *2024-08-16*
-- [danluu blog](https://danluu.com/) `Tech` *2024-08-16*
-- [Guanghan's blog](http://guanghan.info/blog/zh/volumn) `Tech` *2024-08-16*
-- [Andreas Klinger](https://klinger.io/) `Tech` *2024-08-16*
-- [KeyJ's blog](https://keyj.emphy.de/) `Tech` *2024-08-16*
-- [Eric S. Raymond's Home Page](http://www.catb.org/~esr/) `Tech` *2024-08-16*
-- [the singularity is nearer](https://geohot.github.io/blog/) `Tech` *2024-08-16*
+- [Jascha’s blog](https://sohl-dickstein.github.io/) `Tech` *2024-08-16*
+- [Andrej Karpathy blog](https://karpathy.github.io/) `Tech` *2024-08-16*
+- [Ryan Moulton's articles](https://moultano.wordpress.com/) `Tech` *2024-08-16*
 - [Nat Friedman's blog](https://nat.org/) `Tech` *2024-08-16*
 - [sankalp links](https://sankalp1999.notion.site/Links-35fe71dd92d24ab0b41f873daea69d48) `Tech` *2024-08-16*
 - [Nathan Ho](https://nathan.ho.name/) `Tech` *2024-08-16*
 - [kovidgoyal.net](https://kovidgoyal.net/) `Tech` *2024-08-16*
-- [What's new | Updates on my research and expository papers, discussion of open problems, and other maths-related topics. By Terence Tao](https://terrytao.wordpress.com/) `Tech` *2024-08-16*
-- [Andrej Karpathy blog](https://karpathy.github.io/) `Tech` *2024-08-16*
-- [Jascha’s blog](https://sohl-dickstein.github.io/) `Tech` *2024-08-16*
+- [Guanghan's blog](http://guanghan.info/blog/zh/volumn) `Tech` *2024-08-16*
+- [Andreas Klinger](https://klinger.io/) `Tech` *2024-08-16*
+- [Eric S. Raymond's Home Page](http://www.catb.org/~esr/) `Tech` *2024-08-16*
+- [Duarte’s Blog | A blog about technology, society, and philosophy.](https://www.santiago-martins.com/) `Tech` *2024-08-16*
+- [KeyJ's blog](https://keyj.emphy.de/) `Tech` *2024-08-16*
+- [bleeps and bloops](https://www.bleepybloops.com/) `Tech` *2024-08-16*
+- [Xe Iaso](https://xeiaso.net/) `Tech` *2024-08-16*
 - [Ivan Vendrov](https://www.vendrov.ai/) `Tech` *2024-08-16*
 - [qblog](https://qtnx.ai/) `Tech` *2024-08-16*
-- [Ryan Moulton's articles](https://moultano.wordpress.com/) `Tech` *2024-08-16*
+- [the singularity is nearer](https://geohot.github.io/blog/) `Tech` *2024-08-16*
 - [goblin's page](https://goblinodds.com/) `Tech` *2024-08-16*
-- [YouSim: Explore the Multiverse of Identity](https://blog.plasticlabs.ai/blog/YouSim;-Explore-The-Multiverse-of-Identity) `Tech` *2024-08-16*
-- [bleeps and bloops](https://www.bleepybloops.com/) `Tech` *2024-08-16*
-- [Duarte’s Blog | A blog about technology, society, and philosophy.](https://www.santiago-martins.com/) `Tech` *2024-08-16*
-- [Construction Physics - Nuclear Policy](https://www.construction-physics.com/p/the-shape-of-nuclear-policy) `Reads` *2024-08-16*
-- [Understanding the Security Challenges in Event Lighting · DillonBaird.io](https://dillonbaird.io/articles/exploitingdmx/) `Reads` *2024-08-16*
+- [The Star](https://sites.uni.edu/morgans/astro/course/TheStar.pdf) `Reads` *2024-08-16*
+- [localroger.com/k5host/casodycs.html](https://localroger.com/k5host/casodycs.html) `Reads` *2024-08-16*
+- [The Backrooms of the Internet Archive](https://blog.archive.org/2024/06/01/the-backrooms-of-the-internet-archive/) `Reads` *2024-08-16*
 - [Watch It Burn - The Atavist Magazine](https://magazine.atavist.com/watch-it-burn-france-europe-carbon-fraud-scam-vat-betrayal/) `Reads` *2024-08-16*
+- [FAAS hiring scandal | Tracing Woodgrains](https://www.tracingwoodgrains.com/p/the-faas-hiring-scandal-a-quick-overview) `Reads` *2024-08-16*
 - [h-264 is magic](https://sidbala.com/h-264-is-magic/) `Reads` *2024-08-16*
+- [Moore's Law for Everything](https://moores.samaltman.com/) `Reads` *2024-08-16*
+- [Understanding the Security Challenges in Event Lighting · DillonBaird.io](https://dillonbaird.io/articles/exploitingdmx/) `Reads` *2024-08-16*
 - [UTF-8 Everywhere](https://utf8everywhere.org/) `Reads` *2024-08-16*
 - [Econlib - Top 40 Things I Learned](https://www.econlib.org/archives/2011/04/top_40_things_i.html) `Reads` *2024-08-16*
-- [Moore's Law for Everything](https://moores.samaltman.com/) `Reads` *2024-08-16*
-- [Richard Hanania's Substack - Vaccines and the Tightrope of Progress](https://www.richardhanania.com/p/vaccines-and-the-tightrope-of-progress) `Reads` *2024-08-16*
+- [The Cold Takes - Most Important Century](https://www.cold-takes.com/most-important-century/) `Reads` *2024-08-16*
+- [Neural network training makes beautiful fractals | Jascha’s blog](https://sohl-dickstein.github.io/2024/02/12/fractal.html) `Reads` *2024-08-16*
 - [The Manga Guide to Linear Algebra](https://web.math.ucsb.edu/~jerryluo8/teaching/Fall2018-4A/The%20Manga%20Guide%20to%20Linear%20Algebra.pdf) `Reads` *2024-08-16*
 - [20 Years Later, the Y2K bug seems like a joke. That's because those behind the scenes then took it seriously | TIME](https://time.com/5752129/y2k-bug-history/) `Reads` *2024-08-16*
-- [The Star](https://sites.uni.edu/morgans/astro/course/TheStar.pdf) `Reads` *2024-08-16*
-- [There is way too much serendipity — LessWrong](https://www.lesswrong.com/posts/oA23zoEjPnzqfHiCt/there-is-way-too-much-serendipity) `Reads` *2024-08-16*
-- [The Machine Stops - S.F story](https://www.cs.ucdavis.edu/~koehl/Teaching/ECS188/PDF_files/Machine_stops.pdf) `Reads` *2024-08-16*
-- [Calvin and Hobbes at Martijn's](https://web.mit.edu/jmorzins/www/C-H-speech.html) `Reads` *2024-08-16*
-- [Shtetl-Optimized » Blog Archive » Five Worlds of AI (a joint post with Boaz Barak)](https://scottaaronson.blog/?p=7266) `Reads` *2024-08-16*
-- [Ethiopia's Economy in the Modern Day](https://yawboadu.substack.com/p/ethiopias-economy-in-the-modern-day) `Reads` *2024-08-16*
-- [The "Anarcho-Liberal" - Dissent Magazine](https://www.dissentmagazine.org/blog/the-anarcho-liberal/) `Reads` *2024-08-16*
-- [Will the growing deer prion epidemic spread to humans? Why not? | Eukaryote](https://eukaryotewritesblog.com/2023/06/24/chronic-wasting-disease/) `Reads` *2024-08-16*
-- [The Objectivist Ethics](https://courses.aynrand.org/works/the-objectivist-ethics/) `Reads` *2024-08-16*
-- [The Second Best - Ninety-Five Theses on AI](https://www.secondbest.ca/p/ninety-five-theses-on-ai) `Reads` *2024-08-16*
-- [Book Review of 1491: NEW REVELATIONS OF THE AMERICAS BEFORE COLUMBUS by Charles C. Mann (2005) – The Chaostician](https://thechaostician.com/book-review-of-1491-new-revelations-of-the-americas-before-columbus/) `Reads` *2024-08-16*
-- [Monolith! - by Venkatesh Rao](https://studio.ribbonfarm.com/p/monolith) `Reads` *2024-08-16*
-- [The Seeds of Science - Geoengineering Now](https://www.theseedsofscience.pub/p/geoengineering-now) `Reads` *2024-08-16*
-- [The Learning System | Henrik Karlsson's Substack](https://www.henrikkarlsson.xyz/p/learningsystem) `Reads` *2024-08-16*
-- [The Interpreter | The New Yorker](https://www.newyorker.com/magazine/2007/04/16/the-interpreter-2) `Reads` *2024-08-16*
-- [WO\_Methbot\_Operation\_WP.pdf](https://cdn2.hubspot.net/hubfs/3400937/Resources/WO_Methbot_Operation_WP.pdf) `Reads` *2024-08-16*
-- [Notes on Notes - A Money Montage](https://www.militantesthetix.co.uk/money.html) `Reads` *2024-08-16*
-- [Chesterton's Fence](https://fs.blog/chestertons-fence/) `Reads` *2024-08-16*
-- [web.mit.edu/krugman/www/ricardo.htm](https://web.mit.edu/krugman/www/ricardo.htm) `Reads` *2024-08-16*
-- [Why Do East Asian Firms Value Drinking?](https://www.ggd.world/p/why-do-east-asian-firms-value-drinking) `Reads` *2024-08-16*
+- [Construction Physics - Nuclear Policy](https://www.construction-physics.com/p/the-shape-of-nuclear-policy) `Reads` *2024-08-16*
+- [Construction Physics - Why Is It So Hard to Build an Airport](https://www.construction-physics.com/p/why-is-it-so-hard-to-build-an-airport) `Reads` *2024-08-16*
+- [Richard Hanania's Substack - Vaccines and the Tightrope of Progress](https://www.richardhanania.com/p/vaccines-and-the-tightrope-of-progress) `Reads` *2024-08-16*
 - [The Anti-Reactionary FAQ | Slate Star Codex](https://slatestarcodex.com/2013/10/20/the-anti-reactionary-faq/) `Reads` *2024-08-16*
-- [Getting the World Record in HATETRIS](https://hallofdreams.org/posts/hatetris/) `Reads` *2024-08-16*
-- [The Anarchist Library - Hello from the Wired](https://theanarchistlibrary.org/library/n1x-hello-from-the-wired) `Reads` *2024-08-16*
-- [Gin, Television, and Social Surplus](https://gist.github.com/jm3/6724931) `Reads` *2024-08-16*
-- [Exit the Supersensorium - The Seeds of Science](https://www.theseedsofscience.pub/p/exit-the-supersensorium) `Reads` *2024-08-16*
-- [The Post-Individual](https://www.ystrickler.com/thepostindividual/) `Reads` *2024-08-16*
-- [General Intelligence (2024) – Non\_Interactive](https://nonint.com/2024/06/03/general-intelligence-2024/) `Reads` *2024-08-16*
+- [Chesterton's Fence](https://fs.blog/chestertons-fence/) `Reads` *2024-08-16*
+- [Why Do East Asian Firms Value Drinking?](https://www.ggd.world/p/why-do-east-asian-firms-value-drinking) `Reads` *2024-08-16*
 - [On the random origin of Merit - Ax’s Substack](https://axganto.substack.com/p/on-the-random-origin-of-merit) `Reads` *2024-08-16*
 - [Hacking a Virtual Power Plant | rya.nc](https://rya.nc/vpp-hack.html) `Reads` *2024-08-16*
-- [Construction Physics - Why Is It So Hard to Build an Airport](https://www.construction-physics.com/p/why-is-it-so-hard-to-build-an-airport) `Reads` *2024-08-16*
-- [The Intellectual Yet Idiot](https://medium.com/incerto/the-intellectual-yet-idiot-13211e2d0577) `Reads` *2024-08-16*
-- [Wood From Eden - The Congo Wars Revisited](https://woodfromeden.substack.com/p/the-congo-wars-revisited) `Reads` *2024-08-16*
-- [Fortress of Doors - Four Magic Words](https://www.fortressofdoors.com/four-magic-words/) `Reads` *2024-08-16*
-- [How a science fiction obsession led me to psychological war • Buttondown](https://buttondown.email/thehypothesis/archive/how-a-science-fiction-obsession-led-me-to/) `Reads` *2024-08-16*
-- [DNA/How to Stop Worrying and Learn to Love the Internet](https://douglasadams.com/dna/19990901-00-a.html) `Reads` *2024-08-16*
-- [A Cognitive Discontinuity.](https://karpathy.github.io/2015/11/14/ai/) `Reads` *2024-08-16*
-- [Jonn's Substack - A Definitive and Objective Ranking of Train Lines](https://jonn.substack.com/p/a-definitive-and-objective-ranking) `Reads` *2024-08-16*
-- [Full text of "The Garden Of Forking Paths Jorge Luis Borges 1941"](https://archive.org/stream/TheGardenOfForkingPathsJorgeLuisBorges1941/The-Garden-of-Forking-Paths-Jorge-Luis-Borges-1941_djvu.txt) `Reads` *2024-08-16*
-- [communication is lossy - @visakanv's blog](https://www.visakanv.com/blog/communication-is-lossy/) `Reads` *2024-08-16*
-- [Fermat's Library | Cargo Cult Science](https://fermatslibrary.com/s/cargo-cult-science) `Reads` *2024-08-16*
-- [Neural network training makes beautiful fractals | Jascha’s blog](https://sohl-dickstein.github.io/2024/02/12/fractal.html) `Reads` *2024-08-16*
-- [The Cold Takes - Most Important Century](https://www.cold-takes.com/most-important-century/) `Reads` *2024-08-16*
-- [Escaping High School - by BLAP - Skunk Ledger](https://skunkledger.substack.com/p/escaping-high-school) `Reads` *2024-08-16*
-- [The Backrooms of the Internet Archive](https://blog.archive.org/2024/06/01/the-backrooms-of-the-internet-archive/) `Reads` *2024-08-16*
-- [FAAS hiring scandal | Tracing Woodgrains](https://www.tracingwoodgrains.com/p/the-faas-hiring-scandal-a-quick-overview) `Reads` *2024-08-16*
+- [WO\_Methbot\_Operation\_WP.pdf](https://cdn2.hubspot.net/hubfs/3400937/Resources/WO_Methbot_Operation_WP.pdf) `Reads` *2024-08-16*
+- [web.mit.edu/krugman/www/ricardo.htm](https://web.mit.edu/krugman/www/ricardo.htm) `Reads` *2024-08-16*
+- [The Learning System | Henrik Karlsson's Substack](https://www.henrikkarlsson.xyz/p/learningsystem) `Reads` *2024-08-16*
+- [General Intelligence (2024) – Non\_Interactive](https://nonint.com/2024/06/03/general-intelligence-2024/) `Reads` *2024-08-16*
+- [The Post-Individual](https://www.ystrickler.com/thepostindividual/) `Reads` *2024-08-16*
+- [The "Anarcho-Liberal" - Dissent Magazine](https://www.dissentmagazine.org/blog/the-anarcho-liberal/) `Reads` *2024-08-16*
+- [Will the growing deer prion epidemic spread to humans? Why not? | Eukaryote](https://eukaryotewritesblog.com/2023/06/24/chronic-wasting-disease/) `Reads` *2024-08-16*
 - [Stop Acting Like You're Famous](https://ajkprojects.com/stopactinglikeyourefamous) `Reads` *2024-08-16*
-- [localroger.com/k5host/casodycs.html](https://localroger.com/k5host/casodycs.html) `Reads` *2024-08-16*
+- [The Interpreter | The New Yorker](https://www.newyorker.com/magazine/2007/04/16/the-interpreter-2) `Reads` *2024-08-16*
+- [Monolith! - by Venkatesh Rao](https://studio.ribbonfarm.com/p/monolith) `Reads` *2024-08-16*
+- [Notes on Notes - A Money Montage](https://www.militantesthetix.co.uk/money.html) `Reads` *2024-08-16*
+- [Exit the Supersensorium - The Seeds of Science](https://www.theseedsofscience.pub/p/exit-the-supersensorium) `Reads` *2024-08-16*
+- [Book Review of 1491: NEW REVELATIONS OF THE AMERICAS BEFORE COLUMBUS by Charles C. Mann (2005) – The Chaostician](https://thechaostician.com/book-review-of-1491-new-revelations-of-the-americas-before-columbus/) `Reads` *2024-08-16*
+- [The Seeds of Science - Geoengineering Now](https://www.theseedsofscience.pub/p/geoengineering-now) `Reads` *2024-08-16*
+- [Gin, Television, and Social Surplus](https://gist.github.com/jm3/6724931) `Reads` *2024-08-16*
+- [Fermat's Library | Cargo Cult Science](https://fermatslibrary.com/s/cargo-cult-science) `Reads` *2024-08-16*
+- [Wood From Eden - The Congo Wars Revisited](https://woodfromeden.substack.com/p/the-congo-wars-revisited) `Reads` *2024-08-16*
+- [Ethiopia's Economy in the Modern Day](https://yawboadu.substack.com/p/ethiopias-economy-in-the-modern-day) `Reads` *2024-08-16*
+- [Full text of "The Garden Of Forking Paths Jorge Luis Borges 1941"](https://archive.org/stream/TheGardenOfForkingPathsJorgeLuisBorges1941/The-Garden-of-Forking-Paths-Jorge-Luis-Borges-1941_djvu.txt) `Reads` *2024-08-16*
+- [The Objectivist Ethics](https://courses.aynrand.org/works/the-objectivist-ethics/) `Reads` *2024-08-16*
+- [The Second Best - Ninety-Five Theses on AI](https://www.secondbest.ca/p/ninety-five-theses-on-ai) `Reads` *2024-08-16*
+- [The Intellectual Yet Idiot](https://medium.com/incerto/the-intellectual-yet-idiot-13211e2d0577) `Reads` *2024-08-16*
+- [Jonn's Substack - A Definitive and Objective Ranking of Train Lines](https://jonn.substack.com/p/a-definitive-and-objective-ranking) `Reads` *2024-08-16*
+- [There is way too much serendipity — LessWrong](https://www.lesswrong.com/posts/oA23zoEjPnzqfHiCt/there-is-way-too-much-serendipity) `Reads` *2024-08-16*
+- [communication is lossy - @visakanv's blog](https://www.visakanv.com/blog/communication-is-lossy/) `Reads` *2024-08-16*
+- [A Cognitive Discontinuity.](https://karpathy.github.io/2015/11/14/ai/) `Reads` *2024-08-16*
+- [Shtetl-Optimized » Blog Archive » Five Worlds of AI (a joint post with Boaz Barak)](https://scottaaronson.blog/?p=7266) `Reads` *2024-08-16*
+- [The Machine Stops - S.F story](https://www.cs.ucdavis.edu/~koehl/Teaching/ECS188/PDF_files/Machine_stops.pdf) `Reads` *2024-08-16*
+- [Calvin and Hobbes at Martijn's](https://web.mit.edu/jmorzins/www/C-H-speech.html) `Reads` *2024-08-16*
+- [How a science fiction obsession led me to psychological war • Buttondown](https://buttondown.email/thehypothesis/archive/how-a-science-fiction-obsession-led-me-to/) `Reads` *2024-08-16*
+- [Fortress of Doors - Four Magic Words](https://www.fortressofdoors.com/four-magic-words/) `Reads` *2024-08-16*
+- [DNA/How to Stop Worrying and Learn to Love the Internet](https://douglasadams.com/dna/19990901-00-a.html) `Reads` *2024-08-16*
+- [The Anarchist Library - Hello from the Wired](https://theanarchistlibrary.org/library/n1x-hello-from-the-wired) `Reads` *2024-08-16*
+- [Getting the World Record in HATETRIS](https://hallofdreams.org/posts/hatetris/) `Reads` *2024-08-16*
+- [Escaping High School - by BLAP - Skunk Ledger](https://skunkledger.substack.com/p/escaping-high-school) `Reads` *2024-08-16*
+- [Effective Accelerationism](https://effectiveaccelerationism.substack.com/p/repost-effective-accelerationism) `Ideas` *2024-08-16*
+- [Thomas Nagel - What Is It Like to Be a Bat?](https://www.sas.upenn.edu/~cavitch/pdf-library/Nagel_Bat.pdf) `Ideas` *2024-08-16*
+- [political-discourse-framework](https://discourse.shwin.co/) `Ideas` *2024-08-16*
+- [llama.ttf](https://fuglede.github.io/llama.ttf/) `Ideas` *2024-08-16*
+- [Nano-Nova Intro](http://www.fairpoint.net/~jpierce/nano-nova_intro.htm) `Ideas` *2024-08-16*
+- [Start Your Own ISP](https://startyourownisp.com/) `Ideas` *2024-08-16*
+- [Seven Secular Sermons](https://sevensecularsermons.org/) `Ideas` *2024-08-16*
+- [The Nature of Software](https://the.natureof.software/) `Ideas` *2024-08-16*
+- [jzhao.xyz](https://jzhao.xyz/) `Ideas` *2024-08-16*
+- [Just keep doing the bit | sankalp's blog](https://sankalp.bearblog.dev/just-keep-doing-the-bit-karma-yoga-edition/) `Ideas` *2024-08-16*
+- [The Arena for Accountable Predictions - Long Bets](https://longbets.org/) `Ideas` *2024-08-16*
+- [Critical Age Theory - Richard Hanania's Newsletter](https://www.richardhanania.com/p/critical-age-theory) `Ideas` *2024-08-16*
+- [The Dark Forest Theory of the Internet trilogy](https://ideaspace.metalabel.com/dark-forest-trilogy) `Ideas` *2024-08-16*
+- [WTF Happened in 1971?](https://wtfhappenedin1971.com/) `Ideas` *2024-08-16*
+- [Maybe Treating Housing as an Investment was a Colossal, Society-Shattering Mistake](https://goodreason.substack.com/p/maybe-treating-housing-as-an-investment) `Ideas` *2024-08-16*
 - [Eristics as a formal scientific theory](https://renormalize.substack.com/p/eristics-as-a-formal-scientific-theory) `Ideas` *2024-08-16*
-- [A Georgist Approach to Emissions Rights - by Paul Forrester](https://progressandpoverty.substack.com/p/a-georgist-approach-to-emissions) `Ideas` *2024-08-16*
+- [Beauty as entropic fine-tuning - by Åsmund Folkestad](https://extramediumplease.substack.com/p/beauty-as-entropic-fine-tuning) `Ideas` *2024-08-16*
 - [You're probably a eugenicist | Dissentient](https://dissentient.substack.com/p/eugenicist) `Ideas` *2024-08-16*
 - [The Most Important Scarce Resource is Legitimacy | Vitalik](https://vitalik.eth.limo/general/2021/03/23/legitimacy.html) `Ideas` *2024-08-16*
-- [Critical Age Theory - Richard Hanania's Newsletter](https://www.richardhanania.com/p/critical-age-theory) `Ideas` *2024-08-16*
-- [Maybe Treating Housing as an Investment was a Colossal, Society-Shattering Mistake](https://goodreason.substack.com/p/maybe-treating-housing-as-an-investment) `Ideas` *2024-08-16*
-- [Thomas Nagel - What Is It Like to Be a Bat?](https://www.sas.upenn.edu/~cavitch/pdf-library/Nagel_Bat.pdf) `Ideas` *2024-08-16*
-- [The Nature of Software](https://the.natureof.software/) `Ideas` *2024-08-16*
-- [Seven Secular Sermons](https://sevensecularsermons.org/) `Ideas` *2024-08-16*
-- [Start Your Own ISP](https://startyourownisp.com/) `Ideas` *2024-08-16*
-- [llama.ttf](https://fuglede.github.io/llama.ttf/) `Ideas` *2024-08-16*
-- [🇪🇺 Dear Europe, please wake up – eu/acc | Andreas Klinger](https://klinger.io/posts/eu-acc) `Ideas` *2024-08-16*
-- [Nano-Nova Intro](http://www.fairpoint.net/~jpierce/nano-nova_intro.htm) `Ideas` *2024-08-16*
-- [Beauty as entropic fine-tuning - by Åsmund Folkestad](https://extramediumplease.substack.com/p/beauty-as-entropic-fine-tuning) `Ideas` *2024-08-16*
 - [A Preliminary Theory of Sound Design | Nathan Ho](https://nathan.ho.name/posts/sound-design-theory/) `Ideas` *2024-08-16*
-- [political-discourse-framework](https://discourse.shwin.co/) `Ideas` *2024-08-16*
-- [Effective Accelerationism](https://effectiveaccelerationism.substack.com/p/repost-effective-accelerationism) `Ideas` *2024-08-16*
-- [The Dark Forest Theory of the Internet trilogy](https://ideaspace.metalabel.com/dark-forest-trilogy) `Ideas` *2024-08-16*
-- [jzhao.xyz](https://jzhao.xyz/) `Ideas` *2024-08-16*
-- [The Arena for Accountable Predictions - Long Bets](https://longbets.org/) `Ideas` *2024-08-16*
-- [WTF Happened in 1971?](https://wtfhappenedin1971.com/) `Ideas` *2024-08-16*
-- [Just keep doing the bit | sankalp's blog](https://sankalp.bearblog.dev/just-keep-doing-the-bit-karma-yoga-edition/) `Ideas` *2024-08-16*
-- [Infinite Conversation](https://infiniteconversation.com/) `Tools and Interactive Websites` *2024-08-16*
-- [Websim.ai](https://websim.ai/c/D1fDs2X5tnjRDmCIm) `Tools and Interactive Websites` *2024-08-16*
-- [infinite backrooms](https://dreams-of-an-electric-mind.webflow.io/) `Tools and Interactive Websites` *2024-08-16*
-- [Wiby.me Surprise](https://wiby.me/surprise/) `Tools and Interactive Websites` *2024-08-16*
+- [🇪🇺 Dear Europe, please wake up – eu/acc | Andreas Klinger](https://klinger.io/posts/eu-acc) `Ideas` *2024-08-16*
+- [A Georgist Approach to Emissions Rights - by Paul Forrester](https://progressandpoverty.substack.com/p/a-georgist-approach-to-emissions) `Ideas` *2024-08-16*
 - [complexity sciences map](https://www.art-sciencefactory.com/MapLegend.html) `Tools and Interactive Websites` *2024-08-16*
-- [Neal.fun - Days Since Incident](https://neal.fun/days-since-incident/) `Tools and Interactive Websites` *2024-08-16*
-- [Historia Arte (HA!)](https://historia-arte.com/) `Tools and Interactive Websites` *2024-08-16*
-- [Every Noise at Once](https://everynoise.com/engenremap.html) `Tools and Interactive Websites` *2024-08-16*
+- [Infinite Conversation](https://infiniteconversation.com/) `Tools and Interactive Websites` *2024-08-16*
 - [Feels Matrix](http://feels.matrix.surf) `Tools and Interactive Websites` *2024-08-16*
+- [Historia Arte (HA!)](https://historia-arte.com/) `Tools and Interactive Websites` *2024-08-16*
+- [The Eristics Test](https://www.eristicstest.com/) `Tools and Interactive Websites` *2024-08-16*
+- [Web Archiving Community · ArchiveBox/ArchiveBox Wiki · GitHub](https://github.com/ArchiveBox/ArchiveBox/wiki/Web-Archiving-Community) `Tools and Interactive Websites` *2024-08-16*
+- [infinite backrooms](https://dreams-of-an-electric-mind.webflow.io/) `Tools and Interactive Websites` *2024-08-16*
+- [Oimo.io - Life](https://oimo.io/works/life/) `Tools and Interactive Websites` *2024-08-16*
+- [Neal.fun - Days Since Incident](https://neal.fun/days-since-incident/) `Tools and Interactive Websites` *2024-08-16*
+- [Wiby.me Surprise](https://wiby.me/surprise/) `Tools and Interactive Websites` *2024-08-16*
+- [Websim.ai](https://websim.ai/c/D1fDs2X5tnjRDmCIm) `Tools and Interactive Websites` *2024-08-16*
+- [Periodic Table of Tools](https://periodictableoftools.com/index.html) `Tools and Interactive Websites` *2024-08-16*
+- [GOAT - Greatest Economist of All Time](https://goatgreatesteconomistofalltime.ai/en/chat) `Tools and Interactive Websites` *2024-08-16*
 - [Music-Map](https://www.music-map.com/) `Tools and Interactive Websites` *2024-08-16*
+- [Every Noise at Once](https://everynoise.com/engenremap.html) `Tools and Interactive Websites` *2024-08-16*
+- [Gnod](https://www.gnod.com/) `Tools and Interactive Websites` *2024-08-16*
 - [Ishkur's Guide to Electronic Music](https://music.ishkur.com/#) `Tools and Interactive Websites` *2024-08-16*
 - [Our World in Data](https://ourworldindata.org/) `Tools and Interactive Websites` *2024-08-16*
-- [GOAT - Greatest Economist of All Time](https://goatgreatesteconomistofalltime.ai/en/chat) `Tools and Interactive Websites` *2024-08-16*
-- [Periodic Table of Tools](https://periodictableoftools.com/index.html) `Tools and Interactive Websites` *2024-08-16*
-- [Web Archiving Community · ArchiveBox/ArchiveBox Wiki · GitHub](https://github.com/ArchiveBox/ArchiveBox/wiki/Web-Archiving-Community) `Tools and Interactive Websites` *2024-08-16*
-- [The Eristics Test](https://www.eristicstest.com/) `Tools and Interactive Websites` *2024-08-16*
-- [Oimo.io - Life](https://oimo.io/works/life/) `Tools and Interactive Websites` *2024-08-16*
 - [Glyphdrawing.club](https://glyphdrawing.club/) `Tools and Interactive Websites` *2024-08-16*
-- [Gnod](https://www.gnod.com/) `Tools and Interactive Websites` *2024-08-16*
 - [YouSim](https://yousim.ai/share?code=gAAAAABmv-ZWJOIriSuaBsYdpoj_5xGWcpF0FSdsNBmdkbqfYTfkNAgPTaW7ZzNNXjZhlcVQTvyX87B3L2IOAPHAL6MejGxh-h9_gxothsoM088jOqqWGdakBFOKEVKCPhJvvarzETBV_xnpr7ALBFexUsNMyClnYYW93FbtJq2LKDVvnXPnvQY=) `Tools and Interactive Websites` *2024-08-16*
 - [Conversations with a Deity](https://www.godsbeacon.com/) `Weird` *2024-08-16*
-- [The parasite pill...](https://drive.google.com/file/d/1y4eqjFfIbThAfqMXFoRc1yYHbKmLIK7P/view) `Weird` *2024-08-16*
-- [Tim's paranormal site](https://sites.google.com/view/timsparanormalsite) `Weird` *2024-08-16*
-- [aether.gay](https://aether.gay/) `Weird` *2024-08-16*
-- [Wayback Machine](https://web.archive.org/web/20230301051920/https://josephcantrell.org/secret-journal-wall-trump-card-v2/Joseph%20Cantrell-alias.txt) `Weird` *2024-08-16*
-- [Black Factory](https://theblackfactory.com/overview.html) `Weird` *2024-08-16*
 - [Associative Music](http://associativemusic.com/) `Weird` *2024-08-16*
+- [Black Factory](https://theblackfactory.com/overview.html) `Weird` *2024-08-16*
 - [yugoslavia.best](https://yugoslavia.best/) `Weird` *2024-08-16*
+- [aether.gay](https://aether.gay/) `Weird` *2024-08-16*
+- [Tim's paranormal site](https://sites.google.com/view/timsparanormalsite) `Weird` *2024-08-16*
 - [Great Pyramid at Giza as nuclear plants](https://web.archive.org/web/20140702063623/http://nuclearpyramid.com/great_pyramid.php) `Weird` *2024-08-16*
-- [T E X T F I L E S](http://www.textfiles.com/wdirectory.html) `Museums - Indexers` *2024-08-16*
-- [marginalia.nu](https://www.marginalia.nu/) `Museums - Indexers` *2024-08-16*
+- [The parasite pill...](https://drive.google.com/file/d/1y4eqjFfIbThAfqMXFoRc1yYHbKmLIK7P/view) `Weird` *2024-08-16*
+- [Wayback Machine](https://web.archive.org/web/20230301051920/https://josephcantrell.org/secret-journal-wall-trump-card-v2/Joseph%20Cantrell-alias.txt) `Weird` *2024-08-16*
+- [sites with a /now page](https://nownownow.com) `Museums - Indexers` *2024-08-16*
 - [Tetragrammaton](https://www.tetragrammaton.com/) `Museums - Indexers` *2024-08-16*
-- [The Pirate Bay Proxy](https://thepiratebayproxy.github.io/) `Museums - Indexers` *2024-08-16*
-- [Death Grips Archive](https://archive.org/details/@goodfriendswholovetoheadline) `Museums - Indexers` *2024-08-16*
 - [Vasulka.org](https://www.vasulka.org/) `Museums - Indexers` *2024-08-16*
+- [T E X T F I L E S](http://www.textfiles.com/wdirectory.html) `Museums - Indexers` *2024-08-16*
+- [Death Grips Archive](https://archive.org/details/@goodfriendswholovetoheadline) `Museums - Indexers` *2024-08-16*
+- [Text Mode](https://text-mode.org/) `Museums - Indexers` *2024-08-16*
+- [Dark Firepit - Videos of All Time](https://dark-firepit.cloud/videos-of-all-time/) `Museums - Indexers` *2024-08-16*
 - [Computer Art 50s and 60s](https://www.amygoodchild.com/blog/computer-art-50s-and-60s) `Museums - Indexers` *2024-08-16*
 - [Rhizome Anthology](https://anthology.rhizome.org/) `Museums - Indexers` *2024-08-16*
-- [Dark Firepit - Videos of All Time](https://dark-firepit.cloud/videos-of-all-time/) `Museums - Indexers` *2024-08-16*
-- [LOW TECH WEBRING DIRECTORY](https://emreed.net/LowTech_Directory) `Museums - Indexers` *2024-08-16*
-- [Fermats Library - Annotated Papers](https://fermatslibrary.com/) `Museums - Indexers` *2024-08-16*
-- [Fairpoint Site Map](http://www.fairpoint.net/~jpierce/site_map.htm) `Museums - Indexers` *2024-08-16*
-- [sites with a /now page](https://nownownow.com) `Museums - Indexers` *2024-08-16*
-- [Ilya 30u30](https://arc.net/folder/D0472A20-9C20-4D3F-B145-D2865C0A9FEE) `Museums - Indexers` *2024-08-16*
-- [UsenetArchives.com](https://www.usenetarchives.com/index.php) `Museums - Indexers` *2024-08-16*
-- [Wiby.me](https://wiby.me/) `Museums - Indexers` *2024-08-16*
-- [Glyph Drawing Club Blog](https://blog.glyphdrawing.club/) `Museums - Indexers` *2024-08-16*
 - [Joanie 4 Jackie](https://www.joanie4jackie.com/) `Museums - Indexers` *2024-08-16*
 - [Polcompball Wiki](https://polcompball.wiki/wiki/Main_Page) `Museums - Indexers` *2024-08-16*
-- [Text Mode](https://text-mode.org/) `Museums - Indexers` *2024-08-16*
+- [Glyph Drawing Club Blog](https://blog.glyphdrawing.club/) `Museums - Indexers` *2024-08-16*
+- [Wiby.me](https://wiby.me/) `Museums - Indexers` *2024-08-16*
+- [The Pirate Bay Proxy](https://thepiratebayproxy.github.io/) `Museums - Indexers` *2024-08-16*
+- [Fermats Library - Annotated Papers](https://fermatslibrary.com/) `Museums - Indexers` *2024-08-16*
+- [UsenetArchives.com](https://www.usenetarchives.com/index.php) `Museums - Indexers` *2024-08-16*
+- [marginalia.nu](https://www.marginalia.nu/) `Museums - Indexers` *2024-08-16*
+- [Fairpoint Site Map](http://www.fairpoint.net/~jpierce/site_map.htm) `Museums - Indexers` *2024-08-16*
+- [LOW TECH WEBRING DIRECTORY](https://emreed.net/LowTech_Directory) `Museums - Indexers` *2024-08-16*
+- [Ilya 30u30](https://arc.net/folder/D0472A20-9C20-4D3F-B145-D2865C0A9FEE) `Museums - Indexers` *2024-08-16*
 - [Things you're allowed to do](https://milan.cvitkovic.net/writing/things_youre_allowed_to_do) `Museums - Indexers` *2024-08-16*
-- [NEW MODELS 2024®](https://newmodels.io/) `Collectives and Magazines` *2024-08-16*
-- [0xsalon](https://0xsalon.pubpub.org/) `Collectives and Magazines` *2024-08-16*
-- [Ccru- cybernetic culture research unit](http://www.ccru.net/index.htm) `Collectives and Magazines` *2024-08-16*
-- [The New Criterion](https://newcriterion.com) `Collectives and Magazines` *2024-08-16*
-- [Midnight Pub](https://midnight.pub/) `Collectives and Magazines` *2024-08-16*
-- [Palladium Magazine](https://www.palladiummag.com/) `Collectives and Magazines` *2024-08-16*
-- [TPOT](https://www.lesswrong.com/posts/rtM3jFaoQn3eoAiPh/explaining-the-twitter-postrat-scene) `Collectives and Magazines` *2024-08-16*
-- [militantesthetix](https://www.militantesthetix.co.uk/mehome1.htm) `Collectives and Magazines` *2024-08-16*
-- [Scene Review: CCCRU (Most Based) - by Peter N Limberg](https://lessfoolish.substack.com/p/scene-review-cccru-most-based) `Collectives and Magazines` *2024-08-16*
+- [Agorism in the 21st Century](https://agorist.xyz/) `Collectives and Magazines` *2024-08-16*
+- [reincantamento](https://reincantamento.xyz/) `Collectives and Magazines` *2024-08-16*
 - [dark-firepit](https://dark-firepit.cloud/) `Collectives and Magazines` *2024-08-16*
-- [Lucid Monday](https://www.lucidmonday.com/) `Collectives and Magazines` *2024-08-16*
+- [..:: EnFlujo ::..](https://enflujo.com/) `Collectives and Magazines` *2024-08-16*
+- [Ccru- cybernetic culture research unit](http://www.ccru.net/index.htm) `Collectives and Magazines` *2024-08-16*
+- [Scene Review: CCCRU (Most Based) - by Peter N Limberg](https://lessfoolish.substack.com/p/scene-review-cccru-most-based) `Collectives and Magazines` *2024-08-16*
+- [TPOT](https://www.lesswrong.com/posts/rtM3jFaoQn3eoAiPh/explaining-the-twitter-postrat-scene) `Collectives and Magazines` *2024-08-16*
 - [Scene.org](https://scene.org/) `Collectives and Magazines` *2024-08-16*
 - [Asterisk](https://asteriskmag.com/) `Collectives and Magazines` *2024-08-16*
 - [100 Rabbits](https://100r.co/site/home.html) `Collectives and Magazines` *2024-08-16*
-- [..:: EnFlujo ::..](https://enflujo.com/) `Collectives and Magazines` *2024-08-16*
-- [reincantamento](https://reincantamento.xyz/) `Collectives and Magazines` *2024-08-16*
-- [Agorism in the 21st Century](https://agorist.xyz/) `Collectives and Magazines` *2024-08-16*
+- [Lucid Monday](https://www.lucidmonday.com/) `Collectives and Magazines` *2024-08-16*
+- [militantesthetix](https://www.militantesthetix.co.uk/mehome1.htm) `Collectives and Magazines` *2024-08-16*
+- [0xsalon](https://0xsalon.pubpub.org/) `Collectives and Magazines` *2024-08-16*
+- [The New Criterion](https://newcriterion.com) `Collectives and Magazines` *2024-08-16*
+- [Midnight Pub](https://midnight.pub/) `Collectives and Magazines` *2024-08-16*
+- [Palladium Magazine](https://www.palladiummag.com/) `Collectives and Magazines` *2024-08-16*
+- [NEW MODELS 2024®](https://newmodels.io/) `Collectives and Magazines` *2024-08-16*
