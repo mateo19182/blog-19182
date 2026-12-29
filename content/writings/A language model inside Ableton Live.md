@@ -189,7 +189,7 @@ It learned from 20,000 digits, seeing each one only once, and then took a test w
 
 That's 49 minutes of audio, and it took Live about 2 hours to export. It's not a great score for MNIST (any decent network goes over 98%), but this one is tiny, sees every digit once and is made of reverbs.
 
-It took three tries. In the first one it was learning perfectly until digit 11,861, and then went back to guessing. The second went silent after 1,815. Turns out that if you export before Live has finished reading a file, the part it's missing is just silence, with no warning. And without the clock, nothing in the set knows when to do anything. The fix was to wait 20 minutes before clicking export.
+It took three tries. In the first one it was learning perfectly until digit 11,861, and then went back to guessing. The second went silent after 1,815. The most likely reason is that we were exporting too early: if Live hasn't finished reading a file, the part it's missing is just silence, with no warning. And without the clock, nothing in the set knows when to do anything. For the third one we waited until everything was loaded, and it had no gaps.
 
 ## Who built this
 
