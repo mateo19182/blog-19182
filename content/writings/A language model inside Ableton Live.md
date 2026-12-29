@@ -162,7 +162,7 @@ The task is the classic one, [MNIST](https://en.wikipedia.org/wiki/MNIST_databas
 - The learning rate is an automation lane going down.
 - The error is a track, so you can hear it learn: it gets quieter.
 
-These are 6 seconds near the start, and then 6 seconds after 11,000 digits:
+These are its first 6 seconds, and then 6 seconds after almost 20,000 digits:
 
 <audio controls preload="none" src="/data/ableton/mnist-error.webm"></audio>
 
@@ -183,13 +183,13 @@ Live also tries to help you here. When a track is silent it puts its effects to 
 
 </details>
 
-In a short test of 300 digits it did the same as our simulation, with 99.3% of the guesses identical. Then we let it run for 20,000 and this happened:
+It learned from 20,000 digits, seeing each one only once, and then took a test with 2,000 it had never seen. It got **90.65%** right! The same network in numpy gets 90.35%, so they're basically tied, and they give the same answer 97% of the time.
 
-![Accuracy while learning. Live follows the numpy version closely, until it doesn't](/data/ableton/mnist-live-light.svg "wide")
+![Accuracy while learning. Live and numpy are almost the same line](/data/ableton/mnist-live-light.svg "wide")
 
-It was doing great, 91% over its last few thousand digits (the same as numpy), and then at number 11,861 Live stopped playing the clock, a 563 MB file. Without a clock nothing knows when to do anything, so it went back to guessing. It also slept through some of the first 600, that's why the orange line starts late.
+That's 49 minutes of audio, and it took Live about 2 hours to export. It's not a great score for MNIST (any decent network goes over 98%), but this one is tiny, sees every digit once and is made of reverbs.
 
-**[PENDING: no valid final score yet. A second run also went silent, around digit 1,815, probably because the export started before Live had finished loading the clips. Once a full run works, its accuracy on 2,000 digits it has never seen goes here, the figure gets replaced, and the paragraph above gets the confirmed cause. The numpy version gets 90.3%.]**
+It took three tries. In the first one it was learning perfectly until digit 11,861, and then went back to guessing. The second went silent after 1,815. Turns out that if you export before Live has finished reading a file, the part it's missing is just silence, with no warning. And without the clock, nothing in the set knows when to do anything. The fix was to wait 20 minutes before clicking export.
 
 ## Who built this
 
