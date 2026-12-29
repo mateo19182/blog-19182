@@ -1,6 +1,6 @@
 ---
-title: A language model inside Ableton Live
-summary: A small transformer that writes stories using only Ableton's stock reverbs and saturators, and a second set that learns to read digits.
+title: Inference (and training) in Ableton
+summary: Using only Ableton's stock audio effects, we can create most of the primitives for ML work.
 date: 2026-12-29
 tags:
   - ai
@@ -9,7 +9,9 @@ tags:
 draft: true
 ---
 
-A while ago someone put [a language model inside a font](https://fuglede.github.io/llama.ttf/). You type in a text editor, and the font itself writes the rest of the story. Then yesterday I saw [this post](https://x.com/divagr1925/status/2137576973618872464) of another one running inside an mp4, where the glitches you see on the video are the actual attention calculations. I love this kind of stuff, there's no reason for it to exist and it teaches you a lot about both things at once.
+A while ago someone put [a language model inside a font](https://fuglede.github.io/llama.ttf/). I remember being really impressed, and when I saw [this post](https://x.com/divagr1925/status/2137576973618872464) of another one running inside an mp4, I immediately got to work on finding the weirdest place you can run a LM on.
+
+some other examples, svgs, etc
 
 I spend a lot of hours in [Ableton Live](https://www.ableton.com/en/live/), so the obvious question was: can it run there?
 
