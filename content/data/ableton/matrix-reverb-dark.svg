@@ -1,0 +1,3111 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="455.767886pt" height="375.324pt" viewBox="0 0 455.767886 375.324" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-29T16:22:01.399765</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 375.324 
+L 455.767886 375.324 
+L 455.767886 0 
+L 0 0 
+L 0 375.324 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 5.509363 84.38 
+L 451.909363 84.38 
+L 451.909363 21.66 
+L 5.509363 21.66 
+L 5.509363 84.38 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 6.898935 57.99844 
+L 7.593721 57.99844 
+L 7.593721 53.214027 
+L 6.898935 53.214027 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 7.767418 57.99844 
+L 8.462204 57.99844 
+L 8.462204 81.529091 
+L 7.767418 81.529091 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 8.6359 57.99844 
+L 9.330686 57.99844 
+L 9.330686 65.223868 
+L 8.6359 65.223868 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 9.504383 57.99844 
+L 10.199169 57.99844 
+L 10.199169 46.450668 
+L 9.504383 46.450668 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 10.372865 57.99844 
+L 11.067651 57.99844 
+L 11.067651 48.962095 
+L 10.372865 48.962095 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 11.241348 57.99844 
+L 11.936134 57.99844 
+L 11.936134 47.650723 
+L 11.241348 47.650723 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 12.10983 57.99844 
+L 12.804616 57.99844 
+L 12.804616 74.933369 
+L 12.10983 74.933369 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 12.978313 57.99844 
+L 13.673099 57.99844 
+L 13.673099 51.898839 
+L 12.978313 51.898839 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 13.846795 57.99844 
+L 14.541581 57.99844 
+L 14.541581 52.307334 
+L 13.846795 52.307334 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 14.715278 57.99844 
+L 15.410064 57.99844 
+L 15.410064 60.229325 
+L 14.715278 60.229325 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 15.58376 57.99844 
+L 16.278546 57.99844 
+L 16.278546 58.368496 
+L 15.58376 58.368496 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 16.452243 57.99844 
+L 17.147029 57.99844 
+L 17.147029 49.582532 
+L 16.452243 49.582532 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 17.320725 57.99844 
+L 18.015511 57.99844 
+L 18.015511 64.923111 
+L 17.320725 64.923111 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 18.189208 57.99844 
+L 18.883993 57.99844 
+L 18.883993 47.008047 
+L 18.189208 47.008047 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 19.05769 57.99844 
+L 19.752476 57.99844 
+L 19.752476 66.33182 
+L 19.05769 66.33182 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 19.926172 57.99844 
+L 20.620958 57.99844 
+L 20.620958 75.291128 
+L 19.926172 75.291128 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 20.794655 57.99844 
+L 21.489441 57.99844 
+L 21.489441 66.029613 
+L 20.794655 66.029613 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 21.663137 57.99844 
+L 22.357923 57.99844 
+L 22.357923 54.613733 
+L 21.663137 54.613733 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 22.53162 57.99844 
+L 23.226406 57.99844 
+L 23.226406 45.617771 
+L 22.53162 45.617771 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 23.400102 57.99844 
+L 24.094888 57.99844 
+L 24.094888 51.356789 
+L 23.400102 51.356789 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 24.268585 57.99844 
+L 24.963371 57.99844 
+L 24.963371 50.127036 
+L 24.268585 50.127036 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 25.137067 57.99844 
+L 25.831853 57.99844 
+L 25.831853 39.622802 
+L 25.137067 39.622802 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 26.00555 57.99844 
+L 26.700336 57.99844 
+L 26.700336 68.562149 
+L 26.00555 68.562149 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 26.874032 57.99844 
+L 27.568818 57.99844 
+L 27.568818 42.713122 
+L 26.874032 42.713122 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 27.742515 57.99844 
+L 28.437301 57.99844 
+L 28.437301 48.6109 
+L 27.742515 48.6109 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 28.610997 57.99844 
+L 29.305783 57.99844 
+L 29.305783 61.03533 
+L 28.610997 61.03533 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 29.47948 57.99844 
+L 30.174266 57.99844 
+L 30.174266 57.659683 
+L 29.47948 57.659683 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 30.347962 57.99844 
+L 31.042748 57.99844 
+L 31.042748 43.873199 
+L 30.347962 43.873199 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 31.216445 57.99844 
+L 31.911231 57.99844 
+L 31.911231 59.574852 
+L 31.216445 59.574852 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 32.084927 57.99844 
+L 32.779713 57.99844 
+L 32.779713 34.526631 
+L 32.084927 34.526631 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 32.95341 57.99844 
+L 33.648196 57.99844 
+L 33.648196 74.817786 
+L 32.95341 74.817786 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 33.821892 57.99844 
+L 34.516678 57.99844 
+L 34.516678 44.359325 
+L 33.821892 44.359325 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 34.690375 57.99844 
+L 35.385161 57.99844 
+L 35.385161 61.050241 
+L 34.690375 61.050241 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 35.558857 57.99844 
+L 36.253643 57.99844 
+L 36.253643 78.898123 
+L 35.558857 78.898123 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 36.42734 57.99844 
+L 37.122126 57.99844 
+L 37.122126 56.869259 
+L 36.42734 56.869259 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 37.295822 57.99844 
+L 37.990608 57.99844 
+L 37.990608 62.753612 
+L 37.295822 62.753612 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 38.164305 57.99844 
+L 38.859091 57.99844 
+L 38.859091 72.602596 
+L 38.164305 72.602596 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 39.032787 57.99844 
+L 39.727573 57.99844 
+L 39.727573 55.138047 
+L 39.032787 55.138047 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 39.90127 57.99844 
+L 40.596056 57.99844 
+L 40.596056 28.721662 
+L 39.90127 28.721662 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 40.769752 57.99844 
+L 41.464538 57.99844 
+L 41.464538 74.477656 
+L 40.769752 74.477656 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 41.638235 57.99844 
+L 42.333021 57.99844 
+L 42.333021 64.087438 
+L 41.638235 64.087438 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 42.506717 57.99844 
+L 43.201503 57.99844 
+L 43.201503 80.34156 
+L 42.506717 80.34156 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 43.3752 57.99844 
+L 44.069986 57.99844 
+L 44.069986 56.631222 
+L 43.3752 56.631222 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 44.243682 57.99844 
+L 44.938468 57.99844 
+L 44.938468 70.260716 
+L 44.243682 70.260716 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 45.112165 57.99844 
+L 45.806951 57.99844 
+L 45.806951 42.657458 
+L 45.112165 42.657458 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_48">
+    <path d="M 45.980647 57.99844 
+L 46.675433 57.99844 
+L 46.675433 36.45108 
+L 45.980647 36.45108 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_49">
+    <path d="M 46.84913 57.99844 
+L 47.543916 57.99844 
+L 47.543916 60.776981 
+L 46.84913 60.776981 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_50">
+    <path d="M 47.717612 57.99844 
+L 48.412398 57.99844 
+L 48.412398 75.963329 
+L 47.717612 75.963329 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 48.586095 57.99844 
+L 49.280881 57.99844 
+L 49.280881 67.597611 
+L 48.586095 67.597611 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_52">
+    <path d="M 49.454577 57.99844 
+L 50.149363 57.99844 
+L 50.149363 47.244961 
+L 49.454577 47.244961 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_53">
+    <path d="M 50.32306 57.99844 
+L 51.017846 57.99844 
+L 51.017846 81.417408 
+L 50.32306 81.417408 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_54">
+    <path d="M 51.191542 57.99844 
+L 51.886328 57.99844 
+L 51.886328 41.143707 
+L 51.191542 41.143707 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_55">
+    <path d="M 52.060025 57.99844 
+L 52.754811 57.99844 
+L 52.754811 60.345753 
+L 52.060025 60.345753 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_56">
+    <path d="M 52.928507 57.99844 
+L 53.623293 57.99844 
+L 53.623293 62.458713 
+L 52.928507 62.458713 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_57">
+    <path d="M 53.79699 57.99844 
+L 54.491776 57.99844 
+L 54.491776 47.801298 
+L 53.79699 47.801298 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_58">
+    <path d="M 54.665472 57.99844 
+L 55.360258 57.99844 
+L 55.360258 46.355502 
+L 54.665472 46.355502 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_59">
+    <path d="M 55.533955 57.99844 
+L 56.228741 57.99844 
+L 56.228741 54.764797 
+L 55.533955 54.764797 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_60">
+    <path d="M 56.402437 57.99844 
+L 57.097223 57.99844 
+L 57.097223 54.079416 
+L 56.402437 54.079416 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_61">
+    <path d="M 57.27092 57.99844 
+L 57.965706 57.99844 
+L 57.965706 60.611978 
+L 57.27092 60.611978 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_62">
+    <path d="M 58.139402 57.99844 
+L 58.834188 57.99844 
+L 58.834188 24.510909 
+L 58.139402 24.510909 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_63">
+    <path d="M 59.007885 57.99844 
+L 59.702671 57.99844 
+L 59.702671 55.894949 
+L 59.007885 55.894949 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_64">
+    <path d="M 59.876367 57.99844 
+L 60.571153 57.99844 
+L 60.571153 56.894816 
+L 59.876367 56.894816 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_65">
+    <path d="M 60.74485 57.99844 
+L 61.439636 57.99844 
+L 61.439636 38.838517 
+L 60.74485 38.838517 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="patch_66">
+    <path d="M 61.613332 57.99844 
+L 62.308118 57.99844 
+L 62.308118 69.903353 
+L 61.613332 69.903353 
+z
+" clip-path="url(#pc2794c0d25)" style="fill: #f5f5f5"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m9a37c0d84f" d="M 0 0 
+L 0 3.5 
+" style="stroke: #b0b0b0; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="7.246328" y="84.38" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- 0 -->
+      <g style="fill: #b0b0b0" transform="translate(3.6 102.435) scale(0.11 -0.11)">
+       <defs>
+        <path id="Geist-Regular-82" d="M 2118 -102 
+Q 1568 -102 1165 186 
+Q 762 474 541 1005 
+Q 320 1536 320 2266 
+Q 320 2995 541 3529 
+Q 762 4064 1165 4355 
+Q 1568 4646 2118 4646 
+Q 2675 4646 3078 4355 
+Q 3482 4064 3702 3533 
+Q 3923 3002 3923 2266 
+Q 3923 1536 3702 1005 
+Q 3482 474 3078 186 
+Q 2675 -102 2118 -102 
+z
+M 2118 435 
+Q 2707 435 3027 912 
+Q 3347 1389 3347 2266 
+Q 3347 2854 3203 3267 
+Q 3059 3680 2787 3894 
+Q 2515 4109 2118 4109 
+Q 1728 4109 1456 3894 
+Q 1184 3680 1040 3267 
+Q 896 2854 896 2266 
+Q 896 1389 1216 912 
+Q 1536 435 2118 435 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Geist-Regular-82"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="94.094577" y="84.38" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- 100 -->
+      <g style="fill: #b0b0b0" transform="translate(84.689577 102.435) scale(0.11 -0.11)">
+       <defs>
+        <path id="Geist-Regular-83" d="M 1203 0 
+L 1203 3366 
+L 256 3366 
+L 256 3840 
+L 640 3840 
+Q 890 3840 1040 3904 
+Q 1190 3968 1254 4121 
+Q 1318 4275 1318 4544 
+L 1754 4544 
+L 1754 0 
+L 1203 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Geist-Regular-83"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(37.40625 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(104.703125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="180.942826" y="84.38" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!-- 200 -->
+      <g style="fill: #b0b0b0" transform="translate(170.190326 102.435) scale(0.11 -0.11)">
+       <defs>
+        <path id="Geist-Regular-84" d="M 384 0 
+Q 384 480 534 867 
+Q 685 1254 1065 1606 
+Q 1446 1958 2125 2317 
+Q 2438 2483 2630 2624 
+Q 2822 2765 2912 2925 
+Q 3002 3085 3002 3315 
+Q 3002 3552 2899 3728 
+Q 2797 3904 2595 4006 
+Q 2394 4109 2093 4109 
+Q 1613 4109 1334 3859 
+Q 1056 3610 986 3149 
+L 410 3187 
+Q 486 3853 921 4249 
+Q 1357 4646 2093 4646 
+Q 2560 4646 2893 4480 
+Q 3226 4314 3402 4016 
+Q 3578 3718 3578 3328 
+Q 3578 2982 3462 2729 
+Q 3347 2477 3075 2259 
+Q 2803 2042 2330 1792 
+Q 1715 1466 1398 1133 
+Q 1082 800 1062 538 
+L 3578 538 
+L 3578 0 
+L 384 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Geist-Regular-84"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(61.90625 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(129.203125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="267.791075" y="84.38" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <!-- 300 -->
+      <g style="fill: #b0b0b0" transform="translate(257.072091 102.435) scale(0.11 -0.11)">
+       <defs>
+        <path id="Geist-Regular-85" d="M 1926 -102 
+Q 1171 -102 761 253 
+Q 352 608 320 1171 
+L 890 1210 
+Q 928 794 1213 614 
+Q 1498 435 1926 435 
+Q 2221 435 2470 515 
+Q 2720 595 2873 777 
+Q 3027 960 3027 1267 
+Q 3027 1722 2726 1933 
+Q 2426 2144 1933 2144 
+L 1574 2144 
+L 1574 2682 
+L 1933 2682 
+Q 2336 2682 2601 2842 
+Q 2867 3002 2867 3392 
+Q 2867 3744 2640 3926 
+Q 2413 4109 1958 4109 
+Q 1510 4109 1283 3936 
+Q 1056 3763 1011 3462 
+L 435 3501 
+Q 499 4013 889 4329 
+Q 1280 4646 1958 4646 
+Q 2419 4646 2752 4496 
+Q 3085 4346 3264 4070 
+Q 3443 3795 3443 3418 
+Q 3443 2995 3177 2736 
+Q 2912 2477 2394 2381 
+L 2394 2496 
+Q 2950 2432 3276 2099 
+Q 3603 1766 3603 1267 
+Q 3603 832 3388 525 
+Q 3174 218 2796 58 
+Q 2419 -102 1926 -102 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Geist-Regular-85"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(61.296875 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(128.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="354.639324" y="84.38" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <!-- 400 -->
+      <g style="fill: #b0b0b0" transform="translate(343.964168 102.435) scale(0.11 -0.11)">
+       <defs>
+        <path id="Geist-Regular-86" d="M 2502 0 
+L 2502 986 
+L 192 986 
+L 192 1485 
+L 2464 4544 
+L 3053 4544 
+L 3053 1523 
+L 3616 1523 
+L 3616 986 
+L 3053 986 
+L 3053 0 
+L 2502 0 
+z
+M 858 1523 
+L 2502 1523 
+L 2502 3699 
+L 858 1523 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Geist-Regular-86"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(60.5 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(127.796875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="441.487573" y="84.38" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <!-- 500 -->
+      <g style="fill: #b0b0b0" transform="translate(430.807261 102.435) scale(0.11 -0.11)">
+       <defs>
+        <path id="Geist-Regular-87" d="M 1997 -102 
+Q 1517 -102 1168 58 
+Q 819 218 617 506 
+Q 416 794 384 1171 
+L 960 1210 
+Q 1011 826 1289 630 
+Q 1568 435 1997 435 
+Q 2477 435 2758 707 
+Q 3040 979 3040 1459 
+Q 3040 1779 2915 2012 
+Q 2790 2246 2553 2374 
+Q 2317 2502 1984 2502 
+Q 1670 2502 1414 2368 
+Q 1158 2234 1050 1990 
+L 461 1990 
+L 762 4544 
+L 3309 4544 
+L 3309 4006 
+L 1267 4006 
+L 1062 2330 
+L 960 2432 
+Q 1062 2630 1232 2761 
+Q 1402 2893 1622 2960 
+Q 1843 3027 2086 3027 
+Q 2541 3027 2886 2825 
+Q 3232 2624 3424 2269 
+Q 3616 1914 3616 1459 
+Q 3616 1005 3411 649 
+Q 3206 294 2841 96 
+Q 2477 -102 1997 -102 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Geist-Regular-87"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(60.59375 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(127.890625 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_67">
+    <path d="M 5.509363 84.38 
+L 451.909363 84.38 
+" style="fill: none; stroke: #606060; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <!-- In: one token as 64 samples of audio -->
+    <g style="fill: #f5f5f5" transform="translate(5.509363 15.66) scale(0.12 -0.12)">
+     <defs>
+      <path id="Geist-Regular-17" d="M 589 0 
+L 589 4544 
+L 1139 4544 
+L 1139 0 
+L 589 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-5e" d="M 512 0 
+L 512 3392 
+L 1005 3392 
+L 1024 2528 
+L 960 2586 
+Q 1024 2886 1184 3081 
+Q 1344 3277 1571 3373 
+Q 1798 3469 2061 3469 
+Q 2451 3469 2704 3296 
+Q 2957 3123 3081 2832 
+Q 3206 2541 3206 2182 
+L 3206 0 
+L 2669 0 
+L 2669 2029 
+Q 2669 2342 2595 2556 
+Q 2522 2771 2362 2883 
+Q 2202 2995 1946 2995 
+Q 1555 2995 1302 2748 
+Q 1050 2502 1050 2029 
+L 1050 0 
+L 512 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-be" d="M 589 0 
+L 589 723 
+L 1312 723 
+L 1312 0 
+L 589 0 
+z
+M 589 2515 
+L 589 3238 
+L 1312 3238 
+L 1312 2515 
+L 589 2515 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-b7" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-60" d="M 1837 -77 
+Q 1370 -77 1018 140 
+Q 666 358 474 758 
+Q 282 1158 282 1696 
+Q 282 2240 474 2637 
+Q 666 3034 1018 3251 
+Q 1370 3469 1837 3469 
+Q 2304 3469 2653 3251 
+Q 3002 3034 3194 2637 
+Q 3386 2240 3386 1696 
+Q 3386 1158 3194 758 
+Q 3002 358 2653 140 
+Q 2304 -77 1837 -77 
+z
+M 1837 435 
+Q 2304 435 2563 771 
+Q 2822 1107 2822 1696 
+Q 2822 2285 2563 2621 
+Q 2304 2957 1837 2957 
+Q 1370 2957 1107 2621 
+Q 845 2285 845 1696 
+Q 845 1107 1107 771 
+Q 1370 435 1837 435 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-49" d="M 1837 -77 
+Q 1357 -77 1008 140 
+Q 659 358 470 758 
+Q 282 1158 282 1696 
+Q 282 2234 470 2630 
+Q 659 3027 1001 3248 
+Q 1344 3469 1811 3469 
+Q 2253 3469 2592 3261 
+Q 2931 3053 3120 2656 
+Q 3309 2259 3309 1690 
+L 3309 1530 
+L 845 1530 
+Q 877 986 1136 710 
+Q 1395 435 1837 435 
+Q 2170 435 2384 592 
+Q 2598 749 2682 1005 
+L 3258 960 
+Q 3123 506 2748 214 
+Q 2374 -77 1837 -77 
+z
+M 845 2003 
+L 2720 2003 
+Q 2682 2496 2435 2726 
+Q 2189 2957 1811 2957 
+Q 1421 2957 1168 2717 
+Q 915 2477 845 2003 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-6e" d="M 1754 0 
+Q 1293 0 1072 211 
+Q 851 422 851 870 
+L 851 4186 
+L 1389 4186 
+L 1389 883 
+Q 1389 653 1491 563 
+Q 1594 474 1805 474 
+L 2291 474 
+L 2291 0 
+L 1754 0 
+z
+M 352 2918 
+L 352 3392 
+L 2291 3392 
+L 2291 2918 
+L 352 2918 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-5b" d="M 512 0 
+L 512 4544 
+L 1050 4544 
+L 1050 1568 
+L 2701 3392 
+L 3418 3392 
+L 2080 1952 
+L 3475 0 
+L 2822 0 
+L 1715 1587 
+L 1050 883 
+L 1050 0 
+L 512 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-3c" d="M 1427 -77 
+Q 902 -77 592 166 
+Q 282 410 282 845 
+Q 282 1280 538 1529 
+Q 794 1779 1350 1882 
+L 2554 2106 
+Q 2554 2534 2352 2745 
+Q 2150 2957 1747 2957 
+Q 1395 2957 1190 2800 
+Q 986 2643 909 2349 
+L 339 2394 
+Q 435 2874 803 3171 
+Q 1171 3469 1747 3469 
+Q 2400 3469 2745 3101 
+Q 3091 2733 3091 2086 
+L 3091 685 
+Q 3091 570 3132 522 
+Q 3174 474 3270 474 
+L 3405 474 
+L 3405 0 
+Q 3379 -6 3321 -9 
+Q 3264 -13 3200 -13 
+Q 2970 -13 2826 60 
+Q 2682 134 2618 291 
+Q 2554 448 2554 704 
+L 2618 691 
+Q 2573 474 2400 298 
+Q 2227 122 1971 22 
+Q 1715 -77 1427 -77 
+z
+M 1478 397 
+Q 1818 397 2058 528 
+Q 2298 659 2426 886 
+Q 2554 1114 2554 1395 
+L 2554 1638 
+L 1453 1434 
+Q 1107 1370 976 1238 
+Q 845 1107 845 896 
+Q 845 659 1014 528 
+Q 1184 397 1478 397 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-6c" d="M 1747 -77 
+Q 1280 -77 963 70 
+Q 646 218 476 477 
+Q 307 736 282 1069 
+L 845 1107 
+Q 896 800 1097 617 
+Q 1299 435 1747 435 
+Q 2093 435 2281 547 
+Q 2470 659 2470 909 
+Q 2470 1043 2409 1132 
+Q 2349 1222 2169 1289 
+Q 1990 1357 1645 1421 
+Q 1171 1510 902 1644 
+Q 634 1779 525 1971 
+Q 416 2163 416 2432 
+Q 416 2886 752 3177 
+Q 1088 3469 1702 3469 
+Q 2150 3469 2435 3312 
+Q 2720 3155 2867 2905 
+Q 3014 2656 3046 2381 
+L 2483 2342 
+Q 2470 2502 2387 2643 
+Q 2304 2784 2137 2870 
+Q 1971 2957 1690 2957 
+Q 1325 2957 1152 2816 
+Q 979 2675 979 2458 
+Q 979 2291 1046 2185 
+Q 1114 2080 1283 2013 
+Q 1453 1946 1747 1894 
+Q 2246 1811 2528 1683 
+Q 2810 1555 2922 1366 
+Q 3034 1178 3034 909 
+Q 3034 442 2672 182 
+Q 2310 -77 1747 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-88" d="M 1933 -102 
+Q 1421 -102 1059 131 
+Q 698 365 509 819 
+Q 320 1274 320 1920 
+Q 320 2483 413 2976 
+Q 506 3469 714 3843 
+Q 922 4218 1264 4432 
+Q 1606 4646 2112 4646 
+Q 2720 4646 3053 4348 
+Q 3386 4051 3520 3571 
+L 2944 3520 
+Q 2867 3789 2678 3949 
+Q 2490 4109 2112 4109 
+Q 1549 4109 1225 3629 
+Q 902 3149 883 2176 
+L 768 2202 
+Q 838 2432 1014 2627 
+Q 1190 2822 1449 2940 
+Q 1709 3059 2035 3059 
+Q 2483 3059 2822 2867 
+Q 3162 2675 3350 2326 
+Q 3539 1978 3539 1510 
+Q 3539 1011 3334 649 
+Q 3130 288 2768 93 
+Q 2406 -102 1933 -102 
+z
+M 1946 435 
+Q 2394 435 2678 720 
+Q 2963 1005 2963 1510 
+Q 2963 1824 2841 2054 
+Q 2720 2285 2502 2409 
+Q 2285 2534 1997 2534 
+Q 1690 2534 1446 2409 
+Q 1203 2285 1062 2054 
+Q 922 1824 922 1510 
+Q 922 1197 1046 953 
+Q 1171 710 1401 572 
+Q 1632 435 1946 435 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-5d" d="M 512 0 
+L 512 3392 
+L 1005 3392 
+L 1024 2534 
+L 947 2560 
+Q 1005 2842 1149 3043 
+Q 1293 3245 1504 3357 
+Q 1715 3469 1971 3469 
+Q 2413 3469 2691 3225 
+Q 2970 2982 3040 2547 
+L 2938 2554 
+Q 2989 2848 3126 3049 
+Q 3264 3251 3481 3360 
+Q 3699 3469 3981 3469 
+Q 4346 3469 4595 3318 
+Q 4845 3168 4973 2880 
+Q 5101 2592 5101 2182 
+L 5101 0 
+L 4563 0 
+L 4563 2067 
+Q 4563 2528 4384 2761 
+Q 4205 2995 3853 2995 
+Q 3616 2995 3440 2880 
+Q 3264 2765 3168 2550 
+Q 3072 2336 3072 2029 
+L 3072 0 
+L 2534 0 
+L 2534 2029 
+Q 2534 2483 2374 2739 
+Q 2214 2995 1837 2995 
+Q 1600 2995 1424 2880 
+Q 1248 2765 1149 2547 
+Q 1050 2330 1050 2029 
+L 1050 0 
+L 512 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-68" d="M 512 -960 
+L 512 3392 
+L 1011 3392 
+L 1024 2662 
+L 947 2701 
+Q 1075 3078 1372 3273 
+Q 1670 3469 2061 3469 
+Q 2566 3469 2889 3219 
+Q 3213 2970 3369 2566 
+Q 3526 2163 3526 1696 
+Q 3526 1229 3369 825 
+Q 3213 422 2889 172 
+Q 2566 -77 2061 -77 
+Q 1798 -77 1571 12 
+Q 1344 102 1187 262 
+Q 1030 422 973 640 
+L 1050 730 
+L 1050 -960 
+L 512 -960 
+z
+M 2010 435 
+Q 2451 435 2707 768 
+Q 2963 1101 2963 1696 
+Q 2963 2291 2707 2624 
+Q 2451 2957 2010 2957 
+Q 1715 2957 1500 2816 
+Q 1286 2675 1168 2393 
+Q 1050 2112 1050 1696 
+Q 1050 1280 1165 998 
+Q 1280 717 1497 576 
+Q 1715 435 2010 435 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-5c" d="M 1178 0 
+Q 883 0 697 153 
+Q 512 307 512 640 
+L 512 4544 
+L 1050 4544 
+L 1050 685 
+Q 1050 582 1104 528 
+Q 1158 474 1261 474 
+L 1555 474 
+L 1555 0 
+L 1178 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-4e" d="M 845 0 
+L 845 3699 
+Q 845 4077 1062 4310 
+Q 1280 4544 1741 4544 
+L 2278 4544 
+L 2278 4070 
+L 1779 4070 
+Q 1581 4070 1481 3961 
+Q 1382 3853 1382 3661 
+L 1382 0 
+L 845 0 
+z
+M 384 2918 
+L 384 3392 
+L 2234 3392 
+L 2234 2918 
+L 384 2918 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-6f" d="M 1626 -77 
+Q 1120 -77 816 265 
+Q 512 608 512 1210 
+L 512 3392 
+L 1050 3392 
+L 1050 1357 
+Q 1050 864 1226 630 
+Q 1402 397 1766 397 
+Q 2170 397 2400 656 
+Q 2630 915 2630 1370 
+L 2630 3392 
+L 3168 3392 
+L 3168 0 
+L 2656 0 
+L 2656 838 
+L 2739 794 
+Q 2637 378 2349 150 
+Q 2061 -77 1626 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-47" d="M 1715 -77 
+Q 1274 -77 950 140 
+Q 627 358 454 755 
+Q 282 1152 282 1696 
+Q 282 2240 454 2637 
+Q 627 3034 950 3251 
+Q 1274 3469 1715 3469 
+Q 2054 3469 2336 3325 
+Q 2618 3181 2758 2918 
+L 2758 4544 
+L 3296 4544 
+L 3296 0 
+L 2810 0 
+L 2790 512 
+Q 2650 237 2362 80 
+Q 2074 -77 1715 -77 
+z
+M 1824 435 
+Q 2125 435 2333 588 
+Q 2541 742 2649 1027 
+Q 2758 1312 2758 1696 
+Q 2758 2093 2649 2374 
+Q 2541 2656 2333 2806 
+Q 2125 2957 1824 2957 
+Q 1376 2957 1110 2621 
+Q 845 2285 845 1696 
+Q 845 1114 1110 774 
+Q 1376 435 1824 435 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-51" d="M 512 0 
+L 512 3392 
+L 1050 3392 
+L 1050 0 
+L 512 0 
+z
+M 500 3923 
+L 500 4550 
+L 1063 4550 
+L 1063 3923 
+L 500 3923 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Geist-Regular-17"/>
+     <use xlink:href="#Geist-Regular-5e" transform="translate(27.59375 0)"/>
+     <use xlink:href="#Geist-Regular-be" transform="translate(85.6875 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(115.390625 0)"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(140.390625 0)"/>
+     <use xlink:href="#Geist-Regular-5e" transform="translate(196.6875 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(253.578125 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(309.671875 0)"/>
+     <use xlink:href="#Geist-Regular-6e" transform="translate(334.671875 0)"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(372.28125 0)"/>
+     <use xlink:href="#Geist-Regular-5b" transform="translate(428.578125 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(482.578125 0)"/>
+     <use xlink:href="#Geist-Regular-5e" transform="translate(537.671875 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(595.765625 0)"/>
+     <use xlink:href="#Geist-Regular-3c" transform="translate(620.765625 0)"/>
+     <use xlink:href="#Geist-Regular-6c" transform="translate(675.265625 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(727.265625 0)"/>
+     <use xlink:href="#Geist-Regular-88" transform="translate(752.265625 0)"/>
+     <use xlink:href="#Geist-Regular-86" transform="translate(811.5625 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(873.0625 0)"/>
+     <use xlink:href="#Geist-Regular-6c" transform="translate(898.0625 0)"/>
+     <use xlink:href="#Geist-Regular-3c" transform="translate(950.46875 0)"/>
+     <use xlink:href="#Geist-Regular-5d" transform="translate(1005.15625 0)"/>
+     <use xlink:href="#Geist-Regular-68" transform="translate(1090.859375 0)"/>
+     <use xlink:href="#Geist-Regular-5c" transform="translate(1149.859375 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(1175.96875 0)"/>
+     <use xlink:href="#Geist-Regular-6c" transform="translate(1231.0625 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(1283.0625 0)"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(1308.0625 0)"/>
+     <use xlink:href="#Geist-Regular-4e" transform="translate(1362.359375 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(1401.859375 0)"/>
+     <use xlink:href="#Geist-Regular-3c" transform="translate(1426.859375 0)"/>
+     <use xlink:href="#Geist-Regular-6f" transform="translate(1480.953125 0)"/>
+     <use xlink:href="#Geist-Regular-47" transform="translate(1537.453125 0)"/>
+     <use xlink:href="#Geist-Regular-51" transform="translate(1594.953125 0)"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(1618.359375 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_68">
+    <path d="M 5.509363 198.844 
+L 451.909363 198.844 
+L 451.909363 136.124 
+L 5.509363 136.124 
+L 5.509363 198.844 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_69">
+    <path d="M 7.246328 198.844 
+L 62.829208 198.844 
+L 62.829208 136.124 
+L 7.246328 136.124 
+z
+" clip-path="url(#pbc7f2716b7)" style="fill: #2a2a2a; opacity: 0.8"/>
+   </g>
+   <g id="patch_70">
+    <path d="M 62.829208 198.844 
+L 118.412087 198.844 
+L 118.412087 136.124 
+L 62.829208 136.124 
+L 62.829208 198.844 
+z
+" clip-path="url(#pbc7f2716b7)" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="patch_71">
+    <path d="M 118.412087 198.844 
+L 173.994966 198.844 
+L 173.994966 136.124 
+L 118.412087 136.124 
+z
+" clip-path="url(#pbc7f2716b7)" style="fill: #2a2a2a; opacity: 0.8"/>
+   </g>
+   <g id="patch_72">
+    <path d="M 173.994966 198.844 
+L 229.577846 198.844 
+L 229.577846 136.124 
+L 173.994966 136.124 
+L 173.994966 198.844 
+z
+" clip-path="url(#pbc7f2716b7)" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="patch_73">
+    <path d="M 229.577846 198.844 
+L 285.160725 198.844 
+L 285.160725 136.124 
+L 229.577846 136.124 
+z
+" clip-path="url(#pbc7f2716b7)" style="fill: #2a2a2a; opacity: 0.8"/>
+   </g>
+   <g id="patch_74">
+    <path d="M 285.160725 198.844 
+L 340.743604 198.844 
+L 340.743604 136.124 
+L 285.160725 136.124 
+L 285.160725 198.844 
+z
+" clip-path="url(#pbc7f2716b7)" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="patch_75">
+    <path d="M 340.743604 198.844 
+L 396.326484 198.844 
+L 396.326484 136.124 
+L 340.743604 136.124 
+z
+" clip-path="url(#pbc7f2716b7)" style="fill: #2a2a2a; opacity: 0.8"/>
+   </g>
+   <g id="patch_76">
+    <path d="M 396.326484 198.844 
+L 451.909363 198.844 
+L 451.909363 136.124 
+L 396.326484 136.124 
+L 396.326484 198.844 
+z
+" clip-path="url(#pbc7f2716b7)" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="7.246328" y="198.844" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <!-- 0 -->
+      <g style="fill: #b0b0b0" transform="translate(3.6 216.899) scale(0.11 -0.11)">
+       <use xlink:href="#Geist-Regular-82"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="94.094577" y="198.844" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <!-- 100 -->
+      <g style="fill: #b0b0b0" transform="translate(84.689577 216.899) scale(0.11 -0.11)">
+       <use xlink:href="#Geist-Regular-83"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(37.40625 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(104.703125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="180.942826" y="198.844" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <!-- 200 -->
+      <g style="fill: #b0b0b0" transform="translate(170.190326 216.899) scale(0.11 -0.11)">
+       <use xlink:href="#Geist-Regular-84"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(61.90625 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(129.203125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="267.791075" y="198.844" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <!-- 300 -->
+      <g style="fill: #b0b0b0" transform="translate(257.072091 216.899) scale(0.11 -0.11)">
+       <use xlink:href="#Geist-Regular-85"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(61.296875 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(128.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="354.639324" y="198.844" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <!-- 400 -->
+      <g style="fill: #b0b0b0" transform="translate(343.964168 216.899) scale(0.11 -0.11)">
+       <use xlink:href="#Geist-Regular-86"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(60.5 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(127.796875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="441.487573" y="198.844" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <!-- 500 -->
+      <g style="fill: #b0b0b0" transform="translate(430.807261 216.899) scale(0.11 -0.11)">
+       <use xlink:href="#Geist-Regular-87"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(60.59375 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(127.890625 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4"/>
+   <g id="line2d_13">
+    <path d="M 7.246328 158.206953 
+L 8.114811 176.330104 
+L 8.983293 155.58848 
+L 9.851776 179.507076 
+L 10.720258 160.168473 
+L 11.588741 170.2136 
+L 12.457223 155.608736 
+L 13.325706 173.823397 
+L 14.194188 164.689907 
+L 15.062671 164.629163 
+L 15.931153 153.647837 
+L 16.799636 148.905881 
+L 17.668118 163.564372 
+L 18.5366 166.637329 
+L 20.273565 152.031358 
+L 21.142048 167.810193 
+L 22.01053 152.696549 
+L 22.879013 170.771352 
+L 23.747495 158.366937 
+L 24.615978 167.476166 
+L 25.48446 163.469585 
+L 26.352943 166.002846 
+L 27.221425 167.248533 
+L 28.089908 157.070919 
+L 28.95839 164.829762 
+L 29.826873 164.191248 
+L 31.563838 150.895034 
+L 32.43232 169.027682 
+L 33.300803 169.990655 
+L 34.169285 165.308706 
+L 35.037768 169.503841 
+L 35.90625 158.61633 
+L 36.774733 167.383039 
+L 37.643215 166.200168 
+L 39.38018 175.521787 
+L 40.248663 168.437515 
+L 41.117145 167.853833 
+L 41.985628 158.427135 
+L 42.85411 157.296452 
+L 43.722593 167.081934 
+L 44.591075 142.586448 
+L 46.32804 167.074031 
+L 47.196523 163.55903 
+L 48.065005 151.873012 
+L 48.933488 180.950937 
+L 49.80197 161.876288 
+L 50.670453 174.378549 
+L 51.538935 163.886115 
+L 52.407418 173.213569 
+L 53.2759 160.792213 
+L 54.144383 160.939556 
+L 55.012865 164.462791 
+L 56.74983 180.707802 
+L 57.618313 159.850244 
+L 59.355278 179.257165 
+L 60.22376 154.538826 
+L 61.092243 167.721934 
+L 61.960725 159.713281 
+L 62.829208 157.548512 
+L 63.69769 153.102325 
+L 64.566172 171.657538 
+L 65.434655 169.878508 
+L 66.303137 163.18375 
+L 67.17162 164.166408 
+L 68.908585 162.037116 
+L 69.777067 175.09391 
+L 70.64555 169.075183 
+L 71.514032 157.070993 
+L 72.382515 152.744537 
+L 73.250997 182.56825 
+L 74.11948 163.103013 
+L 74.987962 171.138442 
+L 75.856445 167.007311 
+L 76.724927 174.14001 
+L 77.59341 155.872593 
+L 78.461892 155.118968 
+L 79.330375 172.232053 
+L 80.198857 169.140443 
+L 81.06734 168.640325 
+L 81.935822 164.4692 
+L 82.804305 146.553476 
+L 83.672787 145.330881 
+L 84.54127 153.586684 
+L 85.409752 169.417184 
+L 86.278235 157.954831 
+L 87.146717 170.94863 
+L 88.0152 150.378548 
+L 88.883682 162.980742 
+L 89.752165 150.43388 
+L 90.620647 162.081688 
+L 91.48913 161.320842 
+L 92.357612 174.218456 
+L 94.094577 161.040717 
+L 94.96306 141.482857 
+L 97.568507 171.06608 
+L 99.305472 151.56634 
+L 100.173955 173.652898 
+L 101.91092 149.488602 
+L 102.779402 151.421295 
+L 103.647885 164.788833 
+L 104.516367 146.012479 
+L 105.38485 165.441215 
+L 106.253332 170.769293 
+L 107.121815 165.296073 
+L 107.990297 166.276975 
+L 108.858779 158.400182 
+L 109.727262 179.43216 
+L 110.595744 176.768757 
+L 111.464227 162.247738 
+L 112.332709 162.391988 
+L 113.201192 153.065419 
+L 114.069674 165.730405 
+L 114.938157 171.917557 
+L 115.806639 148.112577 
+L 116.675122 162.325851 
+L 117.543604 162.521935 
+L 118.412087 149.671782 
+L 119.280569 160.016156 
+L 120.149052 159.393089 
+L 121.017534 174.157286 
+L 121.886017 161.232181 
+L 122.754499 155.796429 
+L 123.622982 177.800014 
+L 125.359947 157.898071 
+L 126.228429 164.849519 
+L 127.096912 158.743352 
+L 127.965394 165.510445 
+L 129.702359 148.248583 
+L 130.570842 171.795073 
+L 131.439324 160.957713 
+L 132.307807 170.845932 
+L 133.176289 154.087839 
+L 134.044772 154.564502 
+L 134.913254 165.37333 
+L 135.781737 162.825863 
+L 136.650219 161.555213 
+L 137.518702 155.532926 
+L 138.387184 177.209423 
+L 139.255667 155.074182 
+L 140.124149 168.230587 
+L 140.992632 170.772769 
+L 141.861114 162.088733 
+L 142.729597 163.34405 
+L 143.598079 174.007251 
+L 144.466562 167.41335 
+L 145.335044 164.993768 
+L 146.203527 151.246992 
+L 147.072009 166.204926 
+L 147.940492 168.504072 
+L 148.808974 166.717666 
+L 149.677457 154.354404 
+L 150.545939 166.428084 
+L 151.414422 163.756904 
+L 152.282904 177.763256 
+L 153.151386 164.483687 
+L 154.019869 181.423115 
+L 154.888351 165.686419 
+L 155.756834 166.925277 
+L 156.625316 167.177773 
+L 157.493799 170.956462 
+L 159.230764 162.240476 
+L 160.099246 177.783405 
+L 160.967729 172.526223 
+L 161.836211 152.453295 
+L 162.704694 160.825435 
+L 163.573176 160.319606 
+L 164.441659 152.921975 
+L 165.310141 159.948093 
+L 166.178624 160.982697 
+L 167.047106 158.173995 
+L 169.652554 195.993091 
+L 170.521036 163.712711 
+L 171.389519 157.026831 
+L 172.258001 138.974909 
+L 173.126484 174.926352 
+L 173.994966 152.753549 
+L 174.863449 176.938868 
+L 175.731931 163.052243 
+L 176.600414 167.626402 
+L 177.468896 166.277138 
+L 178.337379 155.33257 
+L 179.205861 170.40127 
+L 180.074344 155.996679 
+L 180.942826 154.619144 
+L 181.811309 168.140147 
+L 182.679791 169.225328 
+L 183.548274 160.722855 
+L 184.416756 166.645319 
+L 185.285239 167.337715 
+L 186.153721 152.621812 
+L 187.022204 167.281147 
+L 188.759169 157.670079 
+L 189.627651 158.213661 
+L 190.496134 150.260755 
+L 191.364616 148.254738 
+L 193.970064 173.689987 
+L 194.838546 164.062458 
+L 195.707029 164.955647 
+L 196.575511 159.835348 
+L 197.443993 170.540452 
+L 199.180958 157.51966 
+L 200.049441 169.316123 
+L 200.917923 161.387825 
+L 201.786406 157.250753 
+L 203.523371 179.797272 
+L 204.391853 159.253286 
+L 205.260336 168.726906 
+L 206.128818 158.158626 
+L 206.997301 159.456924 
+L 207.865783 170.827839 
+L 208.734266 171.6181 
+L 209.602748 167.24433 
+L 210.471231 152.882134 
+L 211.339713 160.75576 
+L 212.208196 161.934665 
+L 213.076678 164.19693 
+L 214.813643 176.051572 
+L 215.682126 156.750166 
+L 216.550608 169.608463 
+L 217.419091 160.928222 
+L 218.287573 163.644528 
+L 219.156056 143.60989 
+L 220.024538 153.17694 
+L 220.893021 157.919766 
+L 221.761503 159.769766 
+L 222.629986 170.027603 
+L 223.498468 151.540582 
+L 224.366951 157.874447 
+L 225.235433 156.93279 
+L 226.103916 145.620258 
+L 227.840881 170.600366 
+L 228.709363 159.827274 
+L 229.577846 157.949802 
+L 230.446328 184.233743 
+L 231.314811 158.63671 
+L 232.183293 159.047093 
+L 233.051776 164.870654 
+L 233.920258 157.618 
+L 234.788741 169.236227 
+L 235.657223 169.399578 
+L 236.525706 168.005591 
+L 237.394188 150.105908 
+L 238.262671 174.034455 
+L 239.131153 158.240411 
+L 239.999636 167.994071 
+L 240.868118 167.027388 
+L 241.7366 167.434699 
+L 242.605083 170.796677 
+L 243.473565 148.983007 
+L 244.342048 173.725228 
+L 245.21053 161.629324 
+L 246.079013 184.81625 
+L 246.947495 171.527654 
+L 247.815978 165.907336 
+L 248.68446 168.602512 
+L 249.552943 165.073702 
+L 250.421425 171.767901 
+L 251.289908 154.172271 
+L 252.15839 175.241133 
+L 253.026873 158.384939 
+L 253.895355 155.950265 
+L 254.763838 157.50371 
+L 255.63232 162.613559 
+L 256.500803 175.563324 
+L 257.369285 147.121433 
+L 258.237768 168.831713 
+L 259.10625 176.869441 
+L 259.974733 160.267981 
+L 260.843215 167.517003 
+L 262.58018 165.139059 
+L 263.448663 175.316815 
+L 264.317145 160.234676 
+L 265.185628 162.641187 
+L 266.05411 150.925932 
+L 266.922593 174.553528 
+L 267.791075 171.076775 
+L 268.659558 171.453463 
+L 269.52804 156.866306 
+L 271.265005 158.04707 
+L 272.133488 158.397904 
+L 273.00197 171.023932 
+L 273.870453 162.779688 
+L 274.738935 171.218359 
+L 275.607418 154.946852 
+L 276.4759 175.746246 
+L 277.344383 167.261774 
+L 278.212865 176.906065 
+L 279.081348 150.787943 
+L 279.94983 156.395047 
+L 280.818313 146.037155 
+L 281.686795 158.843359 
+L 282.555278 152.811691 
+L 283.42376 174.73838 
+L 284.292243 176.400409 
+L 285.160725 157.068668 
+L 286.029208 155.16697 
+L 286.89769 159.549898 
+L 287.766172 167.686363 
+L 288.634655 159.599173 
+L 290.37162 169.82397 
+L 291.240102 182.829523 
+L 292.977067 157.742626 
+L 293.84555 162.630179 
+L 294.714032 162.616541 
+L 295.582515 163.825665 
+L 296.450997 170.236793 
+L 298.187962 154.990399 
+L 299.924927 167.369613 
+L 300.79341 165.386633 
+L 301.661892 171.610539 
+L 302.530375 168.516486 
+L 303.398857 170.343378 
+L 304.26734 154.483844 
+L 305.135822 160.70514 
+L 306.004305 177.186552 
+L 306.872787 151.596749 
+L 308.609752 157.350962 
+L 309.478235 170.574977 
+L 310.346717 153.773539 
+L 311.2152 160.873031 
+L 312.083682 172.317365 
+L 312.952165 163.009612 
+L 313.820647 162.811743 
+L 314.68913 179.243149 
+L 315.557612 159.19451 
+L 316.426095 161.114048 
+L 317.294577 151.326301 
+L 318.16306 162.938988 
+L 319.031542 168.922674 
+L 319.900025 159.598413 
+L 320.768507 174.867915 
+L 321.63699 174.257262 
+L 322.505472 161.388498 
+L 323.373955 158.031302 
+L 324.242437 171.630691 
+L 325.11092 169.671669 
+L 325.979402 173.389651 
+L 326.847885 144.842309 
+L 327.716367 180.722597 
+L 328.58485 166.027176 
+L 330.321815 173.079617 
+L 331.190297 159.879105 
+L 332.058779 158.049608 
+L 332.927262 161.461995 
+L 333.795744 148.615748 
+L 334.664227 172.058541 
+L 335.532709 163.669228 
+L 336.401192 161.516877 
+L 337.269674 173.40099 
+L 338.138157 174.51803 
+L 339.006639 152.615306 
+L 339.875122 162.715735 
+L 340.743604 159.069761 
+L 341.612087 175.389126 
+L 342.480569 159.745762 
+L 343.349052 167.222133 
+L 345.086017 162.908128 
+L 345.954499 150.497431 
+L 346.822982 168.847649 
+L 347.691464 175.681505 
+L 348.559947 153.52118 
+L 349.428429 154.581416 
+L 350.296912 172.836803 
+L 351.165394 169.788026 
+L 352.902359 156.420137 
+L 353.770842 171.345458 
+L 354.639324 168.113503 
+L 356.376289 156.594623 
+L 357.244772 158.215752 
+L 358.981737 170.93891 
+L 359.850219 167.865975 
+L 360.718702 156.771204 
+L 361.587184 176.185652 
+L 362.455667 174.80089 
+L 363.324149 157.225714 
+L 364.192632 158.038181 
+L 365.061114 167.47361 
+L 365.929597 168.016094 
+L 366.798079 176.277015 
+L 367.666562 160.199788 
+L 368.535044 176.673557 
+L 369.403527 155.023573 
+L 370.272009 159.873778 
+L 371.140492 151.009117 
+L 372.008974 162.661984 
+L 372.877457 155.320107 
+L 373.745939 162.005003 
+L 374.614422 156.508313 
+L 375.482904 175.359206 
+L 376.351386 157.151257 
+L 377.219869 166.237895 
+L 378.088351 152.175228 
+L 378.956834 156.24095 
+L 379.825316 156.736036 
+L 380.693799 148.348235 
+L 381.562281 163.86055 
+L 382.430764 158.905387 
+L 383.299246 179.961391 
+L 384.167729 155.822815 
+L 385.036211 167.578932 
+L 385.904694 167.297715 
+L 386.773176 145.915081 
+L 387.641659 156.181208 
+L 388.510141 153.260488 
+L 389.378624 178.604754 
+L 390.247106 160.632871 
+L 391.115589 170.920645 
+L 391.984071 151.820074 
+L 392.852554 159.151688 
+L 393.721036 159.816162 
+L 394.589519 148.071567 
+L 395.458001 156.635784 
+L 397.194966 181.956935 
+L 398.063449 157.494356 
+L 398.931931 162.565731 
+L 399.800414 161.216622 
+L 400.668896 168.903874 
+L 401.537379 170.031241 
+L 402.405861 166.342418 
+L 403.274344 151.51252 
+L 404.142826 173.877913 
+L 405.011309 157.314488 
+L 405.879791 165.931858 
+L 406.748274 161.869108 
+L 407.616756 160.794346 
+L 408.485239 171.53658 
+L 409.353721 170.894462 
+L 410.222204 161.256 
+L 411.090686 169.612987 
+L 411.959169 153.014501 
+L 412.827651 166.376798 
+L 413.696134 164.080427 
+L 414.564616 153.48732 
+L 415.433099 154.638488 
+L 416.301581 177.529908 
+L 417.170064 174.008719 
+L 418.038546 161.253922 
+L 418.907029 165.5908 
+L 419.775511 145.868377 
+L 420.643993 164.878898 
+L 421.512476 157.874073 
+L 422.380958 173.332219 
+L 423.249441 143.246103 
+L 424.117923 164.087151 
+L 424.986406 151.597764 
+L 425.854888 163.00523 
+L 426.723371 158.629819 
+L 428.460336 163.267673 
+L 429.328818 171.264097 
+L 430.197301 151.722251 
+L 431.065783 163.892262 
+L 431.934266 156.10241 
+L 432.802748 163.476678 
+L 433.671231 163.092089 
+L 434.539713 182.66367 
+L 435.408196 159.312231 
+L 436.276678 166.300918 
+L 437.145161 163.967919 
+L 438.013643 155.229534 
+L 438.882126 171.143514 
+L 439.750608 155.629165 
+L 440.619091 173.687229 
+L 441.487573 160.372529 
+L 442.356056 169.30356 
+L 443.224538 165.541838 
+L 444.093021 144.994858 
+L 445.829986 172.079703 
+L 446.698468 172.096944 
+L 447.566951 159.379378 
+L 448.435433 174.283667 
+L 449.303916 165.882753 
+L 450.172398 182.998713 
+L 451.040881 170.387535 
+L 451.040881 170.387535 
+" clip-path="url(#pbc7f2716b7)" style="fill: none; stroke: #5b9bea; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="patch_77">
+    <path d="M 5.509363 198.844 
+L 451.909363 198.844 
+" style="fill: none; stroke: #606060; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <!-- row 1 -->
+    <g style="fill: #b0b0b0" transform="translate(24.507065 136.117391) scale(0.09 -0.09)">
+     <defs>
+      <path id="Geist-Regular-6b" d="M 512 0 
+L 512 3392 
+L 986 3392 
+L 1011 2534 
+L 960 2554 
+Q 1024 2989 1238 3190 
+Q 1453 3392 1811 3392 
+L 2144 3392 
+L 2144 2880 
+L 1818 2880 
+Q 1562 2880 1392 2787 
+Q 1222 2694 1136 2512 
+Q 1050 2330 1050 2048 
+L 1050 0 
+L 512 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-75" d="M 1190 0 
+L 141 3392 
+L 730 3392 
+L 1523 563 
+L 2330 3392 
+L 2906 3392 
+L 3712 563 
+L 4512 3392 
+L 5101 3392 
+L 4051 0 
+L 3373 0 
+L 2618 2579 
+L 1862 0 
+L 1190 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Geist-Regular-6b"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(33.90625 0)"/>
+     <use xlink:href="#Geist-Regular-75" transform="translate(88.703125 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(170.609375 0)"/>
+     <use xlink:href="#Geist-Regular-83" transform="translate(195.609375 0)"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- row 2 -->
+    <g style="fill: #b0b0b0" transform="translate(79.032444 136.117391) scale(0.09 -0.09)">
+     <use xlink:href="#Geist-Regular-6b"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(33.90625 0)"/>
+     <use xlink:href="#Geist-Regular-75" transform="translate(88.703125 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(170.609375 0)"/>
+     <use xlink:href="#Geist-Regular-84" transform="translate(195.609375 0)"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- row 3 -->
+    <g style="fill: #b0b0b0" transform="translate(134.642745 136.117391) scale(0.09 -0.09)">
+     <use xlink:href="#Geist-Regular-6b"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(33.90625 0)"/>
+     <use xlink:href="#Geist-Regular-75" transform="translate(88.703125 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(170.609375 0)"/>
+     <use xlink:href="#Geist-Regular-85" transform="translate(195.609375 0)"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- row 4 -->
+    <g style="fill: #b0b0b0" transform="translate(190.216484 136.117391) scale(0.09 -0.09)">
+     <use xlink:href="#Geist-Regular-6b"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(33.90625 0)"/>
+     <use xlink:href="#Geist-Regular-75" transform="translate(88.703125 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(170.609375 0)"/>
+     <use xlink:href="#Geist-Regular-86" transform="translate(195.609375 0)"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- row 5 -->
+    <g style="fill: #b0b0b0" transform="translate(245.750145 136.117391) scale(0.09 -0.09)">
+     <use xlink:href="#Geist-Regular-6b"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(33.90625 0)"/>
+     <use xlink:href="#Geist-Regular-75" transform="translate(88.703125 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(170.609375 0)"/>
+     <use xlink:href="#Geist-Regular-87" transform="translate(195.609375 0)"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <!-- row 6 -->
+    <g style="fill: #b0b0b0" transform="translate(301.481383 136.117391) scale(0.09 -0.09)">
+     <use xlink:href="#Geist-Regular-6b"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(33.90625 0)"/>
+     <use xlink:href="#Geist-Regular-75" transform="translate(88.703125 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(170.609375 0)"/>
+     <use xlink:href="#Geist-Regular-88" transform="translate(195.609375 0)"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <!-- row 7 -->
+    <g style="fill: #b0b0b0" transform="translate(357.374341 136.117391) scale(0.09 -0.09)">
+     <defs>
+      <path id="Geist-Regular-89" d="M 1139 0 
+Q 1139 704 1331 1405 
+Q 1523 2106 1884 2765 
+Q 2246 3424 2752 4006 
+L 128 4006 
+L 128 4544 
+L 3354 4544 
+L 3354 4045 
+Q 2784 3392 2416 2755 
+Q 2048 2118 1875 1443 
+Q 1702 768 1702 0 
+L 1139 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Geist-Regular-6b"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(33.90625 0)"/>
+     <use xlink:href="#Geist-Regular-75" transform="translate(88.703125 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(170.609375 0)"/>
+     <use xlink:href="#Geist-Regular-89" transform="translate(195.609375 0)"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <!-- row 8 -->
+    <g style="fill: #b0b0b0" transform="translate(412.59722 136.117391) scale(0.09 -0.09)">
+     <defs>
+      <path id="Geist-Regular-8a" d="M 1933 -102 
+Q 1446 -102 1065 51 
+Q 685 205 470 505 
+Q 256 806 256 1248 
+Q 256 1741 550 2064 
+Q 845 2387 1331 2502 
+L 1344 2374 
+Q 954 2483 714 2729 
+Q 474 2976 474 3398 
+Q 474 3757 656 4038 
+Q 838 4320 1164 4483 
+Q 1491 4646 1933 4646 
+Q 2374 4646 2704 4483 
+Q 3034 4320 3213 4038 
+Q 3392 3757 3392 3398 
+Q 3392 2976 3155 2729 
+Q 2918 2483 2522 2374 
+L 2534 2502 
+Q 3027 2387 3318 2064 
+Q 3610 1741 3610 1248 
+Q 3610 806 3395 505 
+Q 3181 205 2803 51 
+Q 2426 -102 1933 -102 
+z
+M 1933 435 
+Q 2438 435 2736 643 
+Q 3034 851 3034 1280 
+Q 3034 1677 2768 1917 
+Q 2502 2157 1933 2157 
+Q 1370 2157 1101 1917 
+Q 832 1677 832 1280 
+Q 832 851 1129 643 
+Q 1427 435 1933 435 
+z
+M 1933 2669 
+Q 2355 2669 2585 2851 
+Q 2816 3034 2816 3398 
+Q 2816 3725 2592 3917 
+Q 2368 4109 1933 4109 
+Q 1504 4109 1277 3917 
+Q 1050 3725 1050 3398 
+Q 1050 3034 1280 2851 
+Q 1510 2669 1933 2669 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Geist-Regular-6b"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(33.90625 0)"/>
+     <use xlink:href="#Geist-Regular-75" transform="translate(88.703125 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(170.609375 0)"/>
+     <use xlink:href="#Geist-Regular-8a" transform="translate(195.609375 0)"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <!-- The reverb's impulse response: the matrix, one row after another (first 8 of 64) -->
+    <g style="fill: #f5f5f5" transform="translate(5.509363 124.124) scale(0.12 -0.12)">
+     <defs>
+      <path id="Geist-Regular-30" d="M 1491 0 
+L 1491 4006 
+L 77 4006 
+L 77 4544 
+L 3456 4544 
+L 3456 4006 
+L 2042 4006 
+L 2042 0 
+L 1491 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-50" d="M 512 0 
+L 512 4544 
+L 1050 4544 
+L 1050 2643 
+L 986 2656 
+Q 1050 2938 1203 3117 
+Q 1357 3296 1581 3382 
+Q 1805 3469 2074 3469 
+Q 2438 3469 2691 3305 
+Q 2944 3142 3075 2851 
+Q 3206 2560 3206 2182 
+L 3206 0 
+L 2669 0 
+L 2669 2029 
+Q 2669 2522 2493 2758 
+Q 2317 2995 1958 2995 
+Q 1549 2995 1299 2745 
+Q 1050 2496 1050 2022 
+L 1050 0 
+L 512 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-74" d="M 1376 0 
+L 141 3392 
+L 730 3392 
+L 1715 550 
+L 2701 3392 
+L 3290 3392 
+L 2054 0 
+L 1376 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-44" d="M 2067 -77 
+Q 1715 -77 1440 80 
+Q 1165 237 1018 512 
+L 998 0 
+L 512 0 
+L 512 4544 
+L 1050 4544 
+L 1050 2918 
+Q 1178 3130 1446 3299 
+Q 1715 3469 2067 3469 
+Q 2515 3469 2841 3251 
+Q 3168 3034 3347 2637 
+Q 3526 2240 3526 1696 
+Q 3526 1152 3347 755 
+Q 3168 358 2841 140 
+Q 2515 -77 2067 -77 
+z
+M 2035 435 
+Q 2464 435 2713 774 
+Q 2963 1114 2963 1696 
+Q 2963 2285 2713 2621 
+Q 2464 2957 2048 2957 
+Q 1734 2957 1510 2806 
+Q 1286 2656 1168 2374 
+Q 1050 2093 1050 1696 
+Q 1050 1312 1168 1027 
+Q 1286 742 1507 588 
+Q 1728 435 2035 435 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-e2" d="M 390 2842 
+L 288 4032 
+L 288 4544 
+L 851 4544 
+L 851 4032 
+L 749 2842 
+L 390 2842 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-76" d="M 301 0 
+L 1549 1741 
+L 365 3392 
+L 992 3392 
+L 1882 2112 
+L 2746 3392 
+L 3386 3392 
+L 2214 1728 
+L 3443 0 
+L 2816 0 
+L 1882 1370 
+L 941 0 
+L 301 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-bd" d="M 301 -998 
+L 608 0 
+L 282 0 
+L 282 723 
+L 1005 723 
+L 1005 90 
+L 621 -998 
+L 301 -998 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-d1" d="M 1178 -704 
+Q 288 634 288 2048 
+Q 288 3469 1178 4800 
+L 1658 4800 
+Q 845 3418 845 2048 
+Q 845 1363 1049 675 
+Q 1254 -13 1658 -704 
+L 1178 -704 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-7c" d="M 845 0 
+L 845 3699 
+Q 845 4077 1062 4310 
+Q 1280 4544 1741 4544 
+L 2278 4544 
+L 2278 4070 
+L 1779 4070 
+Q 1581 4070 1481 3961 
+Q 1382 3853 1382 3661 
+L 1382 0 
+L 845 0 
+z
+M 384 2918 
+L 384 3392 
+L 2234 3392 
+L 2234 2918 
+L 384 2918 
+z
+M 2784 0 
+L 2784 3392 
+L 3322 3392 
+L 3322 0 
+L 2784 0 
+z
+M 2772 3923 
+L 2772 4550 
+L 3335 4550 
+L 3335 3923 
+L 2772 3923 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-d2" d="M 576 -704 
+L 96 -704 
+Q 499 -13 704 675 
+Q 909 1363 909 2048 
+Q 909 3418 96 4800 
+L 576 4800 
+Q 1466 3469 1466 2048 
+Q 1466 634 576 -704 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Geist-Regular-30"/>
+     <use xlink:href="#Geist-Regular-50" transform="translate(52.203125 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(109.09375 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(165.1875 0)"/>
+     <use xlink:href="#Geist-Regular-6b" transform="translate(190.1875 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(224.09375 0)"/>
+     <use xlink:href="#Geist-Regular-74" transform="translate(277.6875 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(328.6875 0)"/>
+     <use xlink:href="#Geist-Regular-6b" transform="translate(383.78125 0)"/>
+     <use xlink:href="#Geist-Regular-44" transform="translate(418.6875 0)"/>
+     <use xlink:href="#Geist-Regular-e2" transform="translate(477.1875 0)"/>
+     <use xlink:href="#Geist-Regular-6c" transform="translate(493.984375 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(545.984375 0)"/>
+     <use xlink:href="#Geist-Regular-51" transform="translate(570.984375 0)"/>
+     <use xlink:href="#Geist-Regular-5d" transform="translate(595.984375 0)"/>
+     <use xlink:href="#Geist-Regular-68" transform="translate(681.6875 0)"/>
+     <use xlink:href="#Geist-Regular-6f" transform="translate(740.1875 0)"/>
+     <use xlink:href="#Geist-Regular-5c" transform="translate(797.6875 0)"/>
+     <use xlink:href="#Geist-Regular-6c" transform="translate(823.796875 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(874.796875 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(930.890625 0)"/>
+     <use xlink:href="#Geist-Regular-6b" transform="translate(955.890625 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(989.796875 0)"/>
+     <use xlink:href="#Geist-Regular-6c" transform="translate(1044.890625 0)"/>
+     <use xlink:href="#Geist-Regular-68" transform="translate(1095.890625 0)"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(1154.390625 0)"/>
+     <use xlink:href="#Geist-Regular-5e" transform="translate(1210.6875 0)"/>
+     <use xlink:href="#Geist-Regular-6c" transform="translate(1267.578125 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(1318.578125 0)"/>
+     <use xlink:href="#Geist-Regular-be" transform="translate(1374.671875 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(1404.375 0)"/>
+     <use xlink:href="#Geist-Regular-6e" transform="translate(1429.375 0)"/>
+     <use xlink:href="#Geist-Regular-50" transform="translate(1466.984375 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(1523.875 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(1579.96875 0)"/>
+     <use xlink:href="#Geist-Regular-5d" transform="translate(1604.96875 0)"/>
+     <use xlink:href="#Geist-Regular-3c" transform="translate(1691.671875 0)"/>
+     <use xlink:href="#Geist-Regular-6e" transform="translate(1741.765625 0)"/>
+     <use xlink:href="#Geist-Regular-6b" transform="translate(1781.46875 0)"/>
+     <use xlink:href="#Geist-Regular-51" transform="translate(1816.375 0)"/>
+     <use xlink:href="#Geist-Regular-76" transform="translate(1835.78125 0)"/>
+     <use xlink:href="#Geist-Regular-bd" transform="translate(1892.28125 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(1912.375 0)"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(1937.375 0)"/>
+     <use xlink:href="#Geist-Regular-5e" transform="translate(1993.671875 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(2050.5625 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(2106.65625 0)"/>
+     <use xlink:href="#Geist-Regular-6b" transform="translate(2131.65625 0)"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(2165.5625 0)"/>
+     <use xlink:href="#Geist-Regular-75" transform="translate(2220.359375 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(2302.265625 0)"/>
+     <use xlink:href="#Geist-Regular-3c" transform="translate(2327.265625 0)"/>
+     <use xlink:href="#Geist-Regular-4e" transform="translate(2380.953125 0)"/>
+     <use xlink:href="#Geist-Regular-6e" transform="translate(2416.453125 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(2454.0625 0)"/>
+     <use xlink:href="#Geist-Regular-6b" transform="translate(2509.15625 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(2547.0625 0)"/>
+     <use xlink:href="#Geist-Regular-3c" transform="translate(2572.0625 0)"/>
+     <use xlink:href="#Geist-Regular-5e" transform="translate(2626.75 0)"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(2683.640625 0)"/>
+     <use xlink:href="#Geist-Regular-6e" transform="translate(2737.9375 0)"/>
+     <use xlink:href="#Geist-Regular-50" transform="translate(2775.546875 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(2832.4375 0)"/>
+     <use xlink:href="#Geist-Regular-6b" transform="translate(2887.53125 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(2925.4375 0)"/>
+     <use xlink:href="#Geist-Regular-d1" transform="translate(2950.4375 0)"/>
+     <use xlink:href="#Geist-Regular-7c" transform="translate(2977.84375 0)"/>
+     <use xlink:href="#Geist-Regular-6b" transform="translate(3038.34375 0)"/>
+     <use xlink:href="#Geist-Regular-6c" transform="translate(3072.25 0)"/>
+     <use xlink:href="#Geist-Regular-6e" transform="translate(3121.25 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(3160.453125 0)"/>
+     <use xlink:href="#Geist-Regular-8a" transform="translate(3185.453125 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(3245.859375 0)"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(3270.859375 0)"/>
+     <use xlink:href="#Geist-Regular-4e" transform="translate(3325.15625 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(3364.65625 0)"/>
+     <use xlink:href="#Geist-Regular-88" transform="translate(3389.65625 0)"/>
+     <use xlink:href="#Geist-Regular-86" transform="translate(3448.953125 0)"/>
+     <use xlink:href="#Geist-Regular-d2" transform="translate(3510.453125 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_78">
+    <path d="M 5.509363 332.124 
+L 451.909363 332.124 
+L 451.909363 250.588 
+L 5.509363 250.588 
+L 5.509363 332.124 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_13">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="7.246328" y="332.124" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <!-- 0 -->
+      <g style="fill: #b0b0b0" transform="translate(3.6 350.179) scale(0.11 -0.11)">
+       <use xlink:href="#Geist-Regular-82"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="94.094577" y="332.124" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <!-- 100 -->
+      <g style="fill: #b0b0b0" transform="translate(84.689577 350.179) scale(0.11 -0.11)">
+       <use xlink:href="#Geist-Regular-83"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(37.40625 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(104.703125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="180.942826" y="332.124" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <!-- 200 -->
+      <g style="fill: #b0b0b0" transform="translate(170.190326 350.179) scale(0.11 -0.11)">
+       <use xlink:href="#Geist-Regular-84"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(61.90625 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(129.203125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="267.791075" y="332.124" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <!-- 300 -->
+      <g style="fill: #b0b0b0" transform="translate(257.072091 350.179) scale(0.11 -0.11)">
+       <use xlink:href="#Geist-Regular-85"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(61.296875 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(128.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="354.639324" y="332.124" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <!-- 400 -->
+      <g style="fill: #b0b0b0" transform="translate(343.964168 350.179) scale(0.11 -0.11)">
+       <use xlink:href="#Geist-Regular-86"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(60.5 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(127.796875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m9a37c0d84f" x="441.487573" y="332.124" style="fill: #b0b0b0; stroke: #b0b0b0; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <!-- 500 -->
+      <g style="fill: #b0b0b0" transform="translate(430.807261 350.179) scale(0.11 -0.11)">
+       <use xlink:href="#Geist-Regular-87"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(60.59375 0)"/>
+       <use xlink:href="#Geist-Regular-82" transform="translate(127.890625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_29">
+     <!-- sample -->
+     <g style="fill: #b0b0b0" transform="translate(210.339363 368.479) scale(0.11 -0.11)">
+      <use xlink:href="#Geist-Regular-6c"/>
+      <use xlink:href="#Geist-Regular-3c" transform="translate(52.40625 0)"/>
+      <use xlink:href="#Geist-Regular-5d" transform="translate(107.09375 0)"/>
+      <use xlink:href="#Geist-Regular-68" transform="translate(192.796875 0)"/>
+      <use xlink:href="#Geist-Regular-5c" transform="translate(251.796875 0)"/>
+      <use xlink:href="#Geist-Regular-49" transform="translate(277.90625 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6"/>
+   <g id="line2d_20">
+    <path d="M 7.246328 291.573724 
+L 8.114811 294.357935 
+L 8.983293 287.946182 
+L 9.851776 293.343836 
+L 10.720258 288.815734 
+L 12.457223 294.069261 
+L 13.325706 291.400071 
+L 14.194188 294.736236 
+L 15.062671 286.689923 
+L 15.931153 293.453533 
+L 16.799636 293.283652 
+L 17.668118 302.604587 
+L 18.5366 287.049034 
+L 19.405083 292.218535 
+L 20.273565 286.436003 
+L 21.142048 298.509173 
+L 22.01053 289.840572 
+L 22.879013 291.753583 
+L 23.747495 285.378684 
+L 24.615978 292.99143 
+L 25.48446 294.922383 
+L 26.352943 290.072931 
+L 27.221425 290.095865 
+L 29.826873 300.493629 
+L 30.695355 291.856587 
+L 31.563838 293.09639 
+L 32.43232 291.144575 
+L 33.300803 299.918153 
+L 34.169285 280.824986 
+L 35.037768 296.748797 
+L 35.90625 283.762729 
+L 36.774733 297.405416 
+L 37.643215 282.353977 
+L 38.511698 291.650023 
+L 40.248663 278.027874 
+L 41.117145 297.910381 
+L 41.985628 281.742645 
+L 42.85411 303.954348 
+L 43.722593 288.011557 
+L 44.591075 299.083556 
+L 45.459558 283.565597 
+L 46.32804 305.510398 
+L 47.196523 277.979938 
+L 48.065005 301.910726 
+L 48.933488 281.470677 
+L 50.670453 299.994732 
+L 51.538935 278.419212 
+L 52.407418 302.347529 
+L 53.2759 286.954554 
+L 54.144383 291.754738 
+L 55.012865 289.043957 
+L 55.881348 301.271982 
+L 56.74983 291.7834 
+L 57.618313 309.855265 
+L 58.486795 291.84361 
+L 59.355278 304.265819 
+L 60.22376 291.620514 
+L 61.092243 291.975442 
+L 61.960725 299.801426 
+L 62.829208 287.309546 
+L 63.69769 295.473966 
+L 64.566172 280.835259 
+L 65.434655 301.444861 
+L 66.303137 282.933709 
+L 67.17162 297.999605 
+L 68.040102 274.23139 
+L 68.908585 291.488488 
+L 69.777067 270.757935 
+L 70.64555 285.904453 
+L 71.514032 290.765507 
+L 72.382515 304.535951 
+L 73.250997 298.951162 
+L 74.11948 303.742342 
+L 74.987962 278.609352 
+L 76.724927 311.838828 
+L 77.59341 289.371286 
+L 78.461892 284.041675 
+L 79.330375 308.248732 
+L 81.06734 279.907275 
+L 81.935822 297.380292 
+L 82.804305 284.342112 
+L 83.672787 299.300291 
+L 84.54127 296.060661 
+L 85.409752 302.082966 
+L 86.278235 294.570524 
+L 87.146717 267.596743 
+L 88.0152 298.099008 
+L 88.883682 306.07744 
+L 89.752165 292.181583 
+L 90.620647 297.08593 
+L 91.48913 313.698113 
+L 92.357612 272.272467 
+L 93.226095 286.489908 
+L 94.094577 276.291215 
+L 94.96306 305.43002 
+L 95.831542 286.406716 
+L 96.700025 304.493486 
+L 97.568507 303.313329 
+L 99.305472 271.354643 
+L 100.173955 310.982862 
+L 101.042437 284.94368 
+L 101.91092 279.055098 
+L 103.647885 314.242243 
+L 104.516367 283.689654 
+L 105.38485 275.942822 
+L 106.253332 293.640185 
+L 107.121815 291.07135 
+L 107.990297 293.197064 
+L 108.858779 292.547758 
+L 109.727262 305.426419 
+L 110.595744 271.168765 
+L 111.464227 263.681548 
+L 112.332709 319.376982 
+L 113.201192 290.529792 
+L 114.069674 298.051059 
+L 114.938157 288.488462 
+L 116.675122 280.386988 
+L 117.543604 305.68862 
+L 118.412087 307.417178 
+L 120.149052 280.749341 
+L 121.017534 298.006611 
+L 121.886017 283.600146 
+L 122.754499 254.294182 
+L 123.622982 314.925839 
+L 124.491464 301.338141 
+L 125.359947 300.217803 
+L 126.228429 302.070555 
+L 127.096912 300.250212 
+L 127.965394 287.696427 
+L 128.833877 282.193034 
+L 129.702359 292.980608 
+L 130.570842 328.417818 
+L 131.439324 291.806189 
+L 132.307807 287.319616 
+L 133.176289 305.096195 
+L 134.044772 262.591247 
+L 134.913254 297.085895 
+L 135.781737 280.985501 
+L 136.650219 287.056375 
+L 137.518702 275.934764 
+L 138.387184 296.691879 
+L 139.255667 293.382608 
+L 140.124149 295.017185 
+L 140.992632 270.364798 
+L 141.861114 291.198058 
+L 142.729597 295.040574 
+L 143.598079 277.213135 
+L 144.466562 308.144111 
+L 145.335044 280.780863 
+L 146.203527 282.25277 
+L 147.072009 290.892617 
+L 147.940492 306.759353 
+L 148.808974 285.775098 
+L 149.677457 284.17639 
+L 150.545939 288.835397 
+L 151.414422 288.344888 
+L 152.282904 275.97868 
+L 153.151386 279.433621 
+L 154.019869 295.022014 
+L 154.888351 281.382615 
+L 155.756834 279.818568 
+L 156.625316 299.648893 
+L 158.362281 289.738188 
+L 159.230764 306.423548 
+L 160.967729 290.060523 
+L 161.836211 300.328172 
+L 162.704694 290.373327 
+L 163.573176 321.359556 
+L 164.441659 278.469172 
+L 165.310141 301.351818 
+L 167.047106 271.714049 
+L 167.915589 294.304981 
+L 168.784071 301.513142 
+L 169.652554 271.802978 
+L 170.521036 293.701727 
+L 171.389519 293.341094 
+L 172.258001 302.849876 
+L 173.126484 304.647391 
+L 173.994966 281.252899 
+L 174.863449 307.821714 
+L 175.731931 290.189372 
+L 176.600414 291.098509 
+L 177.468896 319.608924 
+L 178.337379 282.172054 
+L 179.205861 300.234741 
+L 180.074344 284.601846 
+L 180.942826 291.033928 
+L 182.679791 272.551453 
+L 183.548274 285.596603 
+L 186.153721 301.275645 
+L 187.022204 296.28842 
+L 188.759169 275.544834 
+L 189.627651 290.136598 
+L 191.364616 301.985694 
+L 192.233099 296.994767 
+L 193.101581 315.456697 
+L 193.970064 290.675965 
+L 194.838546 292.0234 
+L 195.707029 276.406782 
+L 196.575511 302.110389 
+L 197.443993 268.572523 
+L 198.312476 292.067688 
+L 199.180958 287.590554 
+L 200.049441 306.966799 
+L 200.917923 283.282726 
+L 202.654888 316.28738 
+L 203.523371 282.203546 
+L 204.391853 282.375338 
+L 206.128818 295.465081 
+L 206.997301 292.601198 
+L 207.865783 325.354879 
+L 208.734266 285.777132 
+L 209.602748 294.326455 
+L 210.471231 262.029236 
+L 212.208196 310.08337 
+L 213.076678 273.090619 
+L 213.945161 296.615611 
+L 215.682126 287.332878 
+L 216.550608 279.191343 
+L 217.419091 308.316771 
+L 218.287573 287.972636 
+L 220.024538 302.894745 
+L 220.893021 324.178874 
+L 222.629986 284.157948 
+L 223.498468 288.717775 
+L 224.366951 297.561315 
+L 225.235433 287.251718 
+L 226.972398 311.908204 
+L 227.840881 284.198384 
+L 228.709363 287.170574 
+L 229.577846 280.005598 
+L 230.446328 298.7036 
+L 231.314811 281.060475 
+L 232.183293 300.841378 
+L 233.051776 310.721401 
+L 233.920258 289.939465 
+L 234.788741 292.043673 
+L 235.657223 278.625241 
+L 236.525706 300.268066 
+L 237.394188 270.069325 
+L 238.262671 298.221321 
+L 239.131153 284.021564 
+L 239.999636 285.755185 
+L 240.868118 276.651214 
+L 241.7366 296.119731 
+L 242.605083 283.899995 
+L 243.473565 258.976562 
+L 244.342048 280.974792 
+L 245.21053 290.110415 
+L 246.079013 293.176236 
+L 246.947495 284.540438 
+L 247.815978 310.712393 
+L 248.68446 282.950519 
+L 249.552943 283.63538 
+L 250.421425 293.372398 
+L 251.289908 295.235342 
+L 252.15839 289.165082 
+L 253.895355 302.724304 
+L 255.63232 307.262783 
+L 256.500803 301.72156 
+L 257.369285 287.058471 
+L 258.237768 280.139257 
+L 259.974733 292.629907 
+L 260.843215 307.931933 
+L 261.711698 294.27779 
+L 262.58018 302.855207 
+L 263.448663 302.940128 
+L 264.317145 273.516852 
+L 265.185628 301.114566 
+L 266.05411 300.441477 
+L 266.922593 300.979366 
+L 267.791075 307.449713 
+L 268.659558 278.855004 
+L 269.52804 301.736178 
+L 270.396523 280.677689 
+L 271.265005 288.774257 
+L 272.133488 281.398127 
+L 273.00197 289.279376 
+L 273.870453 279.021265 
+L 274.738935 296.591625 
+L 275.607418 275.677047 
+L 276.4759 278.825601 
+L 277.344383 289.166175 
+L 278.212865 274.38184 
+L 279.081348 311.079428 
+L 279.94983 286.4049 
+L 280.818313 294.248164 
+L 281.686795 293.880789 
+L 282.555278 288.44515 
+L 284.292243 301.624542 
+L 285.160725 287.997988 
+L 286.029208 295.652033 
+L 286.89769 297.335926 
+L 287.766172 280.654917 
+L 288.634655 302.957006 
+L 289.503137 283.771728 
+L 290.37162 280.629782 
+L 291.240102 293.314015 
+L 292.977067 291.762431 
+L 293.84555 306.796756 
+L 294.714032 309.280604 
+L 296.450997 284.407121 
+L 297.31948 281.995924 
+L 298.187962 308.576334 
+L 299.056445 284.624035 
+L 299.924927 311.14841 
+L 300.79341 292.156559 
+L 301.661892 303.016174 
+L 302.530375 268.527736 
+L 303.398857 297.792732 
+L 304.26734 264.224472 
+L 305.135822 280.257943 
+L 306.004305 304.657927 
+L 306.872787 288.910906 
+L 307.74127 308.940795 
+L 308.609752 281.367187 
+L 309.478235 309.381678 
+L 310.346717 291.057513 
+L 311.2152 303.533703 
+L 312.083682 297.055405 
+L 312.952165 295.188265 
+L 313.820647 272.386846 
+L 314.68913 307.254229 
+L 315.557612 291.204773 
+L 316.426095 310.82235 
+L 317.294577 304.221063 
+L 318.16306 285.154751 
+L 319.031542 286.76752 
+L 319.900025 270.684484 
+L 320.768507 307.759316 
+L 321.63699 290.38927 
+L 322.505472 295.226126 
+L 323.373955 294.762891 
+L 324.242437 309.621906 
+L 325.11092 271.714961 
+L 325.979402 293.893737 
+L 326.847885 278.702174 
+L 327.716367 292.161681 
+L 328.58485 292.489584 
+L 330.321815 301.419042 
+L 331.190297 276.360424 
+L 332.927262 289.039744 
+L 333.795744 276.117324 
+L 334.664227 296.443564 
+L 335.532709 299.899548 
+L 337.269674 285.446838 
+L 338.138157 282.514194 
+L 339.006639 313.283415 
+L 340.743604 284.748365 
+L 341.612087 310.084988 
+L 343.349052 274.150698 
+L 344.217534 311.979112 
+L 345.086017 297.297786 
+L 345.954499 309.110786 
+L 346.822982 280.957854 
+L 347.691464 309.590357 
+L 349.428429 278.855792 
+L 350.296912 286.541555 
+L 351.165394 308.109808 
+L 352.033877 272.771768 
+L 352.902359 309.576647 
+L 353.770842 307.034506 
+L 354.639324 295.621593 
+L 355.507807 274.312555 
+L 356.376289 270.325443 
+L 357.244772 303.750836 
+L 358.981737 286.849029 
+L 359.850219 285.32085 
+L 360.718702 292.102157 
+L 361.587184 289.903932 
+L 362.455667 300.757049 
+L 363.324149 293.501632 
+L 364.192632 278.783332 
+L 365.061114 296.575637 
+L 365.929597 291.692719 
+L 366.798079 281.770817 
+L 368.535044 306.693281 
+L 369.403527 283.76068 
+L 370.272009 304.890373 
+L 371.140492 284.973536 
+L 372.008974 293.697149 
+L 372.877457 293.875873 
+L 373.745939 283.024486 
+L 374.614422 310.076475 
+L 375.482904 292.889021 
+L 376.351386 292.876032 
+L 377.219869 309.835467 
+L 378.088351 283.056543 
+L 378.956834 284.524048 
+L 379.825316 312.411172 
+L 380.693799 284.172383 
+L 381.562281 298.914923 
+L 382.430764 290.207895 
+L 383.299246 299.116979 
+L 384.167729 293.825533 
+L 385.036211 282.341872 
+L 385.904694 302.815198 
+L 386.773176 307.157344 
+L 387.641659 279.253694 
+L 389.378624 304.922686 
+L 390.247106 276.298222 
+L 391.115589 280.148691 
+L 391.984071 307.179861 
+L 392.852554 297.09486 
+L 393.721036 295.29443 
+L 394.589519 282.640176 
+L 395.458001 296.453012 
+L 396.326484 267.367894 
+L 397.194966 274.940239 
+L 398.063449 278.933014 
+L 398.931931 301.128471 
+L 399.800414 291.459597 
+L 400.668896 308.020093 
+L 401.537379 299.322721 
+L 402.405861 266.538483 
+L 403.274344 280.542515 
+L 404.142826 286.444639 
+L 405.011309 298.119373 
+L 405.879791 289.549237 
+L 406.748274 307.569853 
+L 407.616756 289.483692 
+L 408.485239 308.632585 
+L 409.353721 278.175826 
+L 411.090686 291.152018 
+L 411.959169 277.482422 
+L 412.827651 309.567777 
+L 413.696134 294.721128 
+L 414.564616 296.57654 
+L 415.433099 300.210202 
+L 416.301581 314.587618 
+L 417.170064 278.566823 
+L 418.038546 295.824039 
+L 418.907029 274.872269 
+L 419.775511 297.901192 
+L 420.643993 298.935077 
+L 421.512476 289.461431 
+L 422.380958 312.879641 
+L 423.249441 275.084859 
+L 424.117923 310.90037 
+L 424.986406 278.185496 
+L 425.854888 290.04017 
+L 426.723371 280.599585 
+L 427.591853 293.282561 
+L 429.328818 300.69704 
+L 430.197301 281.753923 
+L 431.065783 280.378628 
+L 431.934266 286.977987 
+L 432.802748 277.768413 
+L 433.671231 304.861274 
+L 434.539713 287.265119 
+L 435.408196 291.871742 
+L 436.276678 294.296091 
+L 437.145161 300.232173 
+L 438.013643 273.019585 
+L 438.882126 298.744908 
+L 439.750608 266.823997 
+L 440.619091 302.108216 
+L 441.487573 282.974694 
+L 442.356056 286.414666 
+L 443.224538 288.087326 
+L 444.093021 291.43654 
+L 444.961503 282.318704 
+L 445.829986 292.427509 
+L 446.698468 278.685986 
+L 447.566951 278.9986 
+L 448.435433 288.332946 
+L 449.303916 309.207277 
+L 450.172398 293.383469 
+L 451.040881 285.990522 
+L 451.040881 285.990522 
+" clip-path="url(#p6e90c0f803)" style="fill: none; stroke: #606060; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <defs>
+     <path id="m7c453e45d0" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #f28a5e"/>
+    </defs>
+    <g clip-path="url(#p6e90c0f803)">
+     <use xlink:href="#m7c453e45d0" x="61.960725" y="299.801426" style="fill: #f28a5e; stroke: #f28a5e"/>
+     <use xlink:href="#m7c453e45d0" x="117.543604" y="305.68862" style="fill: #f28a5e; stroke: #f28a5e"/>
+     <use xlink:href="#m7c453e45d0" x="173.126484" y="304.647391" style="fill: #f28a5e; stroke: #f28a5e"/>
+     <use xlink:href="#m7c453e45d0" x="228.709363" y="287.170574" style="fill: #f28a5e; stroke: #f28a5e"/>
+     <use xlink:href="#m7c453e45d0" x="284.292243" y="301.624542" style="fill: #f28a5e; stroke: #f28a5e"/>
+     <use xlink:href="#m7c453e45d0" x="339.875122" y="296.34282" style="fill: #f28a5e; stroke: #f28a5e"/>
+     <use xlink:href="#m7c453e45d0" x="395.458001" y="296.453012" style="fill: #f28a5e; stroke: #f28a5e"/>
+     <use xlink:href="#m7c453e45d0" x="451.040881" y="285.990522" style="fill: #f28a5e; stroke: #f28a5e"/>
+    </g>
+   </g>
+   <g id="patch_79">
+    <path d="M 5.509363 332.124 
+L 451.909363 332.124 
+" style="fill: none; stroke: #606060; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_30">
+    <!-- Out: every 64th sample is one number of the result, the rest is thrown away -->
+    <g style="fill: #f5f5f5" transform="translate(5.509363 244.588) scale(0.12 -0.12)">
+     <defs>
+      <path id="Geist-Regular-23" d="M 2362 -102 
+Q 1715 -102 1251 182 
+Q 787 467 537 998 
+Q 288 1530 288 2266 
+Q 288 3002 537 3536 
+Q 787 4070 1251 4358 
+Q 1715 4646 2362 4646 
+Q 3014 4646 3478 4358 
+Q 3942 4070 4192 3536 
+Q 4442 3002 4442 2266 
+Q 4442 1530 4192 998 
+Q 3942 467 3478 182 
+Q 3014 -102 2362 -102 
+z
+M 2362 435 
+Q 2835 435 3171 652 
+Q 3507 870 3686 1280 
+Q 3866 1690 3866 2266 
+Q 3866 2842 3686 3254 
+Q 3507 3667 3171 3888 
+Q 2835 4109 2362 4109 
+Q 1894 4109 1558 3888 
+Q 1222 3667 1043 3254 
+Q 864 2842 864 2266 
+Q 864 1690 1043 1280 
+Q 1222 870 1558 652 
+Q 1894 435 2362 435 
+z
+" transform="scale(0.015625)"/>
+      <path id="Geist-Regular-77" d="M 659 -960 
+L 659 -486 
+L 1050 -486 
+Q 1229 -486 1315 -432 
+Q 1402 -378 1446 -256 
+L 1568 64 
+L 1382 64 
+L 141 3392 
+L 730 3392 
+L 1741 563 
+L 2707 3392 
+L 3296 3392 
+L 1920 -429 
+Q 1824 -704 1632 -832 
+Q 1440 -960 1101 -960 
+L 659 -960 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Geist-Regular-23"/>
+     <use xlink:href="#Geist-Regular-6f" transform="translate(73.90625 0)"/>
+     <use xlink:href="#Geist-Regular-6e" transform="translate(128.609375 0)"/>
+     <use xlink:href="#Geist-Regular-be" transform="translate(167.8125 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(197.515625 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(222.515625 0)"/>
+     <use xlink:href="#Geist-Regular-74" transform="translate(276.109375 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(327.109375 0)"/>
+     <use xlink:href="#Geist-Regular-6b" transform="translate(382.203125 0)"/>
+     <use xlink:href="#Geist-Regular-77" transform="translate(417.609375 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(471.3125 0)"/>
+     <use xlink:href="#Geist-Regular-88" transform="translate(496.3125 0)"/>
+     <use xlink:href="#Geist-Regular-86" transform="translate(555.609375 0)"/>
+     <use xlink:href="#Geist-Regular-6e" transform="translate(617.109375 0)"/>
+     <use xlink:href="#Geist-Regular-50" transform="translate(654.71875 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(712.8125 0)"/>
+     <use xlink:href="#Geist-Regular-6c" transform="translate(737.8125 0)"/>
+     <use xlink:href="#Geist-Regular-3c" transform="translate(790.21875 0)"/>
+     <use xlink:href="#Geist-Regular-5d" transform="translate(844.90625 0)"/>
+     <use xlink:href="#Geist-Regular-68" transform="translate(930.609375 0)"/>
+     <use xlink:href="#Geist-Regular-5c" transform="translate(989.609375 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(1015.71875 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(1071.8125 0)"/>
+     <use xlink:href="#Geist-Regular-51" transform="translate(1096.8125 0)"/>
+     <use xlink:href="#Geist-Regular-6c" transform="translate(1120.21875 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(1172.21875 0)"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(1197.21875 0)"/>
+     <use xlink:href="#Geist-Regular-5e" transform="translate(1253.515625 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(1310.40625 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(1366.5 0)"/>
+     <use xlink:href="#Geist-Regular-5e" transform="translate(1391.5 0)"/>
+     <use xlink:href="#Geist-Regular-6f" transform="translate(1448.09375 0)"/>
+     <use xlink:href="#Geist-Regular-5d" transform="translate(1505.59375 0)"/>
+     <use xlink:href="#Geist-Regular-44" transform="translate(1592.703125 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(1651.203125 0)"/>
+     <use xlink:href="#Geist-Regular-6b" transform="translate(1706.296875 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(1744.203125 0)"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(1769.203125 0)"/>
+     <use xlink:href="#Geist-Regular-4e" transform="translate(1823.5 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(1863 0)"/>
+     <use xlink:href="#Geist-Regular-6e" transform="translate(1888 0)"/>
+     <use xlink:href="#Geist-Regular-50" transform="translate(1925.609375 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(1982.5 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(2038.59375 0)"/>
+     <use xlink:href="#Geist-Regular-6b" transform="translate(2063.59375 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(2097.5 0)"/>
+     <use xlink:href="#Geist-Regular-6c" transform="translate(2152.59375 0)"/>
+     <use xlink:href="#Geist-Regular-6f" transform="translate(2203.59375 0)"/>
+     <use xlink:href="#Geist-Regular-5c" transform="translate(2261.09375 0)"/>
+     <use xlink:href="#Geist-Regular-6e" transform="translate(2282.796875 0)"/>
+     <use xlink:href="#Geist-Regular-bd" transform="translate(2324.5 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(2344.59375 0)"/>
+     <use xlink:href="#Geist-Regular-6e" transform="translate(2369.59375 0)"/>
+     <use xlink:href="#Geist-Regular-50" transform="translate(2407.203125 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(2464.09375 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(2520.1875 0)"/>
+     <use xlink:href="#Geist-Regular-6b" transform="translate(2545.1875 0)"/>
+     <use xlink:href="#Geist-Regular-49" transform="translate(2579.09375 0)"/>
+     <use xlink:href="#Geist-Regular-6c" transform="translate(2634.1875 0)"/>
+     <use xlink:href="#Geist-Regular-6e" transform="translate(2683.1875 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(2722.390625 0)"/>
+     <use xlink:href="#Geist-Regular-51" transform="translate(2747.390625 0)"/>
+     <use xlink:href="#Geist-Regular-6c" transform="translate(2770.796875 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(2822.796875 0)"/>
+     <use xlink:href="#Geist-Regular-6e" transform="translate(2847.796875 0)"/>
+     <use xlink:href="#Geist-Regular-50" transform="translate(2885.40625 0)"/>
+     <use xlink:href="#Geist-Regular-6b" transform="translate(2941.5 0)"/>
+     <use xlink:href="#Geist-Regular-60" transform="translate(2975.40625 0)"/>
+     <use xlink:href="#Geist-Regular-75" transform="translate(3030.203125 0)"/>
+     <use xlink:href="#Geist-Regular-5e" transform="translate(3109.703125 0)"/>
+     <use xlink:href="#Geist-Regular-b7" transform="translate(3167.796875 0)"/>
+     <use xlink:href="#Geist-Regular-3c" transform="translate(3192.796875 0)"/>
+     <use xlink:href="#Geist-Regular-75" transform="translate(3245.484375 0)"/>
+     <use xlink:href="#Geist-Regular-3c" transform="translate(3325.1875 0)"/>
+     <use xlink:href="#Geist-Regular-77" transform="translate(3377.875 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc2794c0d25">
+   <rect x="5.509363" y="21.66" width="446.4" height="62.72"/>
+  </clipPath>
+  <clipPath id="pbc7f2716b7">
+   <rect x="5.509363" y="136.124" width="446.4" height="62.72"/>
+  </clipPath>
+  <clipPath id="p6e90c0f803">
+   <rect x="5.509363" y="250.588" width="446.4" height="81.536"/>
+  </clipPath>
+ </defs>
+</svg>
