@@ -187,6 +187,10 @@ It learned from 20,000 digits, seeing each one only once, and then took a test w
 
 ![Accuracy while learning. Live and numpy are almost the same line](/data/ableton/mnist-live-light.svg "wide")
 
+And since the weights are sound, you can record them and watch it learn. Each square is what one of the 32 neurons looks for: orange is where it wants ink and blue where it doesn't. They start as noise, and end up looking for bits of strokes and curves (some of them never learn much).
+
+![The weights of the 32 neurons while they learn, from noise to strokes and curves, recorded from the feedback loop in Live](/data/ableton/mnist-filters.webp "wide")
+
 That's 49 minutes of audio, and it took Live about 2 hours to export. It's not a great score for MNIST (any decent network goes over 98%), but this one is tiny, sees every digit once and is made of reverbs.
 
 It took three tries. In the first one it was learning perfectly until digit 11,861, and then went back to guessing. The second went silent after 1,815. The most likely reason is that we were exporting too early: if Live hasn't finished reading a file, the part it's missing is just silence, with no warning. And without the clock, nothing in the set knows when to do anything. For the third one we waited until everything was loaded, and it had no gaps.
