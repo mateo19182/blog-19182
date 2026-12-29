@@ -33,6 +33,8 @@ My objective with this post is to explain how it works to someone who has used a
 
 It has 713 tracks, with 313 Hybrid Reverbs, 339 Saturators and about a thousand Utilities. There are only 4 audio clips in the whole thing: a clock that ticks once per word, a start marker and two for the prompt. The rest of the sound is made by the set. Here blue tracks are reverbs, red ones are saturators and the grey ones just add things together (the green clips are only for looking, they're the exported audio of the track above).
 
+You can [download the set](https://files.m19182.dev/ableton-story.zip) (15 MB, you need Live 11 Suite) and make it write the story yourself. Before opening it set the audio device to "No Device" and turn your volume down, it's too heavy to play live and it doesn't sound nice. The README inside explains how to export it and read the words.
+
 A neural network is mostly lists of numbers being multiplied and added. Audio is also a list of numbers, 48,000 of them per second, so a word can be a burst of 64 samples. Now we need effects that do the right maths to it, and it turns out you only need two: a reverb and a distortion.
 
 ## A matrix is a reverb
@@ -163,6 +165,8 @@ The task is the classic one, [MNIST](https://en.wikipedia.org/wiki/MNIST_databas
 These are 6 seconds near the start, and then 6 seconds after 11,000 digits:
 
 <audio controls preload="none" src="/data/ableton/mnist-error.webm"></audio>
+
+This set is [here](https://files.m19182.dev/ableton-mnist.zip) if you want to try it (6 MB with the 22,000 digits inside).
 
 <details markdown="1">
 <summary>Backpropagation with one multiplier and one reverb</summary>
