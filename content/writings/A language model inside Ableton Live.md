@@ -1,5 +1,5 @@
 ---
-title: Inference (and training) in Ableton
+title: Inference (and training) AI models with Ableton stock effects
 summary: Using only Ableton's stock audio effects, we can create most of the primitives for ML work.
 date: 2026-12-29
 tags:
@@ -81,37 +81,35 @@ The odd terms cancel out, and if $f$ is a cubic around $c$ this is exact, there 
 
 ## Memory is a feedback loop
 
-To write the next word the model has to look at the previous ones. Usually you keep them in memory (the [KV cache](https://huggingface.co/blog/not-lain/kv-caching)), but Live doesn't have a memory you can write to.
+To write the next word the model has to look at the previous ones. Usually you keep them in memory (the [KV cache](https://huggingface.co/blog/not-lain/kv-caching)), but Ableton doesn't have a memory you can write to.
 
-What it has is return tracks, and you can send a return track to itself. That's how you'd do a dub delay: the sound goes round and round. This isn't as crazy as it sounds: in 1949, [EDSAC](https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/) kept its memory as sound going round in [tubes of mercury](https://en.wikipedia.org/wiki/Delay-line_memory). Here the loop takes exactly one word *plus one sample*. When a word comes back it lands one sample later than the new one, right in the gap next to it.
+What it has is return tracks, and you can send a return track to itself. There is historical precedent for this, in 1949, [EDSAC](https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/) kept its memory as sound going round in [tubes of mercury](https://en.wikipedia.org/wiki/Delay-line_memory). This uses the same approach, where the loop takes exactly one word *plus one sample*. When a word comes back it lands one sample later than the new one.
 
 ![Every word pushes the previous ones a slot to the right](/data/ableton/kv-loop-light.svg "wide")
 
-After 64 words they reach a gate that erases them, which gives the model a window of 64 tokens. There's one of these per layer, and a sixth that carries the chosen word back to the beginning. In Live it looks like this, an impulse response that is all silence and then a single click at the end, so a 3.43 second delay:
+I gave the model a context window of 64 tokens, with a gate at the end that resets it (an impulse response that is all silence and then a single click at the end)
 
 ![A layer's memory loop. That impulse response is silence and then a single click at the end: a 3.43 second delay](/data/ableton/live-loop.webp "wide")
 
 ## Choosing a word
 
-At the end the model gives a score to each of the 512 tokens it knows, and the highest one wins. In Live this is a knockout tournament: compare them in pairs, keep the biggest one, and after 9 rounds there's a champion. Then every score is compared against it, and only one is equal. This is the last round, you can see the maximum building up in every word:
+At the end the model gives a score to each of the 512 tokens it knows, and the highest one wins (argmax). This is built as a comparator binary reduction tree, comparing in pairs until one is left. 
 
 ![The last round of the tournament, building up to the maximum in every word](/data/ableton/live-argmax.webp "wide")
 
-What comes out is silence with a single click. *When* it clicks tells you which word it is. That click goes into one last reverb, which has the 512 words of the vocabulary inside, and comes out as the 64 samples of the next word. And back to the start.
-
-This is one word from start to finish, all exported from Live (the layers run one after another, only the first one is shown):
+This is one word from start to finish:
 
 ![One word from start to finish, all exported from Live. The layers run one after another, only the first is shown](/data/ableton/one-token-light.svg "wide")
 
-This is how it sounds, three words with those tracks mixed together. Lower your volume, it's not pretty:
+This is how it sounds, not pretty:
 
 <audio controls preload="none" src="/data/ableton/three-tokens.webm"></audio>
 
-And this is the full story, each dot is a click and its height is the token's number (the prompt is in grey):
+And this is a full story, each dot is a click and its height is the token's number (the prompt is in grey):
 
 ![The 60 tokens, with the prompt in grey. The height is the token's number, which is also how late in its frame it clicks](/data/ableton/story-roll-light.svg "wide")
 
-## A model that fits
+## Fit the model
 
 You can't take any model and export it to Live. Softmax needs exponentials and a division, and the usual normalisation needs a square root. So this one was trained from scratch on [TinyStories](https://arxiv.org/abs/2305.07759) using only operations that a Saturator can do: ReLU for the attention and clipping to normalise.
 
