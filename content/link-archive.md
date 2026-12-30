@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-28
+date: 2026-12-30
 tags: 
   - personal
 ---
@@ -9,6 +9,16 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [X](https://x.com/divagr1925/status/2137576973618872464) `Tech` *2026-12-29*
+- [My favorite API is a trash can – tldraw: Infinite Canvas SDK for React](https://tldraw.dev/blog/my-favorite-api-is-a-trash-can?utm_source=x&utm_medium=social&utm_campaign=one-off&utm_content=mktg-f7b7bd1f60ec) `Tech` *2026-12-29*
+- [Benchmark de IA en contabilidad e impuestos | Melso Bench](https://melso.ai/benchmark) `Tech` *2026-12-29*
+- [WorldBuild Company 🌐🛠™](http://worldbuild.co/) `Tech` *2026-12-29*
+- [Humane](https://www.yanirnulman.com/humane) `Tech` *2026-12-29*
+- [Shenzhen Retro](https://freemanjiang.com/shenzhen-retro) `Reads` *2026-12-29*
+- [Reddit](https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to/?share_id=XjP4HwdeIuWw_kZoDPGSf&utm_medium=ios_app&utm_name=iossmf&utm_source=share&utm_term=1) `Museums - Indexers` *2026-12-29*
+- [songs.directory · songs.directory](https://songs.directory/) `Museums - Indexers` *2026-12-29*
+- [X](https://x.com/BookNoteApp/status/2137605750629499140) `Museums - Indexers` *2026-12-29*
+- [Dig · songs.directory](https://songs.directory/dig) `Museums - Indexers` *2026-12-29*
 - [React2Shell Homelab Compromise - Postmortem and Forensics](https://kennethnym.com/blog/helian-postmortem) `Tech` *2026-12-28*
 - [Joining Thinking Machines | Andy Arditi](https://www.andyrdt.com/posts/joining-thinking-machines) `Tech` *2026-12-28*
 - [Training Inkling to play Inkling · Chi McIsaac](https://chimcisaac.co/writing/inkling) `Tech` *2026-12-27*
