@@ -15,25 +15,21 @@ Turns out people have run language models in [CSS](https://github.com/Metrix187/
 
 At some point of my life, I thought I was going to be a music producer, and spent an ungodly amount of hours in [Ableton](https://www.ableton.com/en/), and got the idea that audio effects can kind of work as ML primitives. At the end of the day, both are just math, just need to find a way to fit them, which worked much better than I expected!
 
-I gave it "Once upon a time" and it wrote:
-
-> Once upon a time, there was a little girl named Lily. She loved to play outside in the sun. One day, she saw a big, red ball. She wanted to see what was inside.
-
 **[VIDEO: goes here once the final cut is ready]**
 
-Each token takes 3.44 seconds of audio (I'm sure this can be optimised), so this story[^2] is about three and a half minutes long and Ableton takes around 35 to export it.
+A neural network is mostly lists of numbers being multiplied and added. Audio is also a list of numbers (48,000 per second in this case), and audio effects are math operations. Turns out you only need 3 to make this work, reverb, distortion and gain. This post will go over some of the clever tricks, most of them discovered by Claude, that make this possible.
+
+## The set
 
 Weights are saved as audio files, and input tokens are encoded into audio too. The output audio file after exporting can then be decoded into the result. Everything in between is done inside stock effects in Ableton (no plugins, no M4L[^1]).
 
-A neural network is mostly lists of numbers being multiplied and added. Audio is also a list of numbers (48,000 per second in this case). Turns out you only need 3, reverb, distortion and gain to make this work. This post will go over some of the clever tricks, most of them discovered by Claude, that make this possible.
-
-## The set
+Each token takes 3.44 seconds of audio (This can definitely be optimised, currently it's a naive one hot encoding), so this story is about three and a half minutes long. Ableton took around 35 to export it.
 
 ![Part of the arrangement. Blue tracks are reverbs, red are saturators, grey ones add signals together. The green clips are the exported audio of the track above them](/data/ableton/live-tracks.webp "wide")
 
 It has 713 tracks, with 313 Hybrid Reverbs, 339 Saturators and about a thousand Utilities.
 
-You can [download the set](https://files.m19182.dev/ableton-story.zip) (15 MB, you need Live 11 Suite) and make it write the story yourself. Before opening it set the audio device to "No Device" and turn your volume down, it's too heavy to play live and it doesn't sound nice. The README inside explains how to export it and read the words.
+You can [download the set](https://files.m19182.dev/ableton-story.zip) (15 MB, you need Live 11 Suite) and explore it, really recommend to turn the volume down, it's not made for human ears.
 
 ## A matrix is a reverb
 
@@ -209,6 +205,11 @@ The way of working was also nice to see. It would measure what a device really d
 
 ## Other stuff
 
+
+I gave it "Once upon a time" and it wrote:
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside in the sun. One day, she saw a big, red ball. She wanted to see what was inside.
+
 If you like this, there's a whole genre of it: [GPT-2 in a spreadsheet](https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpts-ancestor-gpt-2-jammed-into-125gb-excel-sheet-llm-runs-inside-a-spreadsheet-that-you-can-download-from-github), [a chatbot in Minecraft](https://github.com/sammyuri/craftgpt), [TinyStories in FFmpeg filters](https://www.rajapatnaik.com/blog/2026/11/23/ffmpeg-language-model) or [all of these cursed experiments](https://github.com/alesha-pro/weird-silicon). There's also [a paper](https://arxiv.org/abs/2309.05595) arguing that Live is Turing complete. I didn't find anyone running a neural network on a DAW's own effects before, but if you know of one please tell me!
 
 It's completely useless, of course. But I've been using reverbs for years and never thought of them as a matrix multiplication, and now I can't unsee it.
@@ -217,6 +218,4 @@ If you have ideas for this, or want to make something with it, talk to me!
 
 [^1]: Max for Live lets you write your own devices, so it would have been cheating. With it you can just run code.
 
-[^2]: 56 tokens, always picking the most likely one. A token here is a piece of a word: "outside" is "out", "s", "id" and "e".
-
-[^3]: There are effects that multiply by an oscillator (ring modulation), or that follow the volume of another track, but afaik none that takes two signals and gives you the exact product.
+[^2]: There are effects that multiply by an oscillator (ring modulation), or that follow the volume of another track, but afaik none that takes two signals and gives you the exact product.
