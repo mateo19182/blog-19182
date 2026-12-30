@@ -33,7 +33,7 @@ You can [download the set](https://files.m19182.dev/ableton-story.zip) (15 MB, y
 
 A [convolution](https://www.3blue1brown.com/lessons/convolutions) reverb works by taking a recording of a space (the impulse response (IR)) and playing a copy of it for every sample of your sound. All those copies, scaled by how loud each sample is, overlap and get added up, and the audio sounds as if it was in the place the IR was recorded.
 
-You know what else is basically scaling and adding? Matmuls! So instead of having the IR of a church, you load the weights of the model there. The matrix is written out one row after another, saved as a WAV and dropped into Hybrid Reverb.
+You know what else is basically scaling and adding? Matmuls! So instead of having the IR of a room, you load the weights of the model there. The matrix is written out one row after another, saved as a WAV and dropped into Hybrid Reverb.
 
 ![A word goes in, gets convolved with the matrix, and the results show up on every 64th sample](/data/ableton/matrix-reverb-light.svg "wide")
 
@@ -64,7 +64,7 @@ The Saturator stock plugin has a mode called Digital Clip that with some changes
 
 In a reverb the weights are fixed, but [attention](https://bbycroft.net/llm) needs to multiply two things that change with every word, and there's no "multiply" device in Live[^2].
 
-The trick is old. [The Babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) multiplied using tables of squares, and in the 60s you could buy [a box that did it](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf) for your analogue computer: if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication). And a smooth distortion curve has a bit of a square in it. Run the sum and the difference of the two signals through the same curve, subtract the results, and what's left is the product. It takes four Saturators in Medium Curve mode, and while it's not super precise, it gets the job done.
+The trick is old. [The Babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) multiplied using tables of squares, and in the 60s you could buy [a box that did it](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf) for your analogue computer: if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication). And a smooth distortion curve has a bit of a square in it. Run the sum and the difference of the two signals through the same curve, subtract the results, and what's left is the product. It takes four Saturators in Medium Curve mode, and it's precise to about 1 part in 100,000, which is really good for a distortion.
 
 ![One of the four Saturators of a multiplier. The bend in the curve does the multiplication](/data/ableton/live-multiply.webp "wide")
 
@@ -109,11 +109,15 @@ And this is a full story, each dot is a click and its height is the token's numb
 
 ![The 60 tokens, with the prompt in grey. The height is the token's number, which is also how late in its frame it clicks](/data/ableton/story-roll-light.svg "wide")
 
+Which reads:
+
+> Once upon a time, there was a little girl named Lily. She loved to play outside in the sun. One day, she saw a big, red ball. She wanted to see what was inside.
+
 ## Fit the model
 
 Not all models work in Ableton... Softmax needs exponentials and a division, and the usual normalisation needs a square root. This one was trained from scratch on [TinyStories](https://arxiv.org/abs/2305.07759) using only operations that we could do.
 
-That makes it a bit worse than [Karpathy's stories260K](https://huggingface.co/karpathy/tinyllamas), which is about the same size and what everyone uses for this kind of experiment.
+That makes it a bit worse than [Karpathy's stories260K](https://huggingface.co/karpathy/tinyllamas), which is about the same size and what everyone uses for this kind of experiment. Loss is how surprised the model is by the real next token, so lower is better:
 
 | Model | Loss |
 |---|---|
@@ -128,7 +132,7 @@ Took a lot of iterations to get this working, these are some of the pitfalls fou
 
 **Exports remember.** Feedback loops and reverb tails are still ringing when you start the next export. So the second test was always contaminated by the first one, which made for very confusing results until we started reloading the set every time.
 
-precision fight... 
+**Tiny errors add up.** At some point it wrote "Once upon a time**n soon happ upric**". Everything was working, only slightly wrong: one volume was off by 0.016%, enough to let a tiny constant through the gates.
 
 </details>
 
@@ -159,7 +163,7 @@ Ableton tries to help you here, when a track is silent it puts its effects to sl
 
 </details>
 
-It learned from 20,000 digits, and got **90.65%** on the test set.
+It learned from 20,000 digits, and got **90.65%** on the test set. The same network in normal Python gets 90.35%, so Ableton matches it.
 
 ![Accuracy while learning. Live and numpy are almost the same line](/data/ableton/mnist-live-light.svg "wide")
 
