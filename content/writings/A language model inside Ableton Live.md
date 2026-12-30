@@ -61,7 +61,7 @@ The Saturator stock plugin has a mode called Digital Clip that with some adjustm
 
 Reverb is not well suited to do [attention](https://bbycroft.net/llm), as that needs to multiply two things that change with every word, unlike the weights that are fixed[^2].
 
-There is one old trick, if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication) ([babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) used this, as well as this curious [box from the 60s](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf)). And a smooth distortion curve has a bit of a square in it. Running the sum and the difference between two signals through the same curve and subtract the results to get the product. It takes four Saturators and precision isn't perfect, but good enough.
+There is one old trick, if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication) ([babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) used this, as well as this curious [box from the 60s](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf)). And a smooth distortion curve has a bit of a square in it. Run the sum and the difference of two signals through the same curve, subtract the results, and you get the product. It takes four Saturators and precision isn't perfect, but good enough.
 
 ![One of the four Saturators of a multiplier. The bend in the curve does the multiplication](/data/ableton/live-multiply.webp)
 
@@ -80,7 +80,7 @@ The odd terms cancel out, and if $f$ is a cubic around $c$ this is exact, there 
 
 To write the next word the model has to look at the previous ones. Usually you keep them in memory (known as [KV cache](https://huggingface.co/blog/not-lain/kv-caching)), but Ableton doesn't have a memory you can easily write to.
 
-It does have return tracks, that can be sent to itself to create a feedback loop, which takes one word and one sample, so when a word comes back doesn't overlap with the others. We have a context size of 64, so a gate is used to mute the ones that overflow.
+It does have return tracks, which can be sent to themselves to create a feedback loop. It lasts one word plus one sample, so when a word comes back it doesn't overlap with the others. The context size is 64, and a gate mutes the ones that overflow.
 
 It's similar to the [tubes of mercury](https://en.wikipedia.org/wiki/Delay-line_memory) that [EDSAC](https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/), one of the earliest digital computers, used in 1949.
 
@@ -97,6 +97,8 @@ At the end the model gives a score to each of the 512 tokens in its vocabulary, 
 $$\max(a, b) = a + (b - a) \cdot \begin{cases} 1 & \text{if } b > a \\ 0 & \text{if not} \end{cases}$$
 
 ![The last round of the tree, building up to the maximum in every word](/data/ableton/live-argmax.webp)
+
+The winner becomes a click, and its position says which token it is.
 
 This is one word from start to finish:
 

@@ -93,6 +93,8 @@ $$\max(a, b) = a + (b - a) \cdot \begin{cases} 1 & \text{si } b > a \\ 0 & \text
 
 ![La última ronda del árbol, subiendo hasta el máximo en cada palabra](/data/ableton/live-argmax.webp)
 
+El ganador se convierte en un clic, y su posición dice qué token es.
+
 Esto es una palabra de principio a fin:
 
 ![Una palabra de principio a fin, todo exportado de Live. Las capas van una detrás de otra, solo se muestra la primera](/data/ableton/one-token-light.svg)
