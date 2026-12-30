@@ -99,6 +99,7 @@ async function loadDoc(path) {
   if (S.remote.has(path)) {
     const f = await api("file", { params: { path } })
     doc = newDoc(path, f.content, f.sha)
+    S.remote.set(path, f.sha)
     if (local && local.text !== f.content) {
       setText(doc, local.text)
       doc.restored = local.baseSha === f.sha ? "same" : "conflict"
@@ -464,12 +465,10 @@ $("#banner").addEventListener("click", async (e) => {
   const act = e.target.dataset?.act
   const doc = S.current
   if (!act || !doc) return
-  if (act === "keep") {
-    // Keep the local text but base it on the current remote version.
-    doc.restored = null
-    doc.sha = S.remote.get(doc.path)
-  } else if (act === "discard") {
-    doc.restored = null
+  // Either way, the next save is based on the current remote version.
+  doc.restored = null
+  doc.sha = S.remote.get(doc.path)
+  if (act === "discard") {
     setText(doc, doc.remote ?? "")
     doc.state = makeState(doc)
     view.setState(doc.state)
