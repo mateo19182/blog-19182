@@ -6,7 +6,6 @@ tags:
   - ai
   - music
   - computers
-draft: true
 ---
 
 A while ago someone put [a language model inside a font](https://fuglede.github.io/llama.ttf/). I remember being really impressed, and when I saw [this post](https://x.com/divagr1925/status/2137576973618872464) of one running inside an mp4, I immediately got to work on finding the weirdest place you can run a LM on.
