@@ -1,6 +1,6 @@
 ---
 title: Training AI models with Ableton stock effects
-summary: Using only Ableton's stock audio effects, we can create some of the primitives for ML work, that allow us to train and do inference of different AI models
+summary: Using only Ableton's stock audio effects, I built some of the primitives for ML work, enough to train and run different AI models
 date: 2026-12-29
 tags:
   - ai
@@ -31,13 +31,13 @@ You can [download the set](https://files.m19182.dev/ableton-story.zip) (15 MB, y
 
 ## Reverb
 
-A [convolution](https://www.3blue1brown.com/lessons/convolutions) reverb works by taking a recording of a space (the [impulse response](http://legacy.spa.aalto.fi/projects/poririrs/) (IR)) and playing a copy of it for every sample of your sound, scaled by how loud each sample is, overlap and get added up, which gives the effect of the audio sounding as if it was in the place the IR was recorded.
+A [convolution](https://www.3blue1brown.com/lessons/convolutions) reverb works by taking a recording of a space (the [impulse response](http://legacy.spa.aalto.fi/projects/poririrs/) (IR)) and playing a copy of it for every sample of your sound, scaled by how loud that sample is. All those copies overlap and get added up, and the audio sounds as if it was in the place the IR was recorded.
 
 You know what else is basically scaling and adding? Matmuls! So instead of having the IR of a room, you load the weights of the model there. The matrix is written as a WAV and dropped into Hybrid Reverb as the IR.
 
 ![A word goes in, gets convolved with the matrix, and the results show up on every 64th sample](/data/ableton/matrix-reverb-light.svg "wide")
 
-One in every 64 samples is a number we want, the rest are rows half overlapped with the next one that get muted later.
+One in every 64 samples is a useful number, the rest are rows half overlapped with the next one that get muted later.
 
 ![The same thing in Live. The orange waveform is a matrix from the first layer of the model](/data/ableton/live-matrix.webp "wide")
 
@@ -56,13 +56,13 @@ Hybrid Reverb isn't a perfect convolver though. It multiplies the impulse respon
 
 ## Distortion
 
-Any self-respecting neural network needs some non-linearities, and we can do that with distortion.
+Any self-respecting neural network needs some non-linearities, and distortion can do that.
 
 The Saturator stock plugin has a mode called Digital Clip that with some adjustments can be used to build a [ReLU](https://en.wikipedia.org/wiki/Rectified_linear_unit), a gate (to remove the garbage from the reverb) and a comparator (subtract two signals, make the result absurdly loud and clip it, so you get +1 or -1 depending on which one was bigger).
 
 ### Multiplying two sounds
 
-Reverb is not well suited to do [attention](https://bbycroft.net/llm), as that needs to multiply two things that change with every word, unlike the weights that are fixed.
+Reverb is not well suited to do [attention](https://bbycroft.net/llm), as that needs to multiply two things that change with every word, unlike the weights that are fixed[^2].
 
 There is one old trick, if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication)  ([babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) used this, as well as this curious [box from the 60s ](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf)). And a smooth distortion curve has a bit of a square in it. Run the sum and the difference of the two signals through the same curve, subtract the results, and what's left is the product. It takes four Saturators and precision isn't perfect, but good enough.
 
@@ -71,7 +71,7 @@ There is one old trick, if you can square things, [you can multiply them](https:
 <details markdown="1">
 <summary>The four saturators</summary>
 
-With $u = a + b$ and $v = a - b$, we know that $u^2 - v^2 = 4ab$. To get the squares out of a curve $f$, sit on a point $c$ of it and go a bit to each side:
+With $u = a + b$ and $v = a - b$, you get $u^2 - v^2 = 4ab$. To get the squares out of a curve $f$, sit on a point $c$ of it and go a bit to each side:
 
 $$f(c+\varepsilon u) + f(c-\varepsilon u) - f(c+\varepsilon v) - f(c-\varepsilon v) \approx \varepsilon^2 f''(c)\,(u^2 - v^2)$$
 
@@ -87,15 +87,25 @@ What it has is return tracks, and you can send a return track to itself. The loo
 
 ![Every word pushes the previous ones a slot to the right](/data/ableton/kv-loop-light.svg "wide")
 
-Gave the model a context window of 64 tokens and a gate at the end that erases the expired ones. The delay that makes the loop last one word is another reverb, with an impulse response that is all silence and then a single click at the end:
+Words can't go round forever though. They move one sample on every lap, so after 64 laps they would run into the space of the next number. Before that happens, a gate mutes them. That's the context window: the model only remembers the last 64 tokens.
+
+The delay in the loop is also a reverb. Its impulse response is 3.43 seconds of silence and then a single click, so whatever goes in comes out once, 3.43 seconds later:
 
 ![A layer's memory loop. That impulse response is silence and then a single click at the end: a 3.43 second delay](/data/ableton/live-loop.webp "wide")
 
 ## Choosing a word
 
-At the end the model gives a score to each of the 512 tokens in its vocabulary. To get the one with the highest score (argmax), we built as a comparator binary reduction tree, comparing in pairs until one is left.
+At the end the model gives a score to each of the 512 tokens in its vocabulary, one after another on the same track. The next word is the one with the highest score (argmax), and getting it takes two steps.
+
+First, find the highest score. The comparator from before can tell which of two numbers is bigger, and with a multiplier you can keep that one:
+
+$$\max(a, b) = a + (b - a) \cdot \begin{cases} 1 & \text{if } b > a \\ 0 & \text{if not} \end{cases}$$
+
+To do it for all 512, I compare the track with a copy of itself delayed by one score, so every position keeps the bigger of two neighbours. Then the same again with a delay of 2, and every position has the biggest of 4. With a delay of 4, the biggest of 8, and so on. After 9 rounds the last position has the biggest of all 512. This is a binary reduction tree, built out of delays.
 
 ![The last round of the tree, building up to the maximum in every word](/data/ableton/live-argmax.webp "wide")
+
+Now I have the highest score, but not which token it belongs to. So a reverb repeats that maximum over all 512 positions, and another comparator checks every score against it. Only the winner is that high, so it turns into a click and the rest into silence. Where the click lands says which token it is, and it goes back to the start as the next input.
 
 This is one word from start to finish:
 
@@ -113,13 +123,13 @@ Which reads:
 
 > Once upon a time, there was a little girl named Lily. She loved to play outside in the sun. One day, she saw a big, red ball. She wanted to see what was inside.
 
-I've not yet figured out how to do all operations I would have liked in Ableton. Softmax needs exponentials and a division, and the normalisation needs a square root. The model I used was trained from scratch on [TinyStories](https://arxiv.org/abs/2305.07759) using only operations that we knew we could do. That makes it a bit worse than the reference [Karpathy's stories260K](https://huggingface.co/karpathy/tinyllamas).
+I've not yet figured out how to do all operations I would have liked in Ableton. Softmax needs exponentials and a division, and the normalisation needs a square root. The model I used was trained from scratch on [TinyStories](https://arxiv.org/abs/2305.07759) using only operations that I knew I could do. That makes it a bit worse than the reference [Karpathy's stories260K](https://huggingface.co/karpathy/tinyllamas).
 
-Took a lot of iterations to get this working, and had some annoying problems, like feedback loops and reverb tails that kept ringing when you start a second export, which made for very confusing results until we started reloading the set every time. Also tiny errors add up, and having one volume off by 0.016% was enough to fuck all up.
+Took a lot of iterations to get this working, and had some annoying problems, like feedback loops and reverb tails that kept ringing when you start a second export, which made for very confusing results until I started reloading the set every time. Also tiny errors add up, and having one volume off by 0.016% was enough to fuck all up.
 
 ## Learning inside Ableton
 
-If we can do inference, we can probably do training in here too!
+If inference works, training should probably work in here too!
 
 For this one the weights are sound, and they go around in a feedback loop, and each time they pass by they get corrected a bit. The dataset is also a WAV file, and the learning rate is an automation lane going down. Since the error is also a track, you can hear it get quieter as it learns.
 
@@ -176,14 +186,14 @@ A tree with a big smile, sure. It's exactly what the same model writes in normal
 | Parameters | 230k | 311k |
 | Loss (lower is better) | 1.44 | 1.47 |
 
-So it's cheaper to run, but not smarter: it's slightly worse even with more parameters, and with a similar size attention wins clearly (1.36). The losses are from a different test than the table above, that's why attention doesn't have the same number.
+So it's cheaper to run, but not smarter: it's slightly worse even with more parameters, and with a similar size attention wins clearly (1.36).
 
 <details markdown="1">
 <summary>Two things that broke</summary>
 
 **12 return tracks.** That's the maximum in Ableton. The first version had four echoes per layer and needed 21, and it crashed while loading. With two per layer it needs 11.
 
-**Ties.** With "Once upon a time", at some point the two best words are almost tied (0.001 apart), which is too close for the comparator. In our simulation it picks a mix of both, and the text falls apart from there. So I have to admit "Tom and Sue" was chosen because it has no ties that close.
+**Ties.** With "Once upon a time", at some point the two best words are almost tied (0.001 apart), which is too close for the comparator. In my simulation it picks a mix of both, and the text falls apart from there. So I have to admit "Tom and Sue" was chosen because it has no ties that close.
 
 </details>
 
