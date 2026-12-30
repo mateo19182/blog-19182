@@ -9,33 +9,31 @@ tags:
 draft: true
 ---
 
-A while ago someone put [a language model inside a font](https://fuglede.github.io/llama.ttf/). I remember being really impressed, and when I saw [this post](https://x.com/divagr1925/status/2137576973618872464) of another one running inside an mp4, I immediately got to work on finding the weirdest place you can run a LM on.
+A while ago someone put [a language model inside a font](https://fuglede.github.io/llama.ttf/). I remember being really impressed, and when I saw [this post](https://x.com/divagr1925/status/2137576973618872464) of one running inside an mp4, I immediately got to work on finding the weirdest place you can run a LM on.
 
-some other examples, svgs, etc
+Turns out people have run language models in [CSS](https://github.com/Metrix187/qwennie), [Minecraft redstone](https://github.com/sammyuri/craftgpt), [FFmpeg filters](https://www.rajapatnaik.com/blog/2026/11/23/ffmpeg-language-model), [a spreadsheet](https://spreadsheets-are-all-you-need.ai/), [SQL](https://explainextended.com/2023/12/31/happy-new-year-15/), [a PDF](https://github.com/EvanZhouDev/llm.pdf), [a Game Boy Color](https://github.com/maddiedreese/gbc-transformer) and even [inside another language model](https://github.com/divagr18/QwenPU).
 
-I spend a lot of hours in [Ableton Live](https://www.ableton.com/en/live/), so the obvious question was: can it run there?
+At some point of my life, I thought I was going to be a music producer, and spent an ungodly amount of hours in [Ableton](https://www.ableton.com/en/), and got the idea that audio effects can kind of work as ML primitives. At the end of the day, both are just math, just need to find a way to fit them, which worked much better than I expected!
 
-It can! This is a transformer with 230 thousand parameters, running on the effects that come with Live 11 Suite. No plugins and no Max for Live[^1]. I gave it "Once upon a time" and it wrote:
+I gave it "Once upon a time" and it wrote:
 
 > Once upon a time, there was a little girl named Lily. She loved to play outside in the sun. One day, she saw a big, red ball. She wanted to see what was inside.
 
 **[VIDEO: goes here once the final cut is ready]**
 
-Not Shakespeare, but it's exactly what the same model writes in PyTorch, token by token[^2]. Each token takes 3.44 seconds of audio, so the story is about three and a half minutes long and Live needs around 35 to export it.
+Each token takes 3.44 seconds of audio (I'm sure this can be optimised), so this story[^2] is about three and a half minutes long and Ableton takes around 35 to export it.
 
-To be clear on what is happening where: a Python script trains the model and writes the Live set, with the weights saved as audio files, and another one reads the exported audio and turns it back into words. Everything in between (every multiplication, the attention, choosing the next word and feeding it back in) is done by Live. Also, I didn't build this by hand, an AI agent did most of the work. More on that [below](#who-built-this).
+Weights are saved as audio files, and input tokens are encoded into audio too. The output audio file after exporting can then be decoded into the result. Everything in between is done inside stock effects in Ableton (no plugins, no M4L[^1]).
 
-My objective with this post is to explain how it works to someone who has used a DAW *or* knows a bit about neural networks, without needing both. The maths is folded, skip it if you want.
+A neural network is mostly lists of numbers being multiplied and added. Audio is also a list of numbers (48,000 per second in this case). Turns out you only need 3, reverb, distortion and gain to make this work. This post will go over some of the clever tricks, most of them discovered by Claude, that make this possible.
 
 ## The set
 
 ![Part of the arrangement. Blue tracks are reverbs, red are saturators, grey ones add signals together. The green clips are the exported audio of the track above them](/data/ableton/live-tracks.webp "wide")
 
-It has 713 tracks, with 313 Hybrid Reverbs, 339 Saturators and about a thousand Utilities. There are only 4 audio clips in the whole thing: a clock that ticks once per word, a start marker and two for the prompt. The rest of the sound is made by the set. Here blue tracks are reverbs, red ones are saturators and the grey ones just add things together (the green clips are only for looking, they're the exported audio of the track above).
+It has 713 tracks, with 313 Hybrid Reverbs, 339 Saturators and about a thousand Utilities.
 
 You can [download the set](https://files.m19182.dev/ableton-story.zip) (15 MB, you need Live 11 Suite) and make it write the story yourself. Before opening it set the audio device to "No Device" and turn your volume down, it's too heavy to play live and it doesn't sound nice. The README inside explains how to export it and read the words.
-
-A neural network is mostly lists of numbers being multiplied and added. Audio is also a list of numbers, 48,000 of them per second, so a word can be a burst of 64 samples. Now we need effects that do the right maths to it, and it turns out you only need two: a reverb and a distortion.
 
 ## A matrix is a reverb
 
