@@ -60,8 +60,6 @@ Any self-respecting neural network needs some non-linearities, and distortion ca
 
 The Saturator stock plugin has a mode called Digital Clip that with some adjustments can be used to build a [ReLU](https://en.wikipedia.org/wiki/Rectified_linear_unit), a gate (to remove the garbage from the reverb) and a comparator (subtract two signals, make the result absurdly loud and clip it, so you get +1 or -1 depending on which one was bigger).
 
-### Multiplying two sounds
-
 Reverb is not well suited to do [attention](https://bbycroft.net/llm), as that needs to multiply two things that change with every word, unlike the weights that are fixed[^2].
 
 There is one old trick, if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication)  ([babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) used this, as well as this curious [box from the 60s ](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf)). And a smooth distortion curve has a bit of a square in it. Run the sum and the difference of the two signals through the same curve, subtract the results, and what's left is the product. It takes four Saturators and precision isn't perfect, but good enough.
@@ -129,55 +127,44 @@ Took a lot of iterations to get this working, and had some annoying problems, li
 
 ## Learning inside Ableton
 
-If inference works, training should probably work in here too!
+If inference works, training should probably work in here too! Chose [MNIST](https://en.wikipedia.org/wiki/MNIST_database) (recognising handwritten digits) as it's a classic, with a small network (196 inputs, 32 neurons, 10 outputs).
 
-For this one the weights are sound, and they go around in a feedback loop, and each time they pass by they get corrected a bit. The dataset is also a WAV file, and the learning rate is an automation lane going down. Since the error is also a track, you can hear it get quieter as it learns.
-
-Chose [MNIST](https://en.wikipedia.org/wiki/MNIST_database) (recognising handwritten digits) as it's a classic, with a small network (196 inputs, 32 neurons, 10 outputs).
-
-It does real backpropagation, 7.5 times per second. This is how the error sounds in the first 6 seconds, and then 6 seconds after almost 20,000 digits:
+For this one the weights are an audio clip, and they go around in a feedback loop, and each time they pass by they get corrected a bit. The dataset is also a WAV file, and the learning rate is an automation lane going down. Since the error is also a track, you can hear it get quieter as it learns. This is how the error sounds in the first 6 seconds, and then 6 seconds after almost 20,000 digits:
 
 <audio controls preload="none" src="/data/ableton/mnist-error.webm"></audio>
 
 This set is [here](https://files.m19182.dev/ableton-mnist.zip) if you want to try it (6 MB with the 22,000 digits inside).
 
 <details markdown="1">
-<summary>Backpropagation with one multiplier and one reverb</summary>
+<summary>Backprop with one multiplier and one reverb</summary>
 
-Training needs three products: the weights times the input (forward), the transposed weights times the error (backward), and the error times the input (the update). They all use the multiplier from before, and what changes is the reverb around it.
+Training needs three products: the weights times the input (forward, with a reverb whose impulse response is a flat box), the transposed weights times the error (backward, with a reverb that's a comb of clicks), and the error times the input (the update, multiply the held error by the repeated input).
 
-- **Forward:** multiply the weights by the input repeated once per row, then add up each row, with a reverb whose impulse response is a flat box.
-- **Backward:** multiply the weights by the error, held for a whole row, then add across rows, with a reverb that's a comb of clicks.
-- **Update:** multiply the held error by the repeated input. No reverb afterwards, it already comes out in the same order as the weights.
-
-Ableton tries to help you here, when a track is silent it puts its effects to sleep to save CPU, and they wake up one sample late. So the weights were slowly sliding out of place, one sample per image. The fix is a very quiet constant that keeps everyone awake.
+Ableton tries to help, when a track is silent it puts its effects to sleep to save CPU, and they wake up one sample late, making the weights slowly slide out of place. Fix by having a very quiet constant keeping all awake.
 
 </details>
 
-It learned from 20,000 digits, and got **90.65%** on the test set. The same network in normal Python gets 90.35%, so Ableton matches it.
+It learned from 20,000 digits, and got 90.65% on the test set.
 
 ![Accuracy while learning. Live and numpy are almost the same line](/data/ableton/mnist-live-light.svg "wide")
 
-And since the weights are sound, you can record them and watch it learn. Each square is what one of the 32 neurons looks for: orange is where it wants ink and blue where it doesn't. They start as noise, and end up looking for bits of strokes and curves (some of them never learn much).
+And since the weights are sound, one can also record them and watch them learn. Each square is what one of the 32 neurons looks for, starting as noise and ending up looking for bits of strokes and curves (though some of them never learn much).
 
 ![The weights of the 32 neurons while they learn, from noise to strokes and curves, recorded from the feedback loop in Live](/data/ableton/mnist-filters.webp "wide")
 
-That's 49 minutes of audio, and it took Live about 2 hours to export. It's extremely inefficient! Ableton was never built for something like this. I ran it on a Linux server through [Wine](https://www.winehq.org/), and the agent writes the project files directly (an `.als` is just compressed XML) and talks to Live with a small script that sits where a MIDI controller would go. For the few things that can't be done that way, it looks at a virtual screen and clicks on the menus.
+This took Ableton about 2 hours to export. It's extremely inefficient! It was never built for something like this. I ran all these experiments on a Linux server through [Wine](https://www.winehq.org/), and the agent writes the project files directly (an `.als` is just compressed XML) and talks to Live with a small script that sits where a MIDI controller would go. For the few things that can't be done that way, it looks at a virtual screen and clicks on the menus.
 
-## A model made of echoes
+## Echoes
 
-The transformer works, but it's a bit forced. Most of the set is there for attention, which isn't something audio effects do naturally. So I tried going the other way: use a model that already looks like audio.
+The transformer works, but it's a bit forced. I tried going from the other direction, using a model that looks more like audio.
 
-There's a family of models ([S4](https://arxiv.org/abs/2111.00396), [Hyena](https://arxiv.org/abs/2302.10866)) that replace attention with filters, and filters are what a DAW is made of. In this version, each layer remembers the previous words in two ways:
+There's a family of models ([S4](https://arxiv.org/abs/2111.00396), [Hyena](https://arxiv.org/abs/2302.10866)) that replace attention with filters. In this case, I made each layer remember the previous words with two delays.
 
-- **Two echoes.** A return track that feeds itself, but a bit quieter each time, so old words fade out instead of being erased. It's just a feedback delay! The model learns how long each echo lasts, and every layer ended up with a short one (up to 3 words) and a long one (14 to 26 words).
-- **The last 4 words, exact.** The same matrix reverb from before, with silence in front of the matrix so that it answers one, two or three words later.
+A return track that feeds itself, but a bit quieter each time, so old words fade out. The model learns how long each echo lasts, and every layer ended up with a short one (up to 3 words) and a long one (14 to 26 words). Ableton has a maximum of 12 return tracks, which limited the amount of echoes I could use. I'm sure something could have been done using effect racks.
 
 I trained it from scratch, gave it "Tom and Sue" and Ableton wrote:
 
-> Tom and Sue were playing in the park. They saw a big tree with a big smile. They were very happy. They played
-
-A tree with a big smile, sure. It's exactly what the same model writes in normal Python, token by token.
+> Tom and Sue were playing in the park. They saw a big tree with a big smile. They were very happy.
 
 | | Attention | Echoes |
 |---|---|---|
@@ -186,22 +173,11 @@ A tree with a big smile, sure. It's exactly what the same model writes in normal
 | Parameters | 230k | 311k |
 | Loss (lower is better) | 1.44 | 1.47 |
 
-So it's cheaper to run, but not smarter: it's slightly worse even with more parameters, and with a similar size attention wins clearly (1.36).
-
-<details markdown="1">
-<summary>Two things that broke</summary>
-
-**12 return tracks.** That's the maximum in Ableton. The first version had four echoes per layer and needed 21, and it crashed while loading. With two per layer it needs 11.
-
-**Ties.** With "Once upon a time", at some point the two best words are almost tied (0.001 apart), which is too close for the comparator. In my simulation it picks a mix of both, and the text falls apart from there. So I have to admit "Tom and Sue" was chosen because it has no ties that close.
-
-</details>
+So it's cheaper to run, but not smarter: it's slightly worse even with more parameters.
 
 ## What's next
 
-There's a lot left to optimise. The one hot encoding wastes a lot of audio, and choosing a word should survive a tie.
-
-If you have ideas for this, or want to make something with it, talk to me!
+There's a lot left to optimise. The one hot encoding wastes a lot of audio, and many other avenues to explore like encoding numbers as frequencies and using resonators... If you have ideas for this, or want to make something with it, let's talk!
 
 [^1]: Max for Live lets you write your own devices, so it would have been cheating. With it you can just run code.
 
