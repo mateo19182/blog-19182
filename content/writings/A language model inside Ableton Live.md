@@ -21,9 +21,7 @@ A neural network is mostly lists of numbers being multiplied and added. Audio is
 
 ## The set
 
-Weights are saved as audio files, and input tokens are encoded into audio too. The output audio file after exporting can then be decoded into the result. Everything in between is done inside stock effects in Ableton (no plugins, no M4L[^1]).
-
-Each token takes 3.44 seconds of audio (This can definitely be optimised, currently it's a naive one hot encoding), so this story is about three and a half minutes long. Ableton took around 35 to export it.
+Weights are saved as audio files, and input tokens are encoded into audio too. The output audio file after exporting can then be decoded into the result. Everything in between is done inside stock effects in Ableton (no plugins, no M4L[^1]). Each token takes 3.44 seconds of audio (This can definitely be optimised, currently it's a naive one hot encoding).
 
 ![Part of the arrangement. Blue tracks are reverbs, red are saturators, grey ones add signals together. The green clips are the exported audio of the track above them](/data/ableton/live-tracks.webp "wide")
 
@@ -31,40 +29,36 @@ It has 713 tracks, with 313 Hybrid Reverbs, 339 Saturators and about a thousand 
 
 You can [download the set](https://files.m19182.dev/ableton-story.zip) (15 MB, you need Live 11 Suite) and explore it, really recommend to turn the volume down, it's not made for human ears.
 
-## A matrix is a reverb
+## Matrix as a reverb
 
-A convolution reverb works by taking a recording of a space (the impulse response, a clap in a church for example) and playing a copy of it for every single sample of your sound, scaled by how loud that sample is. All those copies overlap and get added up, and it sounds like you are in the church.
+A convolution reverb works by taking a recording of a space (the impulse response (IR)) and playing a copy of it for every sample of your sound. All those copies overlap and as they get added up, scaled by their intensity, and the audio sounds as if it was in the place the IR was recorded.
 
-Scaling and adding is also what multiplying by a matrix is. So instead of a church, you load the weights of the model. The matrix is written out one row after another, saved as a WAV and dropped into Hybrid Reverb.
+You know what else is basically scaling and adding? Matmuls! So instead of having the IR of a church, you load the weights of the model there. The matrix is written out one row after another, saved as a WAV and dropped into Hybrid Reverb.
 
 ![A word goes in, gets convolved with the matrix, and the results show up on every 64th sample](/data/ableton/matrix-reverb-light.svg "wide")
 
-One in every 64 samples that come out is a number we want. The ones in between are rows half overlapped with the next one, and get muted later. This is the same thing in Live, the orange waveform is a matrix from the first layer:
+One in every 64 samples is a number we want, rest are rows half overlapped with the next one that get muted later. In Ableton looks like this, the orange waveform being a matrix from the first layer:
 
 ![The same thing in Live. The orange waveform is a matrix from the first layer of the model](/data/ableton/live-matrix.webp "wide")
 
-This is the part I like the most. Everything the model knows is in a folder of impulse responses (13 minutes of them, counting delays and other plumbing), and you could load them on a vocal if you wanted to.
+The whole model is a folder of impulse responses (13 minutes of them, counting delays and other misc).
 
 <details markdown="1">
-<summary>Why this works, and what Hybrid Reverb does to your matrix</summary>
+<summary>Some more detail on why this works</summary>
 
 Convolution is $y[n] = \sum_i x[i]\,h[n-i]$. If $h$ holds each row of $W$ reversed, laid end to end, then at $n = 64k + 63$ the sum is row $k$ times $x$, which is exactly $(Wx)_k$.
 
-If you use the columns instead, a spread out input gives you a packed output. Transformers use matrices in pairs, so one of each kind can be chained without having to rearrange anything in the middle.
+There's a catch: the numbers go in packed together, but the results come out spread, one every 64 samples. So you can't plug the output straight into another reverb like this one. However, if you store the matrix by columns instead of rows, the opposite happens: spread numbers go in and packed ones come out. Transformers mostly use matrices in pairs, so the first goes by rows, the second by columns, and everything ends up packed again:)
 
-Hybrid Reverb isn't a perfect convolver though. We measured it: it multiplies the impulse response by a slow fade ($e^{-t/3.927}$, with $t$ in seconds), normalises its volume and comes out 2 samples late. All of it is predictable, so the files are saved with the opposite fade and the gain gets corrected with a Utility.
+Hybrid Reverb isn't a perfect convolver though. It multiplies the impulse response by a slow fade ($e^{-t/3.927}$, with $t$ in seconds), normalises its volume and comes out 2 samples late. Took a while to reverse engineer this, but easy to undo so the files are saved with the opposite fade.
 
 </details>
 
-## Everything else is distortion
+## Distortion
 
-If you only multiply matrices, all the layers collapse into a single one. A network needs something non-linear in between, and in a DAW that is distortion.
+A network needs something non-linear, and in a DAW that is distortion.
 
-Saturator has a mode called Digital Clip that leaves the sound alone until it hits the ceiling, and then cuts it flat. With that and some volume changes you can build:
-
-- **ReLU**, the usual activation (negative numbers become zero): push the signal down so the negative part gets cut off, then bring it back up.
-- **A gate**, that lets through only the samples you want. This is how the garbage from the reverb gets removed.
-- **A comparison**: subtract two signals, make the result absurdly loud and clip it. You get +1 or -1 depending on which one was bigger.
+The saturator stock plugin has a mode called Digital Clip that with some changes can be used to build a ReLU, a gate (to remove the garbage from the reverb) and a comparator (subtract two signals, make the result absurdly loud and clip it. You get +1 or -1 depending on which one was bigger)
 
 ### Multiplying two sounds
 
