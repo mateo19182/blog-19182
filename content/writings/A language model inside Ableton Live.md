@@ -19,7 +19,7 @@ At some point in my life, I thought I was going to be a music producer, and spen
 
 A neural network is mostly lists of numbers being multiplied and added. Audio is also a list of numbers (48,000 per second in this case), and audio effects are math operations. This post will go over some of the clever tricks, most of them discovered by Claude, that make this possible.
 
-## The set
+## Inference
 
 Weights are saved as audio files, and input tokens are encoded into audio too. The output audio file after exporting can then be decoded into the result. Everything in between is done inside stock effects in Ableton (no plugins, no M4L[^1]). Each token takes 3.44 seconds of audio (this can definitely be optimised, currently it's a naive [one hot encoding](https://en.wikipedia.org/wiki/One-hot)).
 
@@ -77,7 +77,7 @@ The odd terms cancel out, and if $f$ is a cubic around $c$ this is exact, there 
 
 </details>
 
-## Memory as a feedback loop
+## KV cache
 
 To write the next word the model has to look at the previous ones. Usually you keep them in memory (known as [KV cache](https://huggingface.co/blog/not-lain/kv-caching)), but Ableton doesn't have a memory you can easily write to.
 
@@ -91,7 +91,7 @@ The delay in the loop is also a reverb. Its impulse response is 3.43 seconds of 
 
 ![A layer's memory loop. That impulse response is silence and then a single click at the end: a 3.43 second delay](/data/ableton/live-loop.webp "wide")
 
-## Choosing a word
+## Argmax
 
 At the end the model gives a score to each of the 512 tokens in its vocabulary, one after another on the same track. The next word is the one with the highest score (argmax), and getting it takes two steps.
 
@@ -125,7 +125,7 @@ I've not yet figured out how to do all operations I would have liked in Ableton.
 
 Took a lot of iterations to get this working, and had some annoying problems, like feedback loops and reverb tails that kept ringing when you start a second export, which made for very confusing results until I started reloading the set every time. Also tiny errors add up, and having one volume off by 0.016% was enough to fuck all up.
 
-## Learning inside Ableton
+## Training
 
 If inference works, training should probably work in here too! Chose [MNIST](https://en.wikipedia.org/wiki/MNIST_database) (recognising handwritten digits) as it's a classic, with a small network (196 inputs, 32 neurons, 10 outputs).
 
@@ -175,7 +175,7 @@ I trained it from scratch, gave it "Tom and Sue" and Ableton wrote:
 
 So it's cheaper to run, but not smarter: it's slightly worse even with more parameters.
 
-## What's next
+## Next
 
 There's a lot left to optimise. The one hot encoding wastes a lot of audio, and many other avenues to explore like encoding numbers as frequencies and using resonators... If you have ideas for this, or want to make something with it, let's talk!
 
