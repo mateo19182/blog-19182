@@ -44,7 +44,7 @@ One in every 64 samples is a number we want, rest are rows half overlapped with 
 The whole model is a folder of impulse responses (13 minutes of them, counting delays and other misc).
 
 <details markdown="1">
-<summary>Some more detail on why this works</summary>
+<summary>Some more detail on how this works</summary>
 
 Convolution is $y[n] = \sum_i x[i]\,h[n-i]$. If $h$ holds each row of $W$ reversed, laid end to end, then at $n = 64k + 63$ the sum is row $k$ times $x$, which is exactly $(Wx)_k$.
 
@@ -62,9 +62,9 @@ The saturator stock plugin has a mode called Digital Clip that with some changes
 
 ### Multiplying two sounds
 
-The hard one. In a reverb the weights are fixed, but attention needs to multiply two things that change with every word, and there's no "multiply" device in Live[^3].
+In a reverb the weights are fixed, but attention needs to multiply two things that change with every word, and there's no "multiply" device in Live[^2].
 
-The trick is old, analogue computers did it: if you can square things, you can multiply them. And a smooth distortion curve has a bit of a square hiding in it. Run the sum and the difference of the two signals through the same curve, subtract the results, and what's left is the product. It takes four Saturators in Medium Curve mode and it's precise to about 1 part in 100,000, honestly better than I would have expected from a distortion. This is one of the four, the bend in the curve is what does the multiplication:
+The trick is old, [analogue computers did it](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication): if you can square things, you can multiply them. And a smooth distortion curve has a bit of a square in it. Run the sum and the difference of the two signals through the same curve, subtract the results, and what's left is the product. It takes four Saturators in Medium Curve mode, while it's not super precise, it gets the job done.
 
 ![One of the four Saturators of a multiplier. The bend in the curve does the multiplication](/data/ableton/live-multiply.webp "wide")
 
@@ -75,7 +75,7 @@ With $u = a + b$ and $v = a - b$, we know that $u^2 - v^2 = 4ab$. To get the squ
 
 $$f(c+\varepsilon u) + f(c-\varepsilon u) - f(c+\varepsilon v) - f(c-\varepsilon v) \approx \varepsilon^2 f''(c)\,(u^2 - v^2)$$
 
-The odd terms cancel out, and if $f$ is a cubic around $c$ this is exact, there are no higher terms left. Medium Curve happens to be a cubic around 0.5. Our first attempt was with Analog Clip, which is a straight line until 0.72, so $f'' = 0$ and the answer was always nothing.
+The odd terms cancel out, and if $f$ is a cubic around $c$ this is exact, there are no higher terms left. Medium Curve happens to be a cubic around 0.5. Our first attempt was with Analog Clip, which is a straight line until 0.72.
 
 </details>
 
