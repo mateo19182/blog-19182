@@ -21,17 +21,17 @@ A neural network is mostly lists of numbers being multiplied and added. Audio is
 
 ## The set
 
-Weights are saved as audio files, and input tokens are encoded into audio too. The output audio file after exporting can then be decoded into the result. Everything in between is done inside stock effects in Ableton (no plugins, no M4L[^1]). Each token takes 3.44 seconds of audio (This can definitely be optimised, currently it's a naive one hot encoding).
+Weights are saved as audio files, and input tokens are encoded into audio too. The output audio file after exporting can then be decoded into the result. Everything in between is done inside stock effects in Ableton (no plugins, no M4L[^1]). Each token takes 3.44 seconds of audio (This can definitely be optimised, currently it's a naive [one hot encoding](https://en.wikipedia.org/wiki/One-hot)).
 
 ![Part of the arrangement. Blue tracks are reverbs, red are saturators, grey ones add signals together. The green clips are the exported audio of the track above them](/data/ableton/live-tracks.webp "wide")
 
-It has 713 tracks, with 313 Hybrid Reverbs, 339 Saturators and about a thousand Utilities.
+It has 713 tracks, with 313 [Hybrid Reverbs](https://www.ableton.com/en/live-manual/11/live-audio-effect-reference/#hybrid-reverb), 339 [Saturators](https://www.ableton.com/en/live-manual/11/live-audio-effect-reference/#saturator) and about a thousand Utilities.
 
 You can [download the set](https://files.m19182.dev/ableton-story.zip) (15 MB, you need Live 11 Suite) and explore it, really recommend to turn the volume down, it's not made for human ears.
 
 ## Matrix as a reverb
 
-A convolution reverb works by taking a recording of a space (the impulse response (IR)) and playing a copy of it for every sample of your sound. All those copies overlap and as they get added up, scaled by their intensity, and the audio sounds as if it was in the place the IR was recorded.
+A [convolution](https://www.3blue1brown.com/lessons/convolutions) reverb works by taking a recording of a space (the impulse response (IR)) and playing a copy of it for every sample of your sound. All those copies overlap and as they get added up, scaled by their intensity, and the audio sounds as if it was in the place the IR was recorded.
 
 You know what else is basically scaling and adding? Matmuls! So instead of having the IR of a church, you load the weights of the model there. The matrix is written out one row after another, saved as a WAV and dropped into Hybrid Reverb.
 
@@ -62,9 +62,9 @@ The saturator stock plugin has a mode called Digital Clip that with some changes
 
 ### Multiplying two sounds
 
-In a reverb the weights are fixed, but attention needs to multiply two things that change with every word, and there's no "multiply" device in Live[^2].
+In a reverb the weights are fixed, but [attention](https://bbycroft.net/llm) needs to multiply two things that change with every word, and there's no "multiply" device in Live[^2].
 
-The trick is old, [analogue computers did it](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication): if you can square things, you can multiply them. And a smooth distortion curve has a bit of a square in it. Run the sum and the difference of the two signals through the same curve, subtract the results, and what's left is the product. It takes four Saturators in Medium Curve mode, while it's not super precise, it gets the job done.
+The trick is old. [The Babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) multiplied using tables of squares, and in the 60s you could buy [a box that did it](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf) for your analogue computer: if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication). And a smooth distortion curve has a bit of a square in it. Run the sum and the difference of the two signals through the same curve, subtract the results, and what's left is the product. It takes four Saturators in Medium Curve mode, while it's not super precise, it gets the job done.
 
 ![One of the four Saturators of a multiplier. The bend in the curve does the multiplication](/data/ableton/live-multiply.webp "wide")
 
@@ -81,9 +81,9 @@ The odd terms cancel out, and if $f$ is a cubic around $c$ this is exact, there 
 
 ## Memory is a feedback loop
 
-To write the next word the model has to look at the previous ones. Usually you keep them in memory (the KV cache), but Live doesn't have a memory you can write to.
+To write the next word the model has to look at the previous ones. Usually you keep them in memory (the [KV cache](https://huggingface.co/blog/not-lain/kv-caching)), but Live doesn't have a memory you can write to.
 
-What it has is return tracks, and you can send a return track to itself. That's how you'd do a dub delay: the sound goes round and round. Here the loop takes exactly one word *plus one sample*. When a word comes back it lands one sample later than the new one, right in the gap next to it.
+What it has is return tracks, and you can send a return track to itself. That's how you'd do a dub delay: the sound goes round and round. This isn't as crazy as it sounds: in 1949, [EDSAC](https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/) kept its memory as sound going round in [tubes of mercury](https://en.wikipedia.org/wiki/Delay-line_memory). Here the loop takes exactly one word *plus one sample*. When a word comes back it lands one sample later than the new one, right in the gap next to it.
 
 ![Every word pushes the previous ones a slot to the right](/data/ableton/kv-loop-light.svg "wide")
 
