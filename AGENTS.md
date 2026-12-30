@@ -46,6 +46,8 @@ file only. The player loops it, so any length works. The build fails if
 run `npm run soundtrack:peaks` (needs ffmpeg) and commit `peaks.json`: the player
 draws its waveform and length from it before any audio loads.
 Cloudflare Pages rejects files over 25 MiB, about 40 minutes at this rate.
+Link previews (WhatsApp, X) use a card generated from the title. For a picture instead,
+set `share_image: <path in content/data>` on the original file: a 1200×630 JPG or PNG.
 Projects are data in `content/projects.yml`, with English and Spanish fields side
 by side; edit that file, not `projects.md`. The page lists them newest first by
 `date` under year headings. Each project has 1–3 `tags:` from `PROJECT_TAGS` in

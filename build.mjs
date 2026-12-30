@@ -47,7 +47,7 @@ function ogSubtitle(page) {
     writings: "essays and notes",
     "link-archive": "a living archive of links",
     "things-i-like": "books, music, films, and more",
-  }[page.name] || "blog.m19182.dev"
+  }[page.name] || ""
 }
 
 // Plain-text opening of a rendered post for link previews: the lede paragraph
@@ -216,7 +216,8 @@ async function build() {
   const rendered = []
   for (const p of pages) {
     const { html: bodyHtml, toc, es } = renderBody(md, p, projects)
-    const ogPath = p.name === "El reto de Feijoo" ? "/static/og/feijoo-documentos-sin-texto.png" : p.isHome ? "/static/og/index.png" : `/static/og${p.url}.png`
+    if (p.shareImage && !existsSync(path.join(CONTENT, "data", p.shareImage))) throw new Error(`${p.name}: missing content/data/${p.shareImage}`)
+    const ogPath = p.shareImage ? `/data/${p.shareImage}` : p.name === "El reto de Feijoo" ? "/static/og/feijoo-documentos-sin-texto.png" : p.isHome ? "/static/og/index.png" : `/static/og${p.url}.png`
     const page = {
       ...p,
       html: bodyHtml,
@@ -304,7 +305,7 @@ async function build() {
       const raw = p.name === "projects" ? slot.rawContent + "\n" + projectListMd(projects) : slot.rawContent
       await emitMd(view.url, slot.title, unlinkDraftsMd(raw, draftUrls))
     }
-    ogJobs.push({
+    if (!p.shareImage) ogJobs.push({
       path: page.ogImage,
       title: p.isHome ? "blog-19182" : p.title,
       subtitle: ogSubtitle(p),
