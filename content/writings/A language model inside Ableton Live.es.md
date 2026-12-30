@@ -17,7 +17,7 @@ Una red neuronal es sobre todo listas de números que se multiplican y se suman.
 
 Los pesos se guardan como archivos de audio, y los tokens de entrada también se codifican en audio. El archivo que sale al exportar se puede decodificar para obtener el resultado. Todo lo que pasa en medio se hace con efectos de serie de Ableton (sin plugins, sin M4L[^1]). Cada token ocupa 3,44 segundos de audio (esto se puede optimizar seguro, ahora mismo es un [one hot encoding](https://en.wikipedia.org/wiki/One-hot) de lo más básico).
 
-![Parte del arreglo. Las pistas azules son reverbs, las rojas saturadores y las grises suman señales. Los clips verdes son el audio exportado de la pista que tienen encima](/data/ableton/live-tracks.webp "wide")
+![Parte del arreglo. Las pistas azules son reverbs, las rojas saturadores y las grises suman señales. Los clips verdes son el audio exportado de la pista que tienen encima](/data/ableton/live-tracks.webp)
 
 Tiene 713 pistas, con 313 [Hybrid Reverbs](https://www.ableton.com/en/live-manual/11/live-audio-effect-reference/#hybrid-reverb), 339 [Saturators](https://www.ableton.com/en/live-manual/11/live-audio-effect-reference/#saturator) y unos mil Utilities.
 
@@ -29,11 +29,11 @@ Una reverb de [convolución](https://www.3blue1brown.com/lessons/convolutions) f
 
 ¿Sabes qué más es básicamente escalar y sumar? ¡Las matmuls! Así que en lugar de la IR de una sala, cargas ahí los pesos del modelo. La matriz se escribe como un WAV y se mete en Hybrid Reverb como IR.
 
-![Entra una palabra, se convoluciona con la matriz y los resultados aparecen cada 64 samples](/data/ableton/matrix-reverb-light.svg "wide")
+![Entra una palabra, se convoluciona con la matriz y los resultados aparecen cada 64 samples](/data/ableton/matrix-reverb-light.svg)
 
 Uno de cada 64 samples es un número útil, el resto son filas a medio solapar con la siguiente que se silencian después.
 
-![Lo mismo en Live. La forma de onda naranja es una matriz de la primera capa del modelo](/data/ableton/live-matrix.webp "wide")
+![Lo mismo en Live. La forma de onda naranja es una matriz de la primera capa del modelo](/data/ableton/live-matrix.webp)
 
 El modelo entero es una carpeta de respuestas al impulso (13 minutos en total, contando delays y otras cosas).
 
@@ -58,7 +58,7 @@ La reverb no se adapta bien a la [atención](https://bbycroft.net/llm), porque a
 
 Hay un truco antiguo: si puedes elevar al cuadrado, [puedes multiplicar](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication) (lo usaban los [babilonios](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/), y también esta curiosa [caja de los 60](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf)). Y una curva de distorsión suave tiene algo de cuadrado dentro. Pasas la suma y la diferencia de las dos señales por la misma curva, restas los resultados y te queda el producto. Hacen falta cuatro Saturators y la precisión no es perfecta, pero es suficiente.
 
-![Uno de los cuatro Saturators de un multiplicador. La curvatura es la que hace la multiplicación](/data/ableton/live-multiply.webp "wide")
+![Uno de los cuatro Saturators de un multiplicador. La curvatura es la que hace la multiplicación](/data/ableton/live-multiply.webp)
 
 <details markdown="1">
 <summary>Los cuatro saturadores</summary>
@@ -79,11 +79,11 @@ Lo que sí tiene son pistas de retorno, que se pueden enviar a sí mismas para c
 
 Es parecido a los [tubos de mercurio](https://en.wikipedia.org/wiki/Delay-line_memory) que usaba en 1949 [EDSAC](https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/), uno de los primeros ordenadores digitales.
 
-![Cada palabra empuja a las anteriores un hueco a la derecha](/data/ableton/kv-loop-light.svg "wide")
+![Cada palabra empuja a las anteriores un hueco a la derecha](/data/ableton/kv-loop-light.svg)
 
 El delay del bucle también es una reverb. Su respuesta al impulso son 3,43 segundos de silencio y luego un único clic, así que lo que entra sale una sola vez, 3,43 segundos después:
 
-![El bucle de memoria de una capa. Esa respuesta al impulso es silencio y un único clic al final: un delay de 3,43 segundos](/data/ableton/live-loop.webp "wide")
+![El bucle de memoria de una capa. Esa respuesta al impulso es silencio y un único clic al final: un delay de 3,43 segundos](/data/ableton/live-loop.webp)
 
 ## Argmax
 
@@ -91,11 +91,13 @@ Al final el modelo le da una puntuación a cada uno de los 512 tokens de su voca
 
 $$\max(a, b) = a + (b - a) \cdot \begin{cases} 1 & \text{si } b > a \\ 0 & \text{si no} \end{cases}$$
 
-![La última ronda del árbol, subiendo hasta el máximo en cada palabra](/data/ableton/live-argmax.webp "wide")
+![La última ronda del árbol, subiendo hasta el máximo en cada palabra](/data/ableton/live-argmax.webp)
+
+El ganador se convierte en un clic, y su posición dice qué token es.
 
 Esto es una palabra de principio a fin:
 
-![Una palabra de principio a fin, todo exportado de Live. Las capas van una detrás de otra, solo se muestra la primera](/data/ableton/one-token-light.svg "wide")
+![Una palabra de principio a fin, todo exportado de Live. Las capas van una detrás de otra, solo se muestra la primera](/data/ableton/one-token-light.svg)
 
 Así suena:
 
@@ -103,7 +105,7 @@ Así suena:
 
 Y esto es una historia completa, cada punto es un clic y su altura es el número del token (el prompt está en gris):
 
-![Los 60 tokens, con el prompt en gris. La altura es el número del token, que también es lo tarde que suena el clic dentro de su palabra](/data/ableton/story-roll-light.svg "wide")
+![Los 60 tokens, con el prompt en gris. La altura es el número del token, que también es lo tarde que suena el clic dentro de su palabra](/data/ableton/story-roll-light.svg)
 
 Que dice:
 
@@ -134,11 +136,11 @@ Ableton intenta ayudar: cuando una pista está en silencio duerme sus efectos pa
 
 Aprendió de 20.000 dígitos, y sacó un 90,65% en el conjunto de test.
 
-![Precisión mientras aprende. Live y numpy son casi la misma línea](/data/ableton/mnist-live-light.svg "wide")
+![Precisión mientras aprende. Live y numpy son casi la misma línea](/data/ableton/mnist-live-light.svg)
 
 Y como los pesos son sonido, también se pueden grabar y ver cómo aprenden. Cada cuadrado es lo que busca una de las 32 neuronas: empiezan siendo ruido y acaban buscando trozos de trazos y curvas (aunque algunas nunca aprenden gran cosa).
 
-![Los pesos de las 32 neuronas mientras aprenden, del ruido a trazos y curvas, grabados del bucle de feedback en Live](/data/ableton/mnist-filters.webp "wide")
+![Los pesos de las 32 neuronas mientras aprenden, del ruido a trazos y curvas, grabados del bucle de feedback en Live](/data/ableton/mnist-filters.webp)
 
 Ableton tardó unas 2 horas en exportar esto. ¡Es extremadamente ineficiente! Nunca se diseñó para algo así. Hice todos estos experimentos en un servidor Linux con [Wine](https://www.winehq.org/), y el agente escribe los archivos del proyecto directamente (un `.als` no es más que XML comprimido) y habla con Live mediante un pequeño script que se coloca donde iría un controlador MIDI. Para las pocas cosas que no se pueden hacer así, mira una pantalla virtual y hace clic en los menús.
 

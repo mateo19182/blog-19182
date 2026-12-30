@@ -22,7 +22,7 @@ A neural network is mostly lists of numbers being multiplied and added. Audio is
 
 Weights are saved as audio files, and input tokens are encoded into audio too. The output audio file after exporting can then be decoded into the result. Everything in between is done inside stock effects in Ableton (no plugins, no M4L[^1]). Each token takes 3.44 seconds of audio (this can definitely be optimised, currently it's a naive [one hot encoding](https://en.wikipedia.org/wiki/One-hot)).
 
-![Part of the arrangement. Blue tracks are reverbs, red are saturators, grey ones add signals together. The green clips are the exported audio of the track above them](/data/ableton/live-tracks.webp "wide")
+![Part of the arrangement. Blue tracks are reverbs, red are saturators, grey ones add signals together. The green clips are the exported audio of the track above them](/data/ableton/live-tracks.webp)
 
 It has 713 tracks, with 313 [Hybrid Reverbs](https://www.ableton.com/en/live-manual/11/live-audio-effect-reference/#hybrid-reverb), 339 [Saturators](https://www.ableton.com/en/live-manual/11/live-audio-effect-reference/#saturator) and about a thousand Utilities.
 
@@ -34,11 +34,11 @@ A [convolution](https://www.3blue1brown.com/lessons/convolutions) reverb works b
 
 You know what else is basically scaling and adding? Matmuls! So instead of having the IR of a room, you load the weights of the model there. The matrix is written as a WAV and dropped into Hybrid Reverb as the IR.
 
-![A word goes in, gets convolved with the matrix, and the results show up on every 64th sample](/data/ableton/matrix-reverb-light.svg "wide")
+![A word goes in, gets convolved with the matrix, and the results show up on every 64th sample](/data/ableton/matrix-reverb-light.svg)
 
 One in every 64 samples is a useful number, the rest are rows half overlapped with the next one that get muted later.
 
-![The same thing in Live. The orange waveform is a matrix from the first layer of the model](/data/ableton/live-matrix.webp "wide")
+![The same thing in Live. The orange waveform is a matrix from the first layer of the model](/data/ableton/live-matrix.webp)
 
 The whole model is a folder of impulse responses (13 minutes of them, counting delays and other misc).
 
@@ -61,9 +61,9 @@ The Saturator stock plugin has a mode called Digital Clip that with some adjustm
 
 Reverb is not well suited to do [attention](https://bbycroft.net/llm), as that needs to multiply two things that change with every word, unlike the weights that are fixed[^2].
 
-There is one old trick, if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication) ([babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) used this, as well as this curious [box from the 60s](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf)). And a smooth distortion curve has a bit of a square in it. Running the sum and the difference between two signals through the same curve and subtract the results to get the product. It takes four Saturators and precision isn't perfect, but good enough.
+There is one old trick, if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication) ([babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) used this, as well as this curious [box from the 60s](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf)). And a smooth distortion curve has a bit of a square in it. Run the sum and the difference of two signals through the same curve, subtract the results, and you get the product. It takes four Saturators and precision isn't perfect, but good enough.
 
-![One of the four Saturators of a multiplier. The bend in the curve does the multiplication](/data/ableton/live-multiply.webp "wide")
+![One of the four Saturators of a multiplier. The bend in the curve does the multiplication](/data/ableton/live-multiply.webp)
 
 <details markdown="1">
 <summary>The four saturators</summary>
@@ -80,15 +80,15 @@ The odd terms cancel out, and if $f$ is a cubic around $c$ this is exact, there 
 
 To write the next word the model has to look at the previous ones. Usually you keep them in memory (known as [KV cache](https://huggingface.co/blog/not-lain/kv-caching)), but Ableton doesn't have a memory you can easily write to.
 
-It does have return tracks, that can be sent to itself to create a feedback loop, which takes one word and one sample, so when a word comes back doesn't overlap with the others. We have a context size of 64, so a gate is used to mute the ones that overflow.
+It does have return tracks, which can be sent to themselves to create a feedback loop. It lasts one word plus one sample, so when a word comes back it doesn't overlap with the others. The context size is 64, and a gate mutes the ones that overflow.
 
 It's similar to the [tubes of mercury](https://en.wikipedia.org/wiki/Delay-line_memory) that [EDSAC](https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/), one of the earliest digital computers, used in 1949.
 
-![Every word pushes the previous ones a slot to the right](/data/ableton/kv-loop-light.svg "wide")
+![Every word pushes the previous ones a slot to the right](/data/ableton/kv-loop-light.svg)
 
 The delay in the loop is also a reverb. Its impulse response is 3.43 seconds of silence and then a single click, so whatever goes in comes out once, 3.43 seconds later:
 
-![A layer's memory loop. That impulse response is silence and then a single click at the end: a 3.43 second delay](/data/ableton/live-loop.webp "wide")
+![A layer's memory loop. That impulse response is silence and then a single click at the end: a 3.43 second delay](/data/ableton/live-loop.webp)
 
 ## Argmax
 
@@ -96,11 +96,13 @@ At the end the model gives a score to each of the 512 tokens in its vocabulary, 
 
 $$\max(a, b) = a + (b - a) \cdot \begin{cases} 1 & \text{if } b > a \\ 0 & \text{if not} \end{cases}$$
 
-![The last round of the tree, building up to the maximum in every word](/data/ableton/live-argmax.webp "wide")
+![The last round of the tree, building up to the maximum in every word](/data/ableton/live-argmax.webp)
+
+The winner becomes a click, and its position says which token it is.
 
 This is one word from start to finish:
 
-![One word from start to finish, all exported from Live. The layers run one after another, only the first is shown](/data/ableton/one-token-light.svg "wide")
+![One word from start to finish, all exported from Live. The layers run one after another, only the first is shown](/data/ableton/one-token-light.svg)
 
 This is how it sounds:
 
@@ -108,7 +110,7 @@ This is how it sounds:
 
 And this is a full story, each dot is a click and its height is the token's number (the prompt is in grey):
 
-![The 60 tokens, with the prompt in grey. The height is the token's number, which is also how late in its frame it clicks](/data/ableton/story-roll-light.svg "wide")
+![The 60 tokens, with the prompt in grey. The height is the token's number, which is also how late in its frame it clicks](/data/ableton/story-roll-light.svg)
 
 Which reads:
 
@@ -139,11 +141,11 @@ Ableton tries to help, when a track is silent it puts its effects to sleep to sa
 
 It learned from 20,000 digits, and got 90.65% on the test set.
 
-![Accuracy while learning. Live and numpy are almost the same line](/data/ableton/mnist-live-light.svg "wide")
+![Accuracy while learning. Live and numpy are almost the same line](/data/ableton/mnist-live-light.svg)
 
 And since the weights are sound, one can also record them and watch them learn. Each square is what one of the 32 neurons looks for, starting as noise and ending up looking for bits of strokes and curves (though some of them never learn much).
 
-![The weights of the 32 neurons while they learn, from noise to strokes and curves, recorded from the feedback loop in Live](/data/ableton/mnist-filters.webp "wide")
+![The weights of the 32 neurons while they learn, from noise to strokes and curves, recorded from the feedback loop in Live](/data/ableton/mnist-filters.webp)
 
 This took Ableton about 2 hours to export. It's extremely inefficient! It was never built for something like this. I ran all these experiments on a Linux server through [Wine](https://www.winehq.org/), and the agent writes the project files directly (an `.als` is just compressed XML) and talks to Live with a small script that sits where a MIDI controller would go. For the few things that can't be done that way, it looks at a virtual screen and clicks on the menus.
 
