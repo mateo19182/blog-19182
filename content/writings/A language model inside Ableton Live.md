@@ -151,19 +151,17 @@ This set is [here](https://files.m19182.dev/ableton-mnist.zip) if you want to tr
 <details markdown="1">
 <summary>Backpropagation with one multiplier and one reverb</summary>
 
-Training needs three products: the weights times the input (forward), the transposed weights times the error (backward), and the error times the input (the update). Since the weights are now a signal, they all use the multiplier from before, and what changes is the reverb around it.
+Training needs three products: the weights times the input (forward), the transposed weights times the error (backward), and the error times the input (the update). They all use the multiplier from before, and what changes is the reverb around it.
 
 - **Forward:** multiply the weights by the input repeated once per row, then add up each row, with a reverb whose impulse response is a flat box.
 - **Backward:** multiply the weights by the error, held for a whole row, then add across rows, with a reverb that's a comb of clicks.
 - **Update:** multiply the held error by the repeated input. No reverb afterwards, it already comes out in the same order as the weights.
 
-ReLU's derivative is a gate controlled by a comparison. Shrinking the images to 14×14 was harder than any of this, as the pixels have to be moved around without crashing into each other: 10 stages, each one moving some of them by a power of two.
-
-Live also tries to help you here. When a track is silent it puts its effects to sleep to save CPU, and they wake up one sample late. So the weights were slowly sliding out of place, one sample per image. The fix is a very quiet constant that keeps everyone awake.
+Ableton tries to help you here, when a track is silent it puts its effects to sleep to save CPU, and they wake up one sample late. So the weights were slowly sliding out of place, one sample per image. The fix is a very quiet constant that keeps everyone awake.
 
 </details>
 
-It learned from 20,000 digits, seeing each one only once, and then took a test with 2,000 it had never seen. It got **90.65%** right! The same network in numpy gets 90.35%, so they're basically tied, and they give the same answer 97% of the time.
+It learned from 20,000 digits, and go **90.65%** from the test set.
 
 ![Accuracy while learning. Live and numpy are almost the same line](/data/ableton/mnist-live-light.svg "wide")
 
@@ -171,34 +169,11 @@ And since the weights are sound, you can record them and watch it learn. Each sq
 
 ![The weights of the 32 neurons while they learn, from noise to strokes and curves, recorded from the feedback loop in Live](/data/ableton/mnist-filters.webp "wide")
 
-That's 49 minutes of audio, and it took Live about 2 hours to export. It's not a great score for MNIST (any decent network goes over 98%), but this one is tiny, sees every digit once and is made of reverbs.
-
-It took three tries. In the first one it was learning perfectly until digit 11,861, and then went back to guessing. The second went silent after 1,815. The most likely reason is that we were exporting too early: if Live hasn't finished reading a file, the part it's missing is just silence, with no warning. And without the clock, nothing in the set knows when to do anything. For the third one we waited until everything was loaded, and it had no gaps.
-
-## Who built this
-
-An AI agent (Claude) did most of it. I had the idea, steered and asked for things, and it did the maths, the code and the debugging. From the first message to "there was a little girl" it took about 13 hours, most of them overnight.
-
-What I find interesting is that Live isn't made for this at all. It's running on a server with no screen, on Linux through [Wine](https://www.winehq.org/). The agent writes the project files directly (an `.als` is just compressed XML), talks to Live with a small script that sits where a MIDI controller would go, and for the few things that can't be done that way, it looks at a virtual screen and clicks on the menus.
-
-The way of working was also nice to see. It would measure what a device really does, write a simulation of it, build the network there, and only then go to Live and check that both match. Most of the surprises in this post came from that last step.
+That's 49 minutes of audio, and it took Live about 2 hours to export. It's extremely inefficient! Ableton was never built for something like this. I ran it on a Linux server through [Wine](https://www.winehq.org/), and the agent writes the project files directly (an `.als` is just compressed XML) and talks to Live with a small script that sits where a MIDI controller would go. For the few things that can't be done that way, it looks at a virtual screen and clicks on the menus.
 
 ## What's next
 
-**Karpathy's own weights.** This model was made to fit in Live, which is a bit of a cheat. I'd like to run stories260K as it is, softmax and all. The missing maths can be approximated with more clipping and more multipliers, but it would need something like 5 to 10 times the devices, and I'm not sure if the softmax can be precise enough.
-
 **A model made of filters.** Going the other way: instead of forcing a transformer into a DAW, use a model that already looks like one. Most of this set is there for attention. There's a family of models ([S4](https://arxiv.org/abs/2111.00396), [Hyena](https://arxiv.org/abs/2302.10866)) that replace it with long convolutions, and a long convolution is... a reverb. It should need far fewer tracks, the question is how much worse it would write.
-
-## Other stuff
-
-
-I gave it "Once upon a time" and it wrote:
-
-> Once upon a time, there was a little girl named Lily. She loved to play outside in the sun. One day, she saw a big, red ball. She wanted to see what was inside.
-
-If you like this, there's a whole genre of it: [GPT-2 in a spreadsheet](https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpts-ancestor-gpt-2-jammed-into-125gb-excel-sheet-llm-runs-inside-a-spreadsheet-that-you-can-download-from-github), [a chatbot in Minecraft](https://github.com/sammyuri/craftgpt), [TinyStories in FFmpeg filters](https://www.rajapatnaik.com/blog/2026/11/23/ffmpeg-language-model) or [all of these cursed experiments](https://github.com/alesha-pro/weird-silicon). There's also [a paper](https://arxiv.org/abs/2309.05595) arguing that Live is Turing complete. I didn't find anyone running a neural network on a DAW's own effects before, but if you know of one please tell me!
-
-It's completely useless, of course. But I've been using reverbs for years and never thought of them as a matrix multiplication, and now I can't unsee it.
 
 If you have ideas for this, or want to make something with it, talk to me!
 
