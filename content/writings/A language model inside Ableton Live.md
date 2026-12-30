@@ -173,9 +173,42 @@ And since the weights are sound, you can record them and watch it learn. Each sq
 
 That's 49 minutes of audio, and it took Live about 2 hours to export. It's extremely inefficient! Ableton was never built for something like this. I ran it on a Linux server through [Wine](https://www.winehq.org/), and the agent writes the project files directly (an `.als` is just compressed XML) and talks to Live with a small script that sits where a MIDI controller would go. For the few things that can't be done that way, it looks at a virtual screen and clicks on the menus.
 
+## A model made of echoes
+
+The transformer works, but it's a bit forced. Most of the set is there for attention, which isn't something audio effects do naturally. So I tried going the other way: use a model that already looks like audio.
+
+There's a family of models ([S4](https://arxiv.org/abs/2111.00396), [Hyena](https://arxiv.org/abs/2302.10866)) that replace attention with filters, and filters are what a DAW is made of. In this version, each layer remembers the previous words in two ways:
+
+- **Two echoes.** A return track that feeds itself, but a bit quieter each time, so old words fade out instead of being erased. It's just a feedback delay! The model learns how long each echo lasts, and every layer ended up with a short one (up to 3 words) and a long one (14 to 26 words).
+- **The last 4 words, exact.** The same matrix reverb from before, with silence in front of the matrix so that it answers one, two or three words later.
+
+I trained it from scratch, gave it "Tom and Sue" and Ableton wrote:
+
+> Tom and Sue were playing in the park. They saw a big tree with a big smile. They were very happy. They played
+
+A tree with a big smile, sure. It's exactly what the same model writes in normal Python, token by token.
+
+| | Attention | Echoes |
+|---|---|---|
+| Tracks | 713 | 615 |
+| Audio per token | 3.44 s | 2.94 s |
+| Parameters | 230k | 311k |
+| Loss (lower is better) | 1.44 | 1.47 |
+
+So it's cheaper to run, but not smarter: it's slightly worse even with more parameters, and with a similar size attention wins clearly (1.36). The losses are from a different test than the table above, that's why attention doesn't have the same number.
+
+<details markdown="1">
+<summary>Two things that broke</summary>
+
+**12 return tracks.** That's the maximum in Ableton. The first version had four echoes per layer and needed 21, and it crashed while loading. With two per layer it needs 11.
+
+**Ties.** With "Once upon a time", at some point the two best words are almost tied (0.001 apart), which is too close for the comparator. In our simulation it picks a mix of both, and the text falls apart from there. So I have to admit "Tom and Sue" was chosen because it has no ties that close.
+
+</details>
+
 ## What's next
 
-**A model made of filters.** Going the other way: instead of forcing a transformer into a DAW, use a model that already looks like one. Most of this set is there for attention. There's a family of models ([S4](https://arxiv.org/abs/2111.00396), [Hyena](https://arxiv.org/abs/2302.10866)) that replace it with long convolutions, and a long convolution is... a reverb. It should need far fewer tracks, the question is how much worse it would write.
+There's a lot left to optimise. The one hot encoding wastes a lot of audio, and choosing a word should survive a tie.
 
 If you have ideas for this, or want to make something with it, talk to me!
 
