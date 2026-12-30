@@ -1,6 +1,6 @@
 ---
-title: Inference (and training) of AI models with Ableton stock effects
-summary: Using only Ableton's stock audio effects, we can create most of the primitives for ML work.
+title: Training AI models with Ableton stock effects
+summary: Using only Ableton's stock audio effects, we can create some of the primitives for ML work, that allow us to train and do inference of different AI models
 date: 2026-12-29
 tags:
   - ai
@@ -13,11 +13,11 @@ A while ago someone put [a language model inside a font](https://fuglede.github.
 
 Turns out people have run language models in [CSS](https://github.com/Metrix187/qwennie), [Minecraft redstone](https://github.com/sammyuri/craftgpt), [FFmpeg filters](https://www.rajapatnaik.com/blog/2026/11/23/ffmpeg-language-model), [a spreadsheet](https://spreadsheets-are-all-you-need.ai/), [SQL](https://explainextended.com/2023/12/31/happy-new-year-15/), [a PDF](https://github.com/EvanZhouDev/llm.pdf), [a Game Boy Color](https://github.com/maddiedreese/gbc-transformer) and even [inside another language model](https://github.com/divagr18/QwenPU).
 
-At some point in my life, I thought I was going to be a music producer, and spent an ungodly amount of hours in [Ableton](https://www.ableton.com/en/), and got the idea that audio effects can kind of work as ML primitives. At the end of the day, both are just math, just need to find a way to fit them, which worked much better than I expected!
+At some point in my life, I thought I was going to be a music producer, and spent an ungodly amount of hours in [Ableton](https://www.ableton.com/en/). While working on this, got the idea that audio effects can kind of work as ML primitives. At the end of the day, both are just math, just need to find a way to fit them, which worked much better than I expected!
 
 <video controls preload="none" playsinline poster="/data/ableton/follow-one-token.webp" src="/data/ableton/follow-one-token.mp4" style="width:100%"></video>
 
-A neural network is mostly lists of numbers being multiplied and added. Audio is also a list of numbers (48,000 per second in this case), and audio effects are math operations. Turns out you only need 3 to make this work: reverb, distortion and gain. This post will go over some of the clever tricks, most of them discovered by Claude, that make this possible.
+A neural network is mostly lists of numbers being multiplied and added. Audio is also a list of numbers (48,000 per second in this case), and audio effects are math operations. This post will go over some of the clever tricks, most of them discovered by Claude, that make this possible.
 
 ## The set
 
@@ -29,15 +29,15 @@ It has 713 tracks, with 313 [Hybrid Reverbs](https://www.ableton.com/en/live-man
 
 You can [download the set](https://files.m19182.dev/ableton-story.zip) (15 MB, you need Live 11 Suite) and explore it. I really recommend turning the volume down, it's not made for human ears.
 
-## Matrix as a reverb
+## Reverb
 
-A [convolution](https://www.3blue1brown.com/lessons/convolutions) reverb works by taking a recording of a space (the impulse response (IR)) and playing a copy of it for every sample of your sound. All those copies, scaled by how loud each sample is, overlap and get added up, and the audio sounds as if it was in the place the IR was recorded.
+A [convolution](https://www.3blue1brown.com/lessons/convolutions) reverb works by taking a recording of a space (the [impulse response](http://legacy.spa.aalto.fi/projects/poririrs/) (IR)) and playing a copy of it for every sample of your sound, scaled by how loud each sample is, overlap and get added up, which gives the effect of the audio sounding as if it was in the place the IR was recorded.
 
-You know what else is basically scaling and adding? Matmuls! So instead of having the IR of a room, you load the weights of the model there. The matrix is written out one row after another, saved as a WAV and dropped into Hybrid Reverb.
+You know what else is basically scaling and adding? Matmuls! So instead of having the IR of a room, you load the weights of the model there. The matrix is written as a WAV and dropped into Hybrid Reverb as the IR.
 
 ![A word goes in, gets convolved with the matrix, and the results show up on every 64th sample](/data/ableton/matrix-reverb-light.svg "wide")
 
-One in every 64 samples is a number we want, the rest are rows half overlapped with the next one that get muted later. In Ableton it looks like this, the orange waveform being a matrix from the first layer:
+One in every 64 samples is a number we want, the rest are rows half overlapped with the next one that get muted later.
 
 ![The same thing in Live. The orange waveform is a matrix from the first layer of the model](/data/ableton/live-matrix.webp "wide")
 
@@ -56,15 +56,15 @@ Hybrid Reverb isn't a perfect convolver though. It multiplies the impulse respon
 
 ## Distortion
 
-A network needs something non-linear, and in a DAW that is distortion.
+Any self-respecting neural network needs some non-linearities, and we can do that with distortion.
 
-The Saturator stock plugin has a mode called Digital Clip that with some changes can be used to build a ReLU, a gate (to remove the garbage from the reverb) and a comparator (subtract two signals, make the result absurdly loud and clip it, so you get +1 or -1 depending on which one was bigger).
+The Saturator stock plugin has a mode called Digital Clip that with some adjustments can be used to build a [ReLU](https://en.wikipedia.org/wiki/Rectified_linear_unit), a gate (to remove the garbage from the reverb) and a comparator (subtract two signals, make the result absurdly loud and clip it, so you get +1 or -1 depending on which one was bigger).
 
 ### Multiplying two sounds
 
-In a reverb the weights are fixed, but [attention](https://bbycroft.net/llm) needs to multiply two things that change with every word, and there's no "multiply" device in Live[^2].
+Reverb is not well suited to do [attention](https://bbycroft.net/llm), as that needs to multiply two things that change with every word, unlike the weights that are fixed.
 
-The trick is old. [The Babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) multiplied using tables of squares, and in the 60s you could buy [a box that did it](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf) for your analogue computer: if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication). And a smooth distortion curve has a bit of a square in it. Run the sum and the difference of the two signals through the same curve, subtract the results, and what's left is the product. It takes four Saturators in Medium Curve mode, and it's precise to about 1 part in 100,000, which is really good for a distortion.
+There is one old trick, if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication)  ([babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) used this, as well as this curious [box from the 60s ](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf)). And a smooth distortion curve has a bit of a square in it. Run the sum and the difference of the two signals through the same curve, subtract the results, and what's left is the product. It takes four Saturators and precision isn't perfect, but good enough.
 
 ![One of the four Saturators of a multiplier. The bend in the curve does the multiplication](/data/ableton/live-multiply.webp "wide")
 
@@ -75,25 +75,25 @@ With $u = a + b$ and $v = a - b$, we know that $u^2 - v^2 = 4ab$. To get the squ
 
 $$f(c+\varepsilon u) + f(c-\varepsilon u) - f(c+\varepsilon v) - f(c-\varepsilon v) \approx \varepsilon^2 f''(c)\,(u^2 - v^2)$$
 
-The odd terms cancel out, and if $f$ is a cubic around $c$ this is exact, there are no higher terms left. Medium Curve happens to be a cubic around 0.5. Our first attempt was with Analog Clip, which is a straight line until 0.72.
+The odd terms cancel out, and if $f$ is a cubic around $c$ this is exact, there are no higher terms left. Medium Curve happens to be a cubic around 0.5. First attempt was with Analog Clip, which is a straight line until 0.72.
 
 </details>
 
-## Memory is a feedback loop
+## Memory as a feedback loop
 
-To write the next word the model has to look at the previous ones. Usually you keep them in memory (the [KV cache](https://huggingface.co/blog/not-lain/kv-caching)), but Ableton doesn't have a memory you can write to.
+To write the next word the model has to look at the previous ones. Usually you keep them in memory (known as [KV cache](https://huggingface.co/blog/not-lain/kv-caching)), but Ableton doesn't have a memory you can easily write to.
 
-What it has is return tracks, and you can send a return track to itself. There is historical precedent for this: in 1949, [EDSAC](https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/) kept its memory as sound going round in [tubes of mercury](https://en.wikipedia.org/wiki/Delay-line_memory). This uses the same approach, where the loop takes exactly one word *plus one sample*. When a word comes back it lands one sample later than the new one.
+What it has is return tracks, and you can send a return track to itself. The loop takes exactly one word plus one sample, so when a word comes back it lands next to the latest one. It's similar to the [tubes of mercury](https://en.wikipedia.org/wiki/Delay-line_memory) that [EDSAC](https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/) used in 1949 in some of the earliest digital computers.
 
 ![Every word pushes the previous ones a slot to the right](/data/ableton/kv-loop-light.svg "wide")
 
-I gave the model a context window of 64 tokens, with a gate at the end that erases the older ones. The delay that makes the loop last one word is another reverb, with an impulse response that is all silence and then a single click at the end:
+Gave the model a context window of 64 tokens and a gate at the end that erases the expired ones. The delay that makes the loop last one word is another reverb, with an impulse response that is all silence and then a single click at the end:
 
 ![A layer's memory loop. That impulse response is silence and then a single click at the end: a 3.43 second delay](/data/ableton/live-loop.webp "wide")
 
 ## Choosing a word
 
-At the end the model gives a score to each of the 512 tokens it knows, and the highest one wins (argmax). This is built as a comparator binary reduction tree, comparing in pairs until one is left. This is the last round:
+At the end the model gives a score to each of the 512 tokens in its vocabulary. To get the one with the highest score (argmax), we built as a comparator binary reduction tree, comparing in pairs until one is left.
 
 ![The last round of the tree, building up to the maximum in every word](/data/ableton/live-argmax.webp "wide")
 
@@ -101,7 +101,7 @@ This is one word from start to finish:
 
 ![One word from start to finish, all exported from Live. The layers run one after another, only the first is shown](/data/ableton/one-token-light.svg "wide")
 
-This is how it sounds, not pretty:
+This is how it sounds:
 
 <audio controls preload="none" src="/data/ableton/three-tokens.webm"></audio>
 
@@ -113,28 +113,9 @@ Which reads:
 
 > Once upon a time, there was a little girl named Lily. She loved to play outside in the sun. One day, she saw a big, red ball. She wanted to see what was inside.
 
-## Fit the model
+I've not yet figured out how to do all operations I would have liked in Ableton. Softmax needs exponentials and a division, and the normalisation needs a square root. The model I used was trained from scratch on [TinyStories](https://arxiv.org/abs/2305.07759) using only operations that we knew we could do. That makes it a bit worse than the reference [Karpathy's stories260K](https://huggingface.co/karpathy/tinyllamas).
 
-Not all models work in Ableton... Softmax needs exponentials and a division, and the usual normalisation needs a square root. This one was trained from scratch on [TinyStories](https://arxiv.org/abs/2305.07759) using only operations that we could do.
-
-That makes it a bit worse than [Karpathy's stories260K](https://huggingface.co/karpathy/tinyllamas), which is about the same size and what everyone uses for this kind of experiment. Loss is how surprised the model is by the real next token, so lower is better:
-
-| Model | Loss |
-|---|---|
-| stories260K, with the same 64-token window | 1.350 |
-| Same architecture, trained by us | 1.344 |
-| The one that runs in Ableton | 1.411 |
-
-<details markdown="1">
-<summary>Some things that went wrong</summary>
-
-Took a lot of iterations to get this working, these are some of the pitfalls found.
-
-**Exports remember.** Feedback loops and reverb tails are still ringing when you start the next export. So the second test was always contaminated by the first one, which made for very confusing results until we started reloading the set every time.
-
-**Tiny errors add up.** At some point it wrote "Once upon a time**n soon happ upric**". Everything was working, only slightly wrong: one volume was off by 0.016%, enough to let a tiny constant through the gates.
-
-</details>
+Took a lot of iterations to get this working, and had some annoying problems, like feedback loops and reverb tails that kept ringing when you start a second export, which made for very confusing results until we started reloading the set every time. Also tiny errors add up, and having one volume off by 0.016% was enough to fuck all up.
 
 ## Learning inside Ableton
 
