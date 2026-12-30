@@ -1,7 +1,7 @@
 ---
-title: Training AI models with Ableton stock effects
+title: Running and training AI models with Ableton stock effects
 summary: Using only Ableton's stock audio effects, I built some of the primitives for ML work, enough to train and run different AI models
-date: 2026-12-29
+date: 2026-12-30
 tags:
   - ai
   - music
@@ -13,7 +13,7 @@ A while ago someone put [a language model inside a font](https://fuglede.github.
 
 Turns out people have run language models in [CSS](https://github.com/Metrix187/qwennie), [Minecraft redstone](https://github.com/sammyuri/craftgpt), [FFmpeg filters](https://www.rajapatnaik.com/blog/2026/11/23/ffmpeg-language-model), [a spreadsheet](https://spreadsheets-are-all-you-need.ai/), [SQL](https://explainextended.com/2023/12/31/happy-new-year-15/), [a PDF](https://github.com/EvanZhouDev/llm.pdf), [a Game Boy Color](https://github.com/maddiedreese/gbc-transformer) and even [inside another language model](https://github.com/divagr18/QwenPU).
 
-At some point in my life, I thought I was going to be a music producer, and spent an ungodly amount of hours in [Ableton](https://www.ableton.com/en/). While working on this, got the idea that audio effects can kind of work as ML primitives. At the end of the day, both are just math, just need to find a way to fit them, which worked much better than I expected!
+At some point in my life, I thought I was going to be a music producer, and spent an ungodly amount of hours in [Ableton](https://www.ableton.com/en/). While working on this, I got the idea that audio effects can kind of work as ML primitives. At the end of the day, both are just math, just need to find a way to fit them, which worked much better than I expected!
 
 <video controls preload="none" playsinline poster="/data/ableton/follow-one-token.webp" src="/data/ableton/follow-one-token.mp4" style="width:100%"></video>
 
@@ -62,7 +62,7 @@ The Saturator stock plugin has a mode called Digital Clip that with some adjustm
 
 Reverb is not well suited to do [attention](https://bbycroft.net/llm), as that needs to multiply two things that change with every word, unlike the weights that are fixed[^2].
 
-There is one old trick, if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication)  ([babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) used this, as well as this curious [box from the 60s ](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf)). And a smooth distortion curve has a bit of a square in it. Running the sum and the difference between two signals through the same curve and subtract the results to get the product. It takes four Saturators and precision isn't perfect, but good enough.
+There is one old trick, if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication) ([babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) used this, as well as this curious [box from the 60s](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf)). And a smooth distortion curve has a bit of a square in it. Running the sum and the difference between two signals through the same curve and subtract the results to get the product. It takes four Saturators and precision isn't perfect, but good enough.
 
 ![One of the four Saturators of a multiplier. The bend in the curve does the multiplication](/data/ableton/live-multiply.webp "wide")
 
@@ -83,7 +83,7 @@ To write the next word the model has to look at the previous ones. Usually you k
 
 It does have return tracks, that can be sent to itself to create a feedback loop, which takes one word and one sample, so when a word comes back doesn't overlap with the others. We have a context size of 64, so a gate is used to mute the ones that overflow.
 
-It's similar to the [tubes of mercury](https://en.wikipedia.org/wiki/Delay-line_memory) that [EDSAC](https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/) used in 1949 in some of the earliest digital computers.
+It's similar to the [tubes of mercury](https://en.wikipedia.org/wiki/Delay-line_memory) that [EDSAC](https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/), one of the earliest digital computers, used in 1949.
 
 ![Every word pushes the previous ones a slot to the right](/data/ableton/kv-loop-light.svg "wide")
 
@@ -93,7 +93,7 @@ The delay in the loop is also a reverb. Its impulse response is 3.43 seconds of 
 
 ## Argmax
 
-At the end the model gives a score to each of the 512 tokens in its vocabulary, and the one with the highest score is chosen (argmax). To find it a comparator checks which of two numbers is bigger, and a multiplier keeps the correct one. Then we repeat this for all pairs until we get a final one.
+At the end the model gives a score to each of the 512 tokens in its vocabulary, and the one with the highest score is chosen (argmax). To find it a comparator checks which of two numbers is bigger, and a multiplier keeps the correct one. This is repeated in pairs until only one is left.
 
 $$\max(a, b) = a + (b - a) \cdot \begin{cases} 1 & \text{if } b > a \\ 0 & \text{if not} \end{cases}$$
 
@@ -117,7 +117,7 @@ Which reads:
 
 I've not yet figured out how to do all operations I would have liked in Ableton. Softmax needs exponentials and a division, and the normalisation needs a square root. The model I used was trained from scratch on [TinyStories](https://arxiv.org/abs/2305.07759) using only operations that I knew I could do. That makes it a bit worse than the reference [Karpathy's stories260K](https://huggingface.co/karpathy/tinyllamas).
 
-Took a lot of iterations to get this working, and had some annoying problems, like feedback loops and reverb tails that kept ringing when you start a second export, which made for very confusing results until I started reloading the set every time. Also tiny errors add up, and having one volume off by 0.016% was enough to fuck all up.
+Took a lot of iterations to get this working, and had some annoying problems, like feedback loops and reverb tails that kept ringing when you start a second export, which made for very confusing results until I started reloading the set every time. Also tiny errors add up, and having one volume off by 0.016% was enough to fuck it all up.
 
 ## Training
 
@@ -154,7 +154,7 @@ The transformer works, but it's a bit forced. I tried going from the other direc
 
 There's a family of models ([S4](https://arxiv.org/abs/2111.00396), [Hyena](https://arxiv.org/abs/2302.10866)) that replace attention with filters. In this case, I made each layer remember the previous words with two delays.
 
-A return track that feeds itself, but a bit quieter each time, so old words fade out. The model learns how long each echo lasts, and every layer ended up with a short one (up to 3 words) and a long one (14 to 26 words). Ableton has a maximum of 12 return tracks, which limited the amount of echoes I could use. I'm sure something could have been done using effect racks.
+Each one is a return track that feeds itself, but a bit quieter each time, so old words fade out. The model learns how long each echo lasts, and every layer ended up with a short one (up to 3 words) and a long one (14 to 26 words). Ableton has a maximum of 12 return tracks, which limited the amount of echoes I could use. I'm sure something could have been done using effect racks.
 
 I trained it from scratch, gave it "Tom and Sue" and Ableton wrote:
 

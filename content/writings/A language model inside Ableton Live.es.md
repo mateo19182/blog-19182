@@ -1,5 +1,5 @@
 ---
-title: Entrenando modelos de IA con los efectos de serie de Ableton
+title: Ejecutando y entrenando modelos de IA con los efectos de serie de Ableton
 summary: Usando solo los efectos de audio que trae Ableton, construí algunas de las primitivas del machine learning, suficientes para entrenar y ejecutar distintos modelos de IA
 ---
 
