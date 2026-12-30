@@ -111,42 +111,36 @@ And this is a full story, each dot is a click and its height is the token's numb
 
 ## Fit the model
 
-You can't take any model and export it to Live. Softmax needs exponentials and a division, and the usual normalisation needs a square root. So this one was trained from scratch on [TinyStories](https://arxiv.org/abs/2305.07759) using only operations that a Saturator can do: ReLU for the attention and clipping to normalise.
+Not all models work in Ableton...  Softmax needs exponentials and a division, and the usual normalisation needs a square root. This one was trained from scratch on [TinyStories](https://arxiv.org/abs/2305.07759) using only operations that we could do.
 
-That makes it a bit worse than [Karpathy's stories260K](https://huggingface.co/karpathy/tinyllamas), which is about the same size and what everyone uses for this kind of experiment. Loss is how surprised the model is by the real next token, so lower is better:
+That makes it a bit worse than [Karpathy's stories260K](https://huggingface.co/karpathy/tinyllamas), which is about the same size and what everyone uses for this kind of experiment. 
 
 | Model | Loss |
 |---|---|
 | stories260K, with the same 64-token window | 1.350 |
 | Same architecture, trained by us | 1.344 |
-| The one that runs in Live | 1.411 |
+| The one that runs in Ableton | 1.411 |
 
 <details markdown="1">
-<summary>Everything that went wrong</summary>
+<summary>Some things that went wrong</summary>
 
-It took six versions of the full set to get the right text. Some of my favourites:
-
-**Live didn't finish loading.** The first version had around 200 clips with the patterns that open and close the gates, 1.5 GB of them, and it got stuck at 60%. Now there's a clock clip with one click per word, and each pattern is a reverb: click in, pattern out.
+Took a lot of iterations to get this working, this are some of the pitfalls found.
 
 **Exports remember.** Feedback loops and reverb tails are still ringing when you start the next export. So the second test was always contaminated by the first one, which made for very confusing results until we started reloading the set every time.
 
-**The first words.** At some point it wrote "Once upon a time**n soon happ upric**". Everything was working, only slightly wrong: the gates let through a tiny constant because the pattern's volume was off by 0.016%.
-
-**One sample.** The memory loop has to be exact. A return track that feeds itself adds 1 sample of delay. If there's a reverb inside, it's 257, as Live processes audio in blocks of 256. And in the full set, it's 256. I don't have a good explanation for that last one, it was measured. With the wrong number the memories came back in the wrong slot and got erased, with the right one it wrote about the little girl.
+precision fight... 
 
 </details>
 
-## Learning inside Live
+## Learning inside Ableton
 
-So Live can run a network that was trained somewhere else. Can it train one?
+If we can do inference, we can probably do training in here too!
 
-The weights were inside of the reverbs, and you can't change an impulse response while the song plays. So for this one **the weights are sound**. They go around in a feedback loop, like the memory from before, and each time they pass by they get corrected a bit.
+For this one the weights are sound, and they go around in a feedback loop, with each time they pass by they get corrected a bit. The dataset is also a WAV file, and the learning rate is an automation lane going down. Since the error is also a track, so you can hear get quieter as it learns.
 
-The task is the classic one, [MNIST](https://en.wikipedia.org/wiki/MNIST_database), recognising handwritten digits. It's a small network (196 inputs, 32 neurons, 10 outputs) in a set with 235 tracks. It sees an image, guesses, compares with the answer and updates its weights with real backpropagation, 7.5 times per second. Some things that I really enjoyed:
+Chose [MNIST](https://en.wikipedia.org/wiki/MNIST_database) (recognising handwritten digits) as it's a classic small network (196 inputs, 32 neurons, 10 outputs).
 
-- The dataset is a WAV file. The pixels are 8-bit and so is the audio, with the right answers in the same file.
-- The learning rate is an automation lane going down.
-- The error is a track, so you can hear it learn: it gets quieter.
+real backpropagation, 7.5 times per second. Some things that I really enjoyed:
 
 These are its first 6 seconds, and then 6 seconds after almost 20,000 digits:
 
