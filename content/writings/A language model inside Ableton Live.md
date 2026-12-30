@@ -62,7 +62,7 @@ The Saturator stock plugin has a mode called Digital Clip that with some adjustm
 
 Reverb is not well suited to do [attention](https://bbycroft.net/llm), as that needs to multiply two things that change with every word, unlike the weights that are fixed[^2].
 
-There is one old trick, if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication)  ([babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) used this, as well as this curious [box from the 60s ](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf)). And a smooth distortion curve has a bit of a square in it. Run the sum and the difference of the two signals through the same curve, subtract the results, and what's left is the product. It takes four Saturators and precision isn't perfect, but good enough.
+There is one old trick, if you can square things, [you can multiply them](https://en.wikipedia.org/wiki/Multiplication_algorithm#Quarter_square_multiplication)  ([babylonians](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/) used this, as well as this curious [box from the 60s ](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf)). And a smooth distortion curve has a bit of a square in it. Running the sum and the difference between two signals through the same curve and subtract the results to get the product. It takes four Saturators and precision isn't perfect, but good enough.
 
 ![One of the four Saturators of a multiplier. The bend in the curve does the multiplication](/data/ableton/live-multiply.webp "wide")
 
@@ -81,11 +81,11 @@ The odd terms cancel out, and if $f$ is a cubic around $c$ this is exact, there 
 
 To write the next word the model has to look at the previous ones. Usually you keep them in memory (known as [KV cache](https://huggingface.co/blog/not-lain/kv-caching)), but Ableton doesn't have a memory you can easily write to.
 
-What it has is return tracks, and you can send a return track to itself. The loop takes exactly one word plus one sample, so when a word comes back it lands next to the latest one. It's similar to the [tubes of mercury](https://en.wikipedia.org/wiki/Delay-line_memory) that [EDSAC](https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/) used in 1949 in some of the earliest digital computers.
+It does have return tracks, that can be sent to itself to create a feedback loop, which takes one word and one sample, so when a word comes back doesn't overlap with the others. We have a context size of 64, so a gate is used to mute the ones that overflow.
+
+It's similar to the [tubes of mercury](https://en.wikipedia.org/wiki/Delay-line_memory) that [EDSAC](https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/) used in 1949 in some of the earliest digital computers.
 
 ![Every word pushes the previous ones a slot to the right](/data/ableton/kv-loop-light.svg "wide")
-
-Words can't go round forever though. They move one sample on every lap, so after 64 laps they would run into the space of the next number. Before that happens, a gate mutes them. That's the context window: the model only remembers the last 64 tokens.
 
 The delay in the loop is also a reverb. Its impulse response is 3.43 seconds of silence and then a single click, so whatever goes in comes out once, 3.43 seconds later:
 
@@ -93,17 +93,11 @@ The delay in the loop is also a reverb. Its impulse response is 3.43 seconds of 
 
 ## Argmax
 
-At the end the model gives a score to each of the 512 tokens in its vocabulary, one after another on the same track. The next word is the one with the highest score (argmax), and getting it takes two steps.
-
-First, find the highest score. The comparator from before can tell which of two numbers is bigger, and with a multiplier you can keep that one:
+At the end the model gives a score to each of the 512 tokens in its vocabulary, and the one with the highest score is chosen (argmax). To find it a comparator checks which of two numbers is bigger, and a multiplier keeps the correct one. Then we repeat this for all pairs until we get a final one.
 
 $$\max(a, b) = a + (b - a) \cdot \begin{cases} 1 & \text{if } b > a \\ 0 & \text{if not} \end{cases}$$
 
-To do it for all 512, I compare the track with a copy of itself delayed by one score, so every position keeps the bigger of two neighbours. Then the same again with a delay of 2, and every position has the biggest of 4. With a delay of 4, the biggest of 8, and so on. After 9 rounds the last position has the biggest of all 512. This is a binary reduction tree, built out of delays.
-
 ![The last round of the tree, building up to the maximum in every word](/data/ableton/live-argmax.webp "wide")
-
-Now I have the highest score, but not which token it belongs to. So a reverb repeats that maximum over all 512 positions, and another comparator checks every score against it. Only the winner is that high, so it turns into a click and the rest into silence. Where the click lands says which token it is, and it goes back to the start as the next input.
 
 This is one word from start to finish:
 
