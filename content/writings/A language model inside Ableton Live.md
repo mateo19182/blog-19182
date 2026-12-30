@@ -101,7 +101,7 @@ First, find the highest score. The comparator from before can tell which of two 
 
 $$\max(a, b) = a + (b - a) \cdot \begin{cases} 1 & \text{if } b > a \\ 0 & \text{if not} \end{cases}$$
 
-To do it for all 512, I compare the track with a copy of itself delayed by one score, so every position keeps the bigger of two neighbours. Then the same again with a delay of 2, and every position has the biggest of 4. Then 8, 16... Each round doubles it, so after 9 rounds the last position has the biggest of all 512. This is a binary reduction tree, built out of delays.
+To do it for all 512, I compare the track with a copy of itself delayed by one score, so every position keeps the bigger of two neighbours. Then the same again with a delay of 2, and every position has the biggest of 4. With a delay of 4, the biggest of 8, and so on. After 9 rounds the last position has the biggest of all 512. This is a binary reduction tree, built out of delays.
 
 ![The last round of the tree, building up to the maximum in every word](/data/ableton/live-argmax.webp "wide")
 
