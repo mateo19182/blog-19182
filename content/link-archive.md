@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-30
+date: 2026-12-31
 tags: 
   - personal
 ---
@@ -9,6 +9,17 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [www.revistasmarcialpons.es](https://www.revistasmarcialpons.es/index.php/revistaayer/es/article/view/ferrandez-como-si-se-tratase-de-un-hombre/3836) `Academic Papers and Resources` *2026-12-31*
+- [CUSEC talk – Kinopio](https://kinopio.club/cusec-talk-aGuEEPiSf3k2RLrOZXpd9) `Tech` *2026-12-31*
+- [My Hopeless Paris Fashion Industry Job Search](https://www.welcomejpeg.com/p/my-hopeless-paris-fashion-industry?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-12-31*
+- [PlayStation 3 cluster - Wikipedia](https://en.wikipedia.org/wiki/PlayStation_3_cluster) `Wikis` *2026-12-30*
+- [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) `Tech` *2026-12-30*
+- [52 Fun Facts We Learned Making ChinaTalk in 2026](https://www.chinatalk.media/p/52-fun-facts-we-learned-making-chinatalk?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-12-30*
+- [How to be human - by Luis Garicano - Silicon Continent](https://www.siliconcontinent.com/p/how-to-be-human?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-12-30*
+- [UnWall | Read Full Articles Without Paywalls](https://unwall.app/www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/) `Reads` *2026-12-30*
+- [Loglines and the notational interface | thesephist.com](https://thesephist.com/posts/loglines/) `Ideas` *2026-12-30*
+- [not disappointing myself - by Ava - bookbear express](https://www.avabear.xyz/p/not-disappointing-myself) `Ideas` *2026-12-30*
+- [https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf](https://bitsavers.org/pdf/eai/tr-48/modules/Quarter-Square_Multiplier_Model_7.096_Mar63.pdf) `Museums - Indexers` *2026-12-30*
 - [X](https://x.com/divagr1925/status/2137576973618872464) `Tech` *2026-12-29*
 - [My favorite API is a trash can – tldraw: Infinite Canvas SDK for React](https://tldraw.dev/blog/my-favorite-api-is-a-trash-can?utm_source=x&utm_medium=social&utm_campaign=one-off&utm_content=mktg-f7b7bd1f60ec) `Tech` *2026-12-29*
 - [Benchmark de IA en contabilidad e impuestos | Melso Bench](https://melso.ai/benchmark) `Tech` *2026-12-29*
