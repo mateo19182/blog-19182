@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2026-12-31
+date: 2027-01-01
 tags: 
   - personal
 ---
@@ -12,6 +12,8 @@ Collection of places on the internet I enjoyed.
 - [www.revistasmarcialpons.es](https://www.revistasmarcialpons.es/index.php/revistaayer/es/article/view/ferrandez-como-si-se-tratase-de-un-hombre/3836) `Academic Papers and Resources` *2026-12-31*
 - [CUSEC talk – Kinopio](https://kinopio.club/cusec-talk-aGuEEPiSf3k2RLrOZXpd9) `Tech` *2026-12-31*
 - [My Hopeless Paris Fashion Industry Job Search](https://www.welcomejpeg.com/p/my-hopeless-paris-fashion-industry?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-12-31*
+- [Please hold a moment… – The Atlantic](https://www.theatlantic.com/national-security/2026/12/women-spies-cia/689954/?gift=D6oXm27Dt59RFwvtcogCoZzvYzs4JOsUSPkQvtoYCE0) `Reads` *2026-12-31*
+- [The Dark Ages Were Real - Cremieux Recueil](https://www.cremieux.xyz/p/the-dark-ages-were-real) `Reads` *2026-12-31*
 - [PlayStation 3 cluster - Wikipedia](https://en.wikipedia.org/wiki/PlayStation_3_cluster) `Wikis` *2026-12-30*
 - [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) `Tech` *2026-12-30*
 - [52 Fun Facts We Learned Making ChinaTalk in 2026](https://www.chinatalk.media/p/52-fun-facts-we-learned-making-chinatalk?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-12-30*
