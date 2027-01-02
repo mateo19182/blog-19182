@@ -1,6 +1,6 @@
 ---
 title: Link Archive
-date: 2027-01-01
+date: 2027-01-02
 tags: 
   - personal
 ---
@@ -9,6 +9,9 @@ Collection of places on the internet I enjoyed.
  Categories are rough, links are updated once a week from my collection.
  If a link is broken and you're interested in it, contact me for an archive.
 
+- [Marx's Ecological Notebooks - Monthly Review](https://monthlyreview.org/articles/marxs-ecological-notebooks/) `Reads` *2027-01-01*
+- [X](https://x.com/dimi_paris/status/2138400898942419085) `Reads` *2027-01-01*
+- [About · Open Problems in History](https://historyproblems.com/about) `Museums - Indexers` *2027-01-01*
 - [www.revistasmarcialpons.es](https://www.revistasmarcialpons.es/index.php/revistaayer/es/article/view/ferrandez-como-si-se-tratase-de-un-hombre/3836) `Academic Papers and Resources` *2026-12-31*
 - [CUSEC talk – Kinopio](https://kinopio.club/cusec-talk-aGuEEPiSf3k2RLrOZXpd9) `Tech` *2026-12-31*
 - [My Hopeless Paris Fashion Industry Job Search](https://www.welcomejpeg.com/p/my-hopeless-paris-fashion-industry?utm_source=%2Finbox&utm_medium=reader2) `Reads` *2026-12-31*
